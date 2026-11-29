@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://note.shangjinyun.cn/">
-    <img src="https://img.shangjinyun.cn/projects/thoughtecho/readme-banner.png" alt="ThoughtEcho 心迹 - 你的专属灵感摘录本" width="100%">
+    <img src="https://img.shangjinyun.cn/projects/thoughtecho/readme-banner.png" alt="TingEcho 婷说 - 你的专属灵感摘录本" width="100%">
   </a>
   
-  # 心迹 (ThoughtEcho)
+  # 婷说 (TingEcho)
   
   <p>
     <b>📝 你的专属灵感摘录本 / Your Personal AI-Powered Inspiration Notebook</b><br>
@@ -11,20 +11,20 @@
   </p>
 
   <p>
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/releases/latest">
-      <img src="https://img.shields.io/github/v/release/Shangjin-Xiao/ThoughtEcho?style=flat-square&color=3cb371" alt="最新版本">
+    <a href="https://github.com/markguo123/TingEcho/releases/latest">
+      <img src="https://img.shields.io/github/v/release/markguo123/TingEcho?style=flat-square&color=3cb371" alt="最新版本">
     </a>
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/releases">
-      <img src="https://img.shields.io/github/downloads/Shangjin-Xiao/ThoughtEcho/total?style=flat-square&color=0078D7" alt="总下载量">
+    <a href="https://github.com/markguo123/TingEcho/releases">
+      <img src="https://img.shields.io/github/downloads/markguo123/TingEcho/total?style=flat-square&color=0078D7" alt="总下载量">
     </a>
     <a href="https://www.microsoft.com/store/apps/9NC7GDG6KFMC">
       <img src="https://img.shields.io/badge/Microsoft-Store-0078D7?style=flat-square&logo=windows&logoColor=white" alt="Microsoft Store">
     </a>
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/stargazers">
-      <img src="https://img.shields.io/github/stars/Shangjin-Xiao/ThoughtEcho?style=flat-square&color=FFD700" alt="GitHub Stars">
+    <a href="https://github.com/markguo123/TingEcho/stargazers">
+      <img src="https://img.shields.io/github/stars/markguo123/TingEcho?style=flat-square&color=FFD700" alt="GitHub Stars">
     </a>
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/blob/main/LICENSE">
-      <img src="https://img.shields.io/github/license/Shangjin-Xiao/ThoughtEcho?style=flat-square" alt="开源许可: MIT">
+    <a href="https://github.com/markguo123/TingEcho/blob/TingEcho/LICENSE">
+      <img src="https://img.shields.io/github/license/markguo123/TingEcho?style=flat-square" alt="开源许可: MIT">
     </a>
   </p>
 
@@ -42,7 +42,7 @@
   <p>
     <a href="https://www.microsoft.com/store/apps/9NC7GDG6KFMC"><img src="https://get.microsoft.com/images/zh-cn%20dark.svg" width="160" alt="从 Microsoft Store 获取"></a>
     &nbsp;&nbsp;&nbsp;
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/releases/latest"><img src="https://img.shields.io/badge/Android_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android APK"></a>
+    <a href="https://github.com/markguo123/TingEcho/releases/latest"><img src="https://img.shields.io/badge/Android_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android APK"></a>
   </p>
 
   <p><sub>Windows 推荐从 Microsoft Store 安装（支持自动更新）· Android 请下载 64 位 APK</sub></p>
@@ -52,9 +52,9 @@
 
 ---
 
-## 🌟 为什么选择 ThoughtEcho？
+## 🌟 为什么选择 TingEcho？
 
-**心迹是你的专属灵感摘录本**。它能帮你：
+**婷说是你的专属灵感摘录本**。它能帮你：
 
 - 📝 **随时随地捕获**：富文本、多媒体（图片/音频/视频），甚至一句话的灵感碎片
 - ✨ **深度理解笔记**：通过 AI 问答、润色与摘要，让笔记产生更多价值
@@ -172,8 +172,8 @@
 
 2. **获取源码**
    ```bash
-   git clone https://github.com/Shangjin-Xiao/ThoughtEcho.git
-   cd ThoughtEcho
+   git clone https://github.com/Shangjin-Xiao/TingEcho.git
+   cd TingEcho
    ```
 
 3. **安装依赖**
@@ -240,9 +240,9 @@
 
 ## 🤝 如何贡献
 
-我们非常欢迎社区参与 ThoughtEcho 的建设！你可以通过以下方式为项目做出贡献：
+我们非常欢迎社区参与 TingEcho 的建设！你可以通过以下方式为项目做出贡献：
 
-1. **提交问题或建议**：在 [GitHub Issues](https://github.com/Shangjin-Xiao/ThoughtEcho/issues) 反馈 Bug 或提出新功能提案。
+1. **提交问题或建议**：在 [GitHub Issues](https://github.com/markguo123/TingEcho/issues) 反馈 Bug 或提出新功能提案。
 2. **参与多语言翻译** 🌍：
    - 帮助完善德语、西班牙语、法语等已有语种的 ARB 词条
    - 协助校对和优化现有翻译（中/英/日/韩）
@@ -250,7 +250,7 @@
    - Fork 本仓库并新建分支 `feature/YourFeature` 或 `fix/YourBugFix`
    - 遵循项目的代码规范与测试要求
    - 提交 Pull Request 并详细说明改动内容
-4. **分享与支持**：给项目点亮一个 ⭐ Star，向身边的朋友推荐 ThoughtEcho！
+4. **分享与支持**：给项目点亮一个 ⭐ Star，向身边的朋友推荐 TingEcho！
 
 ## 📄 开源许可证
 

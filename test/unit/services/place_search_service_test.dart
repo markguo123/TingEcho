@@ -211,7 +211,7 @@ void main() {
       expect(params['format'], 'json');
       expect(params['bounded'], '1');
       expect(params['viewbox'], isNotNull);
-      expect(network.lastHeaders!['User-Agent'], contains('ThoughtEcho'));
+      expect(network.lastHeaders!['User-Agent'], contains('TingEcho'));
       expect(network.lastHeaders!['Accept-Language'], startsWith('zh-CN'));
     });
   });

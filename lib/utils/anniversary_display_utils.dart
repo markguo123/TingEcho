@@ -41,7 +41,7 @@ class AnniversaryEdition {
 }
 
 class AnniversaryDisplayUtils {
-  /// 心迹上线日，所有周年都从这天推导。
+  /// 婷说上线日，所有周年都从这天推导。
   static final DateTime launchDate = DateTime(2025, 3, 23);
 
   /// 展示期结束日（不含）在当年的月/日，与上线日一起框定庆典窗口。

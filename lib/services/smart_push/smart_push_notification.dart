@@ -961,7 +961,7 @@ extension SmartPushNotification on SmartPushService {
   /// 显示通知，返回实际发送的通知 ID（发送失败时返回 null）
   Future<int?> _showNotification(
     Quote note, {
-    String title = '心迹',
+    String title = '婷说',
     String contentType = '',
     int? notificationIdOverride,
   }) async {

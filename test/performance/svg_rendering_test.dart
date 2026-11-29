@@ -47,7 +47,7 @@ void main() {
   <circle cx="200" cy="150" r="40" fill="#ffffff" fill-opacity="0.9"/>
   <rect x="50" y="250" width="300" height="200" fill="#ffffff" fill-opacity="0.95" rx="16"/>
   <text x="200" y="350" text-anchor="middle" fill="#333333" font-size="16">测试SVG内容</text>
-  <text x="200" y="550" text-anchor="middle" fill="#ffffff" font-size="12">心迹</text>
+  <text x="200" y="550" text-anchor="middle" fill="#ffffff" font-size="12">婷说</text>
 </svg>
 ''';
 

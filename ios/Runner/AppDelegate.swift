@@ -36,7 +36,7 @@ import workmanager_apple // iOS 上 workmanager 包名为 workmanager_apple
     // 设置为 minimum 以尽可能频繁地检查（实际由系统控制）
     UIApplication.shared.setMinimumBackgroundFetchInterval(UIApplication.backgroundFetchIntervalMinimum)
 
-    if let registrar = self.registrar(forPlugin: "ThoughtEchoFileAttributes") {
+    if let registrar = self.registrar(forPlugin: "TingEchoFileAttributes") {
       let channel = FlutterMethodChannel(
         name: "com.shangjin.thoughtecho/file_attributes",
         binaryMessenger: registrar.messenger()

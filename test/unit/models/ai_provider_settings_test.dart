@@ -413,8 +413,8 @@ void main() {
 
       final headers = openRouterProxy.buildHeaders();
       expect(headers['Authorization'], 'Bearer sk-or-test');
-      expect(headers['HTTP-Referer'], 'https://thoughtecho.app');
-      expect(headers['X-Title'], 'ThoughtEcho App');
+      expect(headers['HTTP-Referer'], 'https://github.com/markguo123/TingEcho');
+      expect(headers['X-Title'], 'TingEcho App');
     });
 
     test(

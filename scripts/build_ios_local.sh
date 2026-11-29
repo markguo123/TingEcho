@@ -49,12 +49,12 @@ if [ -d "build/ios/iphoneos/Runner.app" ]; then
     mkdir -p build/ipa/Payload
     cp -r build/ios/iphoneos/Runner.app build/ipa/Payload/
     cd build/ipa
-    zip -r ThoughtEcho-unsigned.ipa Payload > /dev/null
+    zip -r TingEcho-unsigned.ipa Payload > /dev/null
     cd ../..
     
-    IPA_SIZE=$(du -sh build/ipa/ThoughtEcho-unsigned.ipa | cut -f1)
+    IPA_SIZE=$(du -sh build/ipa/TingEcho-unsigned.ipa | cut -f1)
     echo -e "${GREEN}✅ IPA 创建成功！${NC}"
-    echo -e "${GREEN}📦 IPA 位置: build/ipa/ThoughtEcho-unsigned.ipa${NC}"
+    echo -e "${GREEN}📦 IPA 位置: build/ipa/TingEcho-unsigned.ipa${NC}"
     echo -e "${GREEN}📊 IPA 大小: $IPA_SIZE${NC}"
     
     echo ""

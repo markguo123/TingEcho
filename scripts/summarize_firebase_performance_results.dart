@@ -4,7 +4,7 @@ import 'dart:io';
 Never _usage() {
   stderr.writeln(
     'Usage: dart run scripts/summarize_firebase_performance_results.dart '
-    '<thoughtecho-performance-summary.json>',
+    '<tingecho-performance-summary.json>',
   );
   exit(64);
 }
@@ -40,7 +40,7 @@ Future<void> main(List<String> arguments) async {
               .compareTo(b['scenario']?.toString() ?? ''),
         );
 
-  stdout.writeln('ThoughtEcho Firebase performance summary');
+  stdout.writeln('TingEcho Firebase performance summary');
   stdout.writeln(
     [
       'scenario',
@@ -77,9 +77,9 @@ Future<void> main(List<String> arguments) async {
         _format(slowest['BUILD']),
         _format(slowest['RenderSliverList']),
         _format(slowest['GPURasterizer::Draw']),
-        (events['ThoughtEcho.NoteListView.itemBuilder'] ?? 0).toString(),
-        (events['ThoughtEcho.NoteListView.itemLayout'] ?? 0).toString(),
-        (events['ThoughtEcho.NoteListView.itemSizeChanged'] ?? 0).toString(),
+        (events['TingEcho.NoteListView.itemBuilder'] ?? 0).toString(),
+        (events['TingEcho.NoteListView.itemLayout'] ?? 0).toString(),
+        (events['TingEcho.NoteListView.itemSizeChanged'] ?? 0).toString(),
       ].join('\t'),
     );
   }

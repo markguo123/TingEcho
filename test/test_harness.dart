@@ -104,7 +104,7 @@ final class TestHarness {
       return;
     }
 
-    final root = await Directory.systemTemp.createTemp('thoughtecho_test_');
+    final root = await Directory.systemTemp.createTemp('tingecho_test_');
     for (final child in [
       'cache',
       'documents',

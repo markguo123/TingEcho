@@ -1,6 +1,6 @@
 {
   "@@locale": "ko",
-  "appTitle": "ThoughtEcho",
+  "appTitle": "TingEcho",
   "draftRestored": "초안이 자동으로 복원되었습니다.",
   "draftRecoverTitle": "저장되지 않은 초안 복원",
   "draftRecoverMessage": "마지막 세션에서 저장하지 않은 콘텐츠가 있습니다. 복원하시겠습니까?",
@@ -34,7 +34,7 @@
   "languageGerman": "독일어",
   "selectLanguage": "언어 선택",
   "onboardingSelectLanguage": "언어 선택",
-  "onboardingWelcome": "ThoughtEcho에 오신 것을 환영합니다",
+  "onboardingWelcome": "TingEcho에 오신 것을 환영합니다",
   "onboardingSubtitle": "AI 기반의 개인 영감 노트",
   "onboardingDescription": "함께 기록해 보아요",
   "onboardingModifyLater": "이 설정들은 앱 내에서 언제든지 변경할 수 있습니다",
@@ -61,7 +61,7 @@
   "onboardingContinueUsing": "계속하기",
   "onboardingError": "문제가 발생했습니다",
   "onboardingUpdateComplete": "업데이트 완료",
-  "onboardingUpdateSuccess": "ThoughtEcho가 성공적으로 업데이트되었습니다\n데이터가 자동으로 마이그레이션되었습니다",
+  "onboardingUpdateSuccess": "TingEcho가 성공적으로 업데이트되었습니다\n데이터가 자동으로 마이그레이션되었습니다",
   "onboardingEnterApp": "앱 진입",
   "featureDailyQuote": "오늘의 명언",
   "prefLanguage": "언어",
@@ -120,7 +120,7 @@
   "settingsBackupDesc": "데이터 백업 또는 백업에서 복원",
   "settingsSync": "노트 동기화",
   "settingsSyncDesc": "주변 기기와 노트 동기화",
-  "settingsAbout": "ThoughtEcho 정보",
+  "settingsAbout": "TingEcho 정보",
   "settingsAboutSlogan": "AI 기반의 개인 영감 노트",
   "settingsViewSource": "소스 코드 보기 (GitHub)",
   "settingsVisitWebsite": "웹사이트 방문",
@@ -149,7 +149,7 @@
       }
     }
   },
-  "emergencyRecoveryTitle": "ThoughtEcho - 데이터 복구",
+  "emergencyRecoveryTitle": "TingEcho - 데이터 복구",
   "emergencyRecoveryHeading": "데이터베이스 초기화 실패",
   "emergencyRecoveryDescription": "앱을 정상적으로 시작할 수 없습니다. 데이터베이스가 손상되었거나 액세스할 수 없을 수 있습니다.\n\n손실을 방지하기 위해 기존 데이터를 백업해 보거나 앱을 다시 시작해 보세요.",
   "emergencyBackupAndRestoreButton": "데이터 백업 및 복원",
@@ -163,10 +163,10 @@
     }
   },
   "emergencyRecoveryHint": "팁: 문제가 지속되면 앱을 다시 설치해야 할 수도 있습니다. 사전에 데이터를 백업하시기 바랍니다.",
-  "emergencyAppTitle": "ThoughtEcho - 긴급 복구",
+  "emergencyAppTitle": "TingEcho - 긴급 복구",
   "emergencyModeTitle": "긴급 복구 모드",
   "emergencyAppStartFailedTitle": "앱을 시작하지 못했습니다.",
-  "emergencyAppStartFailedDesc": "ThoughtEcho를 시작하는 동안 심각한 오류가 발생했습니다. 이는 데이터 손상이나 저장 권한 문제로 인해 발생할 수 있습니다.",
+  "emergencyAppStartFailedDesc": "TingEcho를 시작하는 동안 심각한 오류가 발생했습니다. 이는 데이터 손상이나 저장 권한 문제로 인해 발생할 수 있습니다.",
   "emergencyErrorLabel": "오류:",
   "emergencyTechnicalDetails": "기술적인 세부사항",
   "emergencyExitAppButton": "앱 종료",
@@ -208,7 +208,7 @@
   },
   "locationPermissionDenied": "위치 권한이 거부되어 위치 서비스를 활성화할 수 없습니다",
   "enableLocationService": "위치 서비스를 활성화해 주세요",
-  "enableLocationServiceDesc": "ThoughtEcho는 날씨 및 기타 기능을 제공하기 위해 위치 접근 권한이 필요합니다. 시스템 설정에서 위치 서비스를 활성화해 주세요.",
+  "enableLocationServiceDesc": "TingEcho는 날씨 및 기타 기능을 제공하기 위해 위치 접근 권한이 필요합니다. 시스템 설정에서 위치 서비스를 활성화해 주세요.",
   "goToSettings": "설정으로 이동",
   "gettingLocation": "위치 가져오는 중...",
   "locationServiceEnabled": "위치 서비스 활성화됨, 위치 업데이트됨",
@@ -346,7 +346,7 @@
   "navNotes": "노트",
   "navInsights": "인사이트",
   "navSettings": "설정",
-  "appTitleOffline": "ThoughtEcho - 오프라인",
+  "appTitleOffline": "TingEcho - 오프라인",
   "loadingDataPleaseWait": "데이터 로딩 중, 잠시만 기다려 주세요...",
   "noTagsAvailable": "사용 가능한 태그 없음",
   "deleteNote": "노트 삭제",
@@ -447,7 +447,7 @@
   "selectFileFailed": "파일 선택 실패",
   "cannotGetFilePath": "파일 경로를 가져올 수 없습니다. 다시 선택해 주세요.",
   "invalidBackupFile": "유효하지 않은 백업 파일",
-  "invalidBackupFileDesc": "선택한 파일은 유효한 ThoughtEcho 백업 파일이 아닙니다.\n\n올바른 백업 파일을 선택해 주세요.",
+  "invalidBackupFileDesc": "선택한 파일은 유효한 TingEcho 백업 파일이 아닙니다.\n\n올바른 백업 파일을 선택해 주세요.",
   "backupCanceled": "백업 취소됨",
   "restoreCanceled": "복원 취소됨",
   "unknownField": "알 수 없는 필드",
@@ -563,7 +563,7 @@
   "themeStylePaperDesc": "따뜻한 종이, 갈색 먹",
   "themeStylePlain": "소전",
   "themeStylePlainDesc": "차가운 회색 종이, 짙은 청록",
-  "themeStyleGroupSignature": "ThoughtEcho 고유 스타일",
+  "themeStyleGroupSignature": "TingEcho 고유 스타일",
   "themeStyleGroupSystem": "시스템 색상",
   "themeAccent": "먹빛",
   "themeAccentDesc": "종이는 그대로, 붓만 바꾸기",
@@ -1129,7 +1129,7 @@
     }
   },
   "aiAnalysisSource": "AI 분석",
-  "thoughtechoAI": "ThoughtEcho AI",
+  "tingechoAI": "TingEcho AI",
   "savedAsNote": "새 노트로 저장됨",
   "saveAsNoteError": "노트로 저장 실패: {error}",
   "@saveAsNoteError": {
@@ -1634,7 +1634,7 @@
       }
     }
   },
-  "annualReportTitle": "ThoughtEcho 연간 보고서",
+  "annualReportTitle": "TingEcho 연간 보고서",
   "pageIndicator": "{currentPage} / {totalPages}",
   "@pageIndicator": {
     "placeholders": {
@@ -1646,7 +1646,7 @@
       }
     }
   },
-  "shareAnnualReportContent": "나의 {year} ThoughtEcho 회고\n\n📝 {totalQuotes}개의 생각 기록\n💭 1년의 성장과 성찰을 목격함\n\n삶의 조각들을 ThoughtEcho에 기록하며\n#ThoughtEcho #연간회고 #일기",
+  "shareAnnualReportContent": "나의 {year} TingEcho 회고\n\n📝 {totalQuotes}개의 생각 기록\n💭 1년의 성장과 성찰을 목격함\n\n삶의 조각들을 TingEcho에 기록하며\n#TingEcho #연간회고 #일기",
   "@shareAnnualReportContent": {
     "placeholders": {
       "year": {
@@ -1710,7 +1710,7 @@
   "invalidSvgContent": "AI가 반환한 콘텐츠에 유효한 SVG 코드가 포함되어 있지 않습니다.",
   "noFeaturedCards": "아직 추천 카드가 없습니다.",
   "featuredCardGenerationTip": "메모에서 아름다운 공유 카드를 생성하세요. AI 켜짐 = 스마트 디자인, AI 꺼짐 = 내장 템플릿.",
-  "cardFromReport": "ThoughtEcho 정기 보고서의 아름다운 카드",
+  "cardFromReport": "TingEcho 정기 보고서의 아름다운 카드",
   "loadDataFailed": "데이터 로드 실패: {error}",
   "@loadDataFailed": {
     "placeholders": {
@@ -1794,12 +1794,12 @@
   "desktopInstructionsStep1": "1. 새 텍스트 파일을 만들고 내용을 붙여넣습니다.",
   "desktopInstructionsStep2": "2. .html 확장자로 파일을 저장합니다.",
   "desktopInstructionsStep3": "3. 파일을 두 번 클릭하여 브라우저에서 엽니다.",
-  "annualReportHtmlTitle": "ThoughtEcho {year} 연례 보고서",
+  "annualReportHtmlTitle": "TingEcho {year} 연례 보고서",
   "generationTimeLabel": "생성 시간: {time}",
   "noteInfoTitle": "참고 정보",
   "meUser": "나",
   "aiAssistantUser": "Thoughter",
-  "aiAssistantWelcome": "안녕하세요! 저는 ThoughtEcho의 AI 노트 도우미 Thoughter입니다. 이 노트에 대해 궁금한 점이 있다면 무엇이든 물어보세요.",
+  "aiAssistantWelcome": "안녕하세요! 저는 TingEcho의 AI 노트 도우미 Thoughter입니다. 이 노트에 대해 궁금한 점이 있다면 무엇이든 물어보세요.",
   "thinkingInProgress": "생각...",
   "aiMisunderstoodQuestion": "죄송합니다. 이 질문을 이해하지 못했습니다. 다른 방법으로 질문해 보세요.",
   "aiResponseError": "죄송합니다. 응답 중 오류가 발생했습니다: {error}",
@@ -1966,7 +1966,7 @@
   "mergeImport": "병합 가져오기(LWW 전략)",
   "mergeImportDesc": "업데이트 시점에 따라 기존 데이터를 유지하고 백업 데이터와 병합",
   "restoreSuccess": "데이터가 성공적으로 복원되었습니다! 모든 데이터가 업데이트되었습니다.",
-  "importCleanupNotice": "가져오기가 완료되었으나 인식할 수 없는 필드 값 {sanitized}개를 건너뛰었으며, 본문이 비어 있는 {skipped}개의 노트는 가져오지 않았습니다. 이 데이터는 ThoughtEcho에서 생성된 것이 아닙니다.",
+  "importCleanupNotice": "가져오기가 완료되었으나 인식할 수 없는 필드 값 {sanitized}개를 건너뛰었으며, 본문이 비어 있는 {skipped}개의 노트는 가져오지 않았습니다. 이 데이터는 TingEcho에서 생성된 것이 아닙니다.",
   "@importCleanupNotice": {
     "description": "导入后提示：备份文件里含有本应用无法识别的字段值或空笔记",
     "placeholders": {
@@ -2130,7 +2130,7 @@
     }
   },
   "noNearbyDevices": "주변 기기를 찾을 수 없습니다.",
-  "ensureDeviceOnSameNetwork": "대상 장치에도 ThoughtEcho 동기화 페이지가 열려 있는지 확인하세요.\n두 기기 모두 동일한 Wi-Fi 네트워크에 있습니다.",
+  "ensureDeviceOnSameNetwork": "대상 장치에도 TingEcho 동기화 페이지가 열려 있는지 확인하세요.\n두 기기 모두 동일한 Wi-Fi 네트워크에 있습니다.",
   "networkInfoUnknown": "네트워크 정보를 알 수 없음",
   "portNumber": "Port {port}",
   "@portNumber": {
@@ -2810,7 +2810,7 @@
   "guideSmartPushTitle": "노트가 먼저 찾아오게",
   "guideSmartPushDesc": "설정 → 스마트 푸시를 켜면 원하는 시간대에 지난 노트와 그날의 기록을 다시 보여 줍니다.",
   "apkDownloadTitle": "APK 다운로드",
-  "apkDownloading": "Downloading ThoughtEcho {version}...",
+  "apkDownloading": "Downloading TingEcho {version}...",
   "@apkDownloading": {
     "placeholders": {
       "version": {
@@ -2819,7 +2819,7 @@
     }
   },
   "apkDownloadHint": "앱을 종료하지 마세요. 다운로드 후 설치가 자동으로 시작됩니다.",
-  "apkDownloadStarted": "Started downloading ThoughtEcho {version}",
+  "apkDownloadStarted": "Started downloading TingEcho {version}",
   "@apkDownloadStarted": {
     "placeholders": {
       "version": {
@@ -2917,7 +2917,7 @@
   "processingMediaFiles": "미디어 파일 처리 중...",
   "creatingBackupFile": "백업 파일 생성 중...",
   "verifyingBackupFile": "백업 파일 확인 중...",
-  "thoughtEchoBackupFile": "ThoughtEcho 백업 파일",
+  "tingEchoBackupFile": "TingEcho 백업 파일",
   "backupFileReady": "백업 파일이 준비되었습니다. 공유를 통해 저장하세요.",
   "backupCompleteSelectLocation": "백업이 완료되었습니다. 저장 위치를 ​​선택하세요.",
   "zipFile": "ZIP 파일",
@@ -3488,18 +3488,18 @@
   "smartPushAutoStartHint": "일부 장치의 백그라운드 푸시에 필요함",
   "smartPushAutoStartTitle": "자동 시작 설정 가이드",
   "smartPushAutoStartInstructions": "다음 단계를 따르십시오.",
-  "smartPushAutoStartNote": "참고: 인터페이스는 시스템 버전에 따라 약간 다를 수 있습니다. 앱 관리에서 ThoughtEcho를 찾아 자동 시작 및 백그라운드 활동을 허용하세요.",
+  "smartPushAutoStartNote": "참고: 인터페이스는 시스템 버전에 따라 약간 다를 수 있습니다. 앱 관리에서 TingEcho를 찾아 자동 시작 및 백그라운드 활동을 허용하세요.",
   "smartPushUnknownManufacturer": "알 수 없는 장치",
   "iHaveConfigured": "내가 구성한",
   "recommended": "추천",
   "settingsUserManual": "사용 설명서",
-  "settingsUserManualDesc": "ThoughtEcho 기능 사용 방법 알아보기",
+  "settingsUserManualDesc": "TingEcho 기능 사용 방법 알아보기",
   "manualTitle": "사용 설명서",
   "manualLoadFailed": "수동 콘텐츠를 로드하지 못했습니다.",
   "viewing": "보는 중...",
   "backToAnalysis": "분석으로 돌아가기",
   "userGuide": "사용자 가이드",
-  "userGuideDesc": "ThoughtEcho 기능 사용 방법 알아보기",
+  "userGuideDesc": "TingEcho 기능 사용 방법 알아보기",
   "userGuideSearchHint": "이용안내 검색...",
   "userGuideNoResults": "검색결과가 없습니다",
   "userGuideOnlineDoc": "전체 온라인 문서",
@@ -3770,7 +3770,7 @@
   "sentryDisclosureGotIt": "확인했습니다",
   "learnMoreDataCollection": "개인정보 보호 안내",
   "dataCollectionDisclosureTitle": "개인정보 보호 및 데이터 안내",
-  "dataCollectionDisclosureContent": "ThoughtEcho는 로컬 저장 중심의 오프라인 우선 앱입니다. 아래 두 가지 개선 스위치는 모두 기본적으로 꺼져 있으며, 켜지 않으면 외부로 아무것도 전송되지 않습니다.\n\n1. 충돌 및 지연 문제 개선 지원\n• 목적: 앱이 예기치 않게 종료되거나 느려질 때 원인을 파악해 더 빠르게 수정하기 위함입니다.\n• 전송 내용: 오류 유형과 발생 위치, 기기 모델, OS·앱 버전, 화면 로딩 속도 등 앱 상태 정보만 포함되며 개인 기록 내용은 포함되지 않습니다.\n\n2. 익명 사용 경험 개선 프로그램\n• 목적: 어떤 기능이 자주 쓰이는지 파악해 향후 업데이트 우선순위를 정합니다.\n• 전송 내용: 익명의 기능 클릭 및 화면 방문 횟수, OS 및 언어, 앱 버전, 앱 종료 시 사라지는 임시 세션 ID.\n• 집계 방식: 쿠키 미사용, 앱 간 추적 없음, IP 주소 비저장 방식의 오픈소스 통계를 사용합니다.",
+  "dataCollectionDisclosureContent": "TingEcho는 로컬 저장 중심의 오프라인 우선 앱입니다. 아래 두 가지 개선 스위치는 모두 기본적으로 꺼져 있으며, 켜지 않으면 외부로 아무것도 전송되지 않습니다.\n\n1. 충돌 및 지연 문제 개선 지원\n• 목적: 앱이 예기치 않게 종료되거나 느려질 때 원인을 파악해 더 빠르게 수정하기 위함입니다.\n• 전송 내용: 오류 유형과 발생 위치, 기기 모델, OS·앱 버전, 화면 로딩 속도 등 앱 상태 정보만 포함되며 개인 기록 내용은 포함되지 않습니다.\n\n2. 익명 사용 경험 개선 프로그램\n• 목적: 어떤 기능이 자주 쓰이는지 파악해 향후 업데이트 우선순위를 정합니다.\n• 전송 내용: 익명의 기능 클릭 및 화면 방문 횟수, OS 및 언어, 앱 버전, 앱 종료 시 사라지는 임시 세션 ID.\n• 집계 방식: 쿠키 미사용, 앱 간 추적 없음, IP 주소 비저장 방식의 오픈소스 통계를 사용합니다.",
   "viewPrivacyPolicy": "개인정보 처리방침",
   "onboardingUpdateFailed": "데이터 업데이트에 실패했지만 앱을 계속 사용할 수 있습니다",
   "onboardingUpdateProcessFailed": "업데이트 처리에 실패했습니다. 앱을 다시 시작해 주세요",
@@ -3789,7 +3789,7 @@
   "feedbackDiscussionDesc": "질문, 아이디어 공유 및 다른 사용자와의 소통",
   "feedbackSentryTitle": "피드백 보내기 (Sentry)",
   "feedbackSentryDesc": "개발자에게 직접 의견, 제안 또는 버그 보고서 보내기",
-  "sentryDisclosureMessage": "ThoughtEcho 개인정보 처리방침이 업데이트되었으며 웹사이트에서 확인하실 수 있습니다.\n\n앱 충돌을 진단하고 안정성을 향상시키기 위해 오류 진단 기능이 도입되었습니다. 개인정보 보호를 위해 이 기능은 기본적으로 비활성화되어 있으며, '설정 -> 피드백 및 문의'에서 언제든지 활성화할 수 있습니다.\n\n개인정보 처리방침: https://note.shangjinyun.cn/privacy.html",
+  "sentryDisclosureMessage": "TingEcho 개인정보 처리방침이 업데이트되었으며 웹사이트에서 확인하실 수 있습니다.\n\n앱 충돌을 진단하고 안정성을 향상시키기 위해 오류 진단 기능이 도입되었습니다. 개인정보 보호를 위해 이 기능은 기본적으로 비활성화되어 있으며, '설정 -> 피드백 및 문의'에서 언제든지 활성화할 수 있습니다.\n\n개인정보 처리방침: https://note.shangjinyun.cn/privacy.html",
   "feedbackEmailDesc": "shangjinyun@proton.me",
   "feedbackSentryDisabledHint": "먼저 아래에서 「충돌 및 지연 문제 개선 지원」을 켜주세요",
   "noteListDisableCardShadowsExperiment": "[실험 기능] 노트 목록 카드 그림자 비활성화",
@@ -3850,7 +3850,7 @@
   "migrationTargetAncestor": "The selected directory cannot be a parent of the current data directory",
   "migrationTargetNested": "The selected directory cannot be inside the current data directory",
   "viewToolProcess": "View process",
-  "cardSharePrefix": "A beautiful card from ThoughtEcho\n\n",
+  "cardSharePrefix": "A beautiful card from TingEcho\n\n",
   "agentErrorNoProvider": "Select an AI provider and try again.",
   "agentErrorMissingApiKey": "Configure an API key for {providerName}, then try again.",
   "@agentErrorMissingApiKey": {
@@ -4002,7 +4002,7 @@
   "svgContentInvalidFormat": "Invalid SVG format",
   "svgFallbackTitle": "SVG generation failed",
   "svgFallbackHint": "Please try regenerating the card or check your AI configuration",
-  "svgFallbackIdentifier": "ThoughtEcho - Fallback Template",
+  "svgFallbackIdentifier": "TingEcho - Fallback Template",
   "mediaProcessingNone": "No media files to process",
   "mediaProcessingFound": "{total, plural, =1{Found 1 media file} other{Found # media files}}",
   "@mediaProcessingFound": {
@@ -4043,8 +4043,8 @@
   "dailyQuoteNoNetworkRetry": "No network and no local records, tap to retry",
   "dailyQuoteFetchFailedRetry": "Failed to fetch daily quote, tap to retry",
   "smartPushDailyQuoteIndependentNote": "Daily Quote runs independently from Smart Push — each can be enabled or disabled separately.",
-  "excerptIntentEnabled": "Clip to ThoughtEcho",
-  "excerptIntentEnabledDesc": "Allow selected text from browsers or other apps to open ThoughtEcho directly in the non-fullscreen editor",
+  "excerptIntentEnabled": "Clip to TingEcho",
+  "excerptIntentEnabledDesc": "Allow selected text from browsers or other apps to open TingEcho directly in the non-fullscreen editor",
   "annualReportDemo": "Annual Report Demo",
   "manualApiTest": "Manual API Test",
   "manualApiTestTitle": "Manual API Key Test",
@@ -4068,7 +4068,7 @@
   "aiReturnedEmptyContent": "AI returned empty content, please try again",
   "chatWithAiAssistant": "Chat with Thoughter (AI Assistant) to explore note content",
   "messageCopied": "Message copied to clipboard",
-  "anniversaryTitle": "ThoughtEcho · 心迹",
+  "anniversaryTitle": "TingEcho · 婷说",
   "anniversarySubtitle": "Year {years} · Thank you for being with us",
   "@anniversarySubtitle": {
     "placeholders": {
@@ -4078,7 +4078,7 @@
     }
   },
   "anniversaryEnterApp": "Enter App",
-  "anniversaryBannerTitle": "ThoughtEcho Year {years} Anniversary",
+  "anniversaryBannerTitle": "TingEcho Year {years} Anniversary",
   "@anniversaryBannerTitle": {
     "placeholders": {
       "years": {
@@ -4768,7 +4768,7 @@
   "releaseThemeSwitchDesc": "Material stays the default, so upgrading does not change how the app looks. Try a style right here, or change it later in Settings › Theme Settings.",
   "releaseMediaDisplayTitle": "Cleaner Media Layout",
   "releaseMediaDisplayLede": "Photos in the note list now sit neatly as right-side thumbnails; double-tap any card to expand full text and images.",
-  "releaseDiagnosticsNotice": "Since 3.7.0, ThoughtEcho reports anonymous diagnostics when something goes wrong. They are used only to locate and fix problems and never contain note content. You can turn this off at any time in Settings › Feedback & Contact.",
+  "releaseDiagnosticsNotice": "Since 3.7.0, TingEcho reports anonymous diagnostics when something goes wrong. They are used only to locate and fix problems and never contain note content. You can turn this off at any time in Settings › Feedback & Contact.",
   "releasePrivacyNotice": "개인정보 안내가 업데이트되어 '익명 사용 경험 개선 프로그램'의 쉬운 설명이 추가되었습니다. '설정 › 피드백 및 문의'에서 확인할 수 있으며 두 옵션 모두 기본값은 꺼짐입니다.",
   "settingsReleaseNotes": "What's New",
   "settingsReleaseNotesDesc": "See what this version adds",

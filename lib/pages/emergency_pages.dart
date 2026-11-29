@@ -130,7 +130,7 @@ class EmergencyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'ThoughtEcho Emergency',
+      title: 'TingEcho Emergency',
       navigatorKey: navigatorKey,
       localizationsDelegates: const [
         AppLocalizations.delegate,
@@ -529,7 +529,7 @@ class _EmergencyBackupPageState extends State<EmergencyBackupPage> {
       final now = DateTime.now();
       final timestamp =
           '${now.year}${now.month.toString().padLeft(2, '0')}${now.day.toString().padLeft(2, '0')}${now.hour.toString().padLeft(2, '0')}${now.minute.toString().padLeft(2, '0')}';
-      final exportFileName = 'thoughtecho_emergency_$timestamp.db';
+      final exportFileName = 'tingecho_emergency_$timestamp.db';
       final exportFile = File(join(downloadsDir.path, exportFileName));
 
       setState(() {

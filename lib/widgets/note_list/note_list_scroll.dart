@@ -506,8 +506,7 @@ extension _NoteListScrollExtension on NoteListViewState {
     _firstOpenScrollFrameTimings.clear();
     _firstOpenScrollUpdateMicros.clear();
     _firstOpenScrollStopTimer?.cancel();
-    _firstOpenTracer = AppTracer.start(
-        'ThoughtEcho.NoteListView.firstOpenScroll',
+    _firstOpenTracer = AppTracer.start('TingEcho.NoteListView.firstOpenScroll',
         operation: 'ui.scroll.first');
     _ensurePerfTimingsCallback();
     logDebug('首次滑动性能监测开始', source: 'NoteListView.Perf');
@@ -545,7 +544,7 @@ extension _NoteListScrollExtension on NoteListViewState {
         source: 'NoteListView.Perf',
       );
       _firstOpenTracer?.instant(
-          'ThoughtEcho.NoteListView.firstOpenScroll.finalize',
+          'TingEcho.NoteListView.firstOpenScroll.finalize',
           arguments: {
             'frames': frameStats.frames,
             'frameJank': frameStats.jank,
@@ -592,7 +591,7 @@ extension _NoteListScrollExtension on NoteListViewState {
         source: 'NoteListView.Perf',
       );
       _firstOpenTracer?.instant(
-          'ThoughtEcho.NoteListView.firstOpenScroll.finalize',
+          'TingEcho.NoteListView.firstOpenScroll.finalize',
           arguments: {
             'samples': sampleCount,
             'jankIntervals': jankyIntervals,
@@ -625,8 +624,8 @@ extension _NoteListScrollExtension on NoteListViewState {
     _loadMorePerfStopwatch
       ..reset()
       ..start();
-    _loadMoreTracer = AppTracer.start('ThoughtEcho.NoteListView.loadMore',
-        operation: 'ui.load');
+    _loadMoreTracer =
+        AppTracer.start('TingEcho.NoteListView.loadMore', operation: 'ui.load');
     _ensurePerfTimingsCallback();
 
     logDebug(

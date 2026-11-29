@@ -42,7 +42,7 @@ class MDNSDiscoveryService extends ChangeNotifier {
       _client = MDnsClient();
       await _client!.start();
 
-      // 同时扫描 ThoughtEcho 和 LocalSend 服务
+      // 同时扫描 TingEcho 和 LocalSend 服务
       _scanForService(_serviceType);
       _scanForService(_localSendServiceType);
 
@@ -116,7 +116,7 @@ class MDNSDiscoveryService extends ChangeNotifier {
       fingerprint: '$ip:$port', // 临时指纹
       alias: name.isNotEmpty ? name : 'mDNS Device ($ip)',
       deviceModel:
-          serviceType == _localSendServiceType ? 'LocalSend' : 'ThoughtEcho',
+          serviceType == _localSendServiceType ? 'LocalSend' : 'TingEcho',
       deviceType: DeviceType.desktop,
       download: true,
       discoveryMethods: {MulticastDiscovery()},

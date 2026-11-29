@@ -11,7 +11,7 @@ import 'package:thoughtecho/services/media_sync_manifest.dart';
 import 'package:thoughtecho/utils/app_logger.dart';
 
 /// Simple HTTP server for LocalSend protocol
-/// Based on LocalSend's server but simplified for ThoughtEcho
+/// Based on LocalSend's server but simplified for TingEcho
 class LocalSendServer {
   HttpServer? _server;
   late ReceiveController _receiveController;

@@ -30,7 +30,7 @@ TE_PROBE_MODEL=minimax-m3:cloud timeout 900s flutter test --timeout none \
 |---|---|
 | `TE_TEST_API_KEY` / `TE_TEST_BASE_URL` / `TE_TEST_MODEL` 环境变量 | 高 |
 | `AGENT_TEST_*` 环境变量 | 中 |
-| `~/.thoughtecho-dev/agent-test.env`（`chmod 600`） | 低 |
+| `~/.tingecho-dev/agent-test.env`（`chmod 600`） | 低 |
 
 未配置密钥时整组跳过，不会因为缺凭据而失败。
 

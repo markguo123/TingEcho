@@ -5,7 +5,7 @@ import 'package:thoughtecho/theme/app_semantic_colors.dart';
 import 'app_loading_animation.dart';
 
 /// 增强的加载组件
-/// 使用心迹自绘加载动画提供流畅的加载体验
+/// 使用婷说自绘加载动画提供流畅的加载体验
 class EnhancedLoadingWidget extends StatelessWidget {
   final String? message;
   final AppLoadingStyle style;

@@ -2589,7 +2589,7 @@ class WebDAVSyncService extends ChangeNotifier {
         final dbVersion = await txn.getVersion();
         sink.write(
           '{"metadata":${json.encode({
-                'app': '心迹',
+                'app': '婷说',
                 'version': dbVersion,
                 'exportTime': DateTime.now().toIso8601String()
               })},',

@@ -65,7 +65,7 @@ void main() {
       MissingMediaFileReporter.redact(
           '/var/mobile/Containers/Data/Application/123/Documents/image_$i.png');
       MissingMediaFileReporter.redact(
-          'C:\\Users\\User\\AppData\\Local\\ThoughtEcho\\media_$i.jpg');
+          'C:\\Users\\User\\AppData\\Local\\TingEcho\\media_$i.jpg');
     }
     redactStopwatch.stop();
     print(

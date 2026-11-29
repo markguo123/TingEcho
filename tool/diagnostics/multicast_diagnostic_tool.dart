@@ -8,7 +8,7 @@ import 'package:thoughtecho/services/localsend/utils/network_interfaces.dart';
 /// UDP组播诊断工具
 /// 用于测试和诊断设备发现功能的网络连接问题
 class MulticastDiagnosticTool {
-  static const String _testMessage = 'THOUGHTECHO_MULTICAST_TEST';
+  static const String _testMessage = 'TINGECHO_MULTICAST_TEST';
 
   /// 执行完整的组播诊断
   static Future<MulticastDiagnosticResult> runFullDiagnostic() async {

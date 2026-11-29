@@ -128,7 +128,7 @@ enum VersionCheckResult { hasUpdate, noUpdate, error, timeout }
 /// GitHub版本检查服务
 class VersionCheckService {
   static const String _githubApiUrl =
-      'https://api.github.com/repos/Shangjin-Xiao/ThoughtEcho/releases/latest';
+      'https://api.github.com/repos/markguo123/TingEcho/releases/latest';
   static const Duration _defaultTimeout = Duration(seconds: 10);
   static const Duration _backgroundCheckDelay = Duration(seconds: 5);
 
@@ -234,7 +234,7 @@ class VersionCheckService {
           receiveTimeout: timeout ?? _defaultTimeout,
           headers: {
             'Accept': 'application/vnd.github.v3+json',
-            'User-Agent': 'ThoughtEcho-App',
+            'User-Agent': 'TingEcho-App',
           },
         ),
       );

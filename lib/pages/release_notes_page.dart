@@ -212,7 +212,7 @@ class _HeroHeader extends StatelessWidget {
                 Row(
                   children: [
                     Text(
-                      'ThoughtEcho',
+                      'TingEcho',
                       style: theme.textTheme.titleMedium?.copyWith(
                         fontWeight: FontWeight.bold,
                       ),
@@ -934,7 +934,7 @@ class _GitHubReleaseButton extends StatelessWidget {
   const _GitHubReleaseButton();
 
   static const String _latestReleaseUrl =
-      'https://github.com/Shangjin-Xiao/ThoughtEcho/releases/latest';
+      'https://github.com/markguo123/TingEcho/releases/latest';
 
   Future<void> _openGitHub(BuildContext context) async {
     final uri = Uri.parse(_latestReleaseUrl);

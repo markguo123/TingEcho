@@ -12,13 +12,13 @@
   "settingsTelemetryDesc": "預設關閉。開啟後僅統計各功能的使用頻次，幫助安排後續最佳化優先順序；僅限功能使用統計，不涉及個人記錄內容。",
   "sentryRestartHint": "設定已儲存，重啟應用後生效",
   "sentryDisclosureTitle": "隱私政策已更新",
-  "sentryDisclosureMessage": "心跡隱私政策已更新，您可以在官網檢視。\n\n為幫助排查應用閃退與改進使用體驗，我們新增了錯誤診斷日誌收集。為保護您的隱私，該功能預設關閉，您可隨時在“設定 -> 反饋與聯絡”中按需開啟。\n\n隱私政策連結：https://note.shangjinyun.cn/privacy.html",
+  "sentryDisclosureMessage": "婷说隱私政策已更新，您可以在官網檢視。\n\n為幫助排查應用閃退與改進使用體驗，我們新增了錯誤診斷日誌收集。為保護您的隱私，該功能預設關閉，您可隨時在“設定 -> 反饋與聯絡”中按需開啟。\n\n隱私政策連結：https://note.shangjinyun.cn/privacy.html",
   "sentryDisclosureGotIt": "我知道了",
   "learnMoreDataCollection": "隱私保護與詳細說明",
   "dataCollectionDisclosureTitle": "隱私保護與資料說明",
-  "dataCollectionDisclosureContent": "心跡以本地離線記錄為核心。以下兩項改進開關均預設關閉；未開啟時，不會向外部傳送任何統計或故障資訊。\n\n一、幫助發現閃退與卡頓\n• 用途：在應用意外閃退或出現卡頓時協助定位原因，加快修復發布。\n• 傳送內容：錯誤型別與出錯位置、裝置型號、系統版本、應用版本號及頁面載入耗時，僅限應用執行狀態，不涉及個人記錄內容。\n\n二、匿名體驗改進計劃\n• 用途：了解哪些功能更常被使用，方便安排後續最佳化方向。\n• 傳送內容：匿名的功能點選與頁面訪問次數、系統與語言版本、應用版本號及退出即失效的臨時會話編號。\n• 統計方式：採用注重隱私的開源統計方案，不使用 Cookie，不做跨應用追蹤，也不儲存 IP 地址。",
+  "dataCollectionDisclosureContent": "婷说以本地離線記錄為核心。以下兩項改進開關均預設關閉；未開啟時，不會向外部傳送任何統計或故障資訊。\n\n一、幫助發現閃退與卡頓\n• 用途：在應用意外閃退或出現卡頓時協助定位原因，加快修復發布。\n• 傳送內容：錯誤型別與出錯位置、裝置型號、系統版本、應用版本號及頁面載入耗時，僅限應用執行狀態，不涉及個人記錄內容。\n\n二、匿名體驗改進計劃\n• 用途：了解哪些功能更常被使用，方便安排後續最佳化方向。\n• 傳送內容：匿名的功能點選與頁面訪問次數、系統與語言版本、應用版本號及退出即失效的臨時會話編號。\n• 統計方式：採用注重隱私的開源統計方案，不使用 Cookie，不做跨應用追蹤，也不儲存 IP 地址。",
   "viewPrivacyPolicy": "完整隱私政策",
-  "appTitle": "心跡",
+  "appTitle": "婷说",
   "draftRestored": "已自動恢復未儲存的草稿",
   "draftRecoverTitle": "恢復未儲存的草稿",
   "draftRecoverMessage": "檢測到上次有未儲存的編輯內容，是否恢復並繼續編輯？",
@@ -52,7 +52,7 @@
   "languageGerman": "Deutsch",
   "selectLanguage": "選擇語言 / Select Language",
   "onboardingSelectLanguage": "選擇語言",
-  "onboardingWelcome": "歡迎使用心跡",
+  "onboardingWelcome": "歡迎使用婷说",
   "onboardingSubtitle": "你的專屬靈感摘錄本",
   "onboardingDescription": "讓我們一起隨心記錄",
   "onboardingModifyLater": "這些設定可以隨時在應用中修改",
@@ -64,7 +64,7 @@
   "onboardingProviderRecommended": "按你選的語言推薦",
   "onboardingCustomizeTypes": "自定義型別",
   "onboardingAiTitle": "AI 洞察（可選）",
-  "onboardingAiDesc": "配置任意一個 AI 服務後，心跡能為筆記生成摘要、洞察和分享卡片。不配置也不影響記錄。",
+  "onboardingAiDesc": "配置任意一個 AI 服務後，婷说能為筆記生成摘要、洞察和分享卡片。不配置也不影響記錄。",
   "onboardingAiOpenAfter": "完成後帶我去配置",
   "onboardingSkip": "跳過",
   "onboardingNext": "下一步",
@@ -79,7 +79,7 @@
   "onboardingContinueUsing": "繼續使用",
   "onboardingError": "出現問題",
   "onboardingUpdateComplete": "更新完成",
-  "onboardingUpdateSuccess": "心跡已成功更新到新版本\n資料已自動遷移，無需手動操作",
+  "onboardingUpdateSuccess": "婷说已成功更新到新版本\n資料已自動遷移，無需手動操作",
   "onboardingUpdateFailed": "資料更新失敗，但您仍可繼續使用應用",
   "onboardingUpdateProcessFailed": "更新處理失敗，請重啟應用",
   "onboardingEnterApp": "進入應用",
@@ -140,7 +140,7 @@
   "settingsBackupDesc": "備份資料或從備份中恢復",
   "settingsSync": "附近裝置同步",
   "settingsSyncDesc": "在同一 Wi-Fi 下與附近的裝置互傳筆記",
-  "settingsAbout": "關於 心跡 (ThoughtEcho)",
+  "settingsAbout": "關於 婷说 (TingEcho)",
   "settingsAboutSlogan": "你的專屬靈感摘錄本",
   "settingsViewSource": "檢視專案原始碼",
   "settingsVisitWebsite": "訪問官網",
@@ -190,7 +190,7 @@
       }
     }
   },
-  "emergencyRecoveryTitle": "心跡 - 資料恢復",
+  "emergencyRecoveryTitle": "婷说 - 資料恢復",
   "emergencyRecoveryHeading": "資料庫初始化失敗",
   "emergencyRecoveryDescription": "應用無法正常啟動。可能是資料庫損壞或無法訪問。\n\n您可以嘗試備份現有資料以防資料丟失，或嘗試重新啟動應用。",
   "emergencyBackupAndRestoreButton": "備份和恢復資料",
@@ -204,10 +204,10 @@
     }
   },
   "emergencyRecoveryHint": "提示: 如果問題持續存在，可能需要重新安裝應用。請確保在此之前備份您的資料。",
-  "emergencyAppTitle": "心跡 - 緊急恢復",
+  "emergencyAppTitle": "婷说 - 緊急恢復",
   "emergencyModeTitle": "緊急恢復模式",
   "emergencyAppStartFailedTitle": "應用啟動失敗",
-  "emergencyAppStartFailedDesc": "心跡應用啟動過程中發生嚴重錯誤。這可能是由於資料損壞或者儲存許可權問題導致。",
+  "emergencyAppStartFailedDesc": "婷说應用啟動過程中發生嚴重錯誤。這可能是由於資料損壞或者儲存許可權問題導致。",
   "emergencyErrorLabel": "錯誤資訊:",
   "emergencyTechnicalDetails": "技術詳情",
   "emergencyExitAppButton": "退出應用",
@@ -249,7 +249,7 @@
   },
   "locationPermissionDenied": "位置許可權被拒絕，無法啟用位置服務",
   "enableLocationService": "請啟用位置服務",
-  "enableLocationServiceDesc": "心跡需要訪問您的位置以提供天氣等功能。請在系統設定中啟用位置服務。",
+  "enableLocationServiceDesc": "婷说需要訪問您的位置以提供天氣等功能。請在系統設定中啟用位置服務。",
   "goToSettings": "去設定",
   "gettingLocation": "正在獲取位置...",
   "locationServiceEnabled": "位置服務已啟用，位置已更新",
@@ -389,7 +389,7 @@
   "navNotes": "記錄",
   "navInsights": "洞察",
   "navSettings": "設定",
-  "appTitleOffline": "心跡 - 無網路",
+  "appTitleOffline": "婷说 - 無網路",
   "loadingDataPleaseWait": "正在載入資料，請稍等...",
   "noTagsAvailable": "暫無標籤資料",
   "deleteNote": "刪除筆記",
@@ -481,7 +481,7 @@
   "formatInfo": "格式說明",
   "formatInfoDesc": "ZIP 格式包含完整筆記與媒體檔案；舊版 JSON 格式僅包含純文字資料",
   "compatibility": "相容性",
-  "compatibilityDesc": "支援匯入心跡 ZIP 完整備份包及舊版 JSON 純文字備份",
+  "compatibilityDesc": "支援匯入婷说 ZIP 完整備份包及舊版 JSON 純文字備份",
   "confirmRestore": "確認還原",
   "confirmMergeImport": "確認合併匯入",
   "startMerge": "開始合併",
@@ -492,7 +492,7 @@
   "selectFileFailed": "選擇檔案失敗",
   "cannotGetFilePath": "無法讀取所選檔案路徑，請重新選擇或檢查系統的檔案訪問許可權",
   "invalidBackupFile": "無效的備份檔案",
-  "invalidBackupFileDesc": "無法識別所選檔案。請確認檔案格式為 .zip 或 .json，且屬於心跡（ThoughtEcho）匯出的備份資料。",
+  "invalidBackupFileDesc": "無法識別所選檔案。請確認檔案格式為 .zip 或 .json，且屬於婷说（TingEcho）匯出的備份資料。",
   "backupCanceled": "備份已取消",
   "restoreCanceled": "還原已取消",
   "unknownField": "未知欄位",
@@ -1223,7 +1223,7 @@
     }
   },
   "aiAnalysisSource": "AI分析",
-  "thoughtechoAI": "心跡AI",
+  "tingechoAI": "婷说AI",
   "savedAsNote": "已儲存為新筆記",
   "saveAsNoteError": "儲存為筆記失敗: {error}",
   "@saveAsNoteError": {
@@ -1729,7 +1729,7 @@
       }
     }
   },
-  "annualReportTitle": "ThoughtEcho 年度報告",
+  "annualReportTitle": "TingEcho 年度報告",
   "pageIndicator": "{currentPage} / {totalPages}",
   "@pageIndicator": {
     "placeholders": {
@@ -1741,7 +1741,7 @@
       }
     }
   },
-  "shareAnnualReportContent": "我的{year}年心跡回顧\n\n📝 記錄了 {totalQuotes} 條心跡\n💭 見證了一年的成長與思考\n\n在ThoughtEcho中記錄生活的點點滴滴\n#心跡 #年度回顧 #ThoughtEcho",
+  "shareAnnualReportContent": "我的{year}年婷说回顧\n\n📝 記錄了 {totalQuotes} 條婷说\n💭 見證了一年的成長與思考\n\n在TingEcho中記錄生活的點點滴滴\n#婷说 #年度回顧 #TingEcho",
   "@shareAnnualReportContent": {
     "placeholders": {
       "year": {
@@ -1798,15 +1798,15 @@
   "aiCardGenerationDisabledLog": "AI卡片生成已關閉，使用本地模板生成",
   "missingGalleryPermission": "沒有相簿訪問許可權，請在設定中開啟許可權",
   "desktopGalleryNotSupported": "桌面端暫不支援直接儲存到相簿，建議使用分享功能",
-  "cardFileNamePrefix": "心跡_Card",
+  "cardFileNamePrefix": "婷说_Card",
   "aiProviderConfigMissing": "未找到可用的AI提供商配置",
   "aiSvgEmpty": "AI返回了空的SVG內容",
   "unsafeSvgContent": "SVG內容包含不安全的元素",
   "invalidSvgContent": "AI返回的內容不包含有效的SVG程式碼",
   "noFeaturedCards": "暫無精選卡片",
   "featuredCardGenerationTip": "根據筆記內容生成精美分享卡片：開啟 AI 為智慧設計排版，關閉則使用內建精選模板",
-  "cardFromReport": "來自心跡週期報告的精美卡片",
-  "cardSharePrefix": "來自心跡的精美卡片\n\n",
+  "cardFromReport": "來自婷说週期報告的精美卡片",
+  "cardSharePrefix": "來自婷说的精美卡片\n\n",
   "loadDataFailed": "載入資料失敗: {error}",
   "@loadDataFailed": {
     "placeholders": {
@@ -1890,7 +1890,7 @@
   "desktopInstructionsStep1": "1. 新建文字檔案，貼上內容",
   "desktopInstructionsStep2": "2. 將檔案儲存為 .html 格式",
   "desktopInstructionsStep3": "3. 雙擊檔案在瀏覽器中開啟",
-  "annualReportHtmlTitle": "心跡 {year} 年度報告",
+  "annualReportHtmlTitle": "婷说 {year} 年度報告",
   "generationTimeLabel": "生成時間: {time}",
   "noteInfoTitle": "筆記資訊",
   "meUser": "我",
@@ -2136,7 +2136,7 @@
   "mergeImport": "合併匯入 (LWW策略)",
   "mergeImportDesc": "保留現有資料，與備份資料按更新時間合併",
   "restoreSuccess": "資料還原成功！所有資料已更新。",
-  "importCleanupNotice": "匯入完成，但有 {sanitized} 處欄位值無法識別、已忽略；{skipped} 條正文為空的筆記未匯入。這些資料不是心跡產生的。",
+  "importCleanupNotice": "匯入完成，但有 {sanitized} 處欄位值無法識別、已忽略；{skipped} 條正文為空的筆記未匯入。這些資料不是婷说產生的。",
   "@importCleanupNotice": {
     "description": "匯入後提示：備份檔案裡含有本應用無法識別的欄位值或空筆記",
     "placeholders": {
@@ -2305,7 +2305,7 @@
     }
   },
   "noNearbyDevices": "未發現附近裝置",
-  "ensureDeviceOnSameNetwork": "請確保目標裝置也開啟了心跡同步頁\n並且兩臺裝置在同一WiFi網路中",
+  "ensureDeviceOnSameNetwork": "請確保目標裝置也開啟了婷说同步頁\n並且兩臺裝置在同一WiFi網路中",
   "networkInfoUnknown": "網路資訊未知",
   "portNumber": "埠 {port}",
   "@portNumber": {
@@ -3001,9 +3001,9 @@
   "guideTrashLocationTitle": "回收站位置",
   "guideTrashLocationDesc": "筆記已移到回收站\n可在「設定」中找到回收站並恢復",
   "guideSmartPushTitle": "讓筆記回來找你",
-  "guideSmartPushDesc": "在「設定 → 智慧推送」裡開啟後，心跡會在你選的時段，把往年今日和值得重讀的舊筆記推送給你。",
+  "guideSmartPushDesc": "在「設定 → 智慧推送」裡開啟後，婷说會在你選的時段，把往年今日和值得重讀的舊筆記推送給你。",
   "apkDownloadTitle": "下載APK",
-  "apkDownloading": "正在下載 ThoughtEcho {version}...",
+  "apkDownloading": "正在下載 TingEcho {version}...",
   "@apkDownloading": {
     "placeholders": {
       "version": {
@@ -3012,7 +3012,7 @@
     }
   },
   "apkDownloadHint": "請勿退出程式，下載完成後將自動開始安裝",
-  "apkDownloadStarted": "開始下載 ThoughtEcho {version}",
+  "apkDownloadStarted": "開始下載 TingEcho {version}",
   "@apkDownloadStarted": {
     "placeholders": {
       "version": {
@@ -3117,7 +3117,7 @@
   "processingMediaFiles": "正在處理媒體檔案...",
   "creatingBackupFile": "正在建立備份檔案...",
   "verifyingBackupFile": "正在驗證備份檔案...",
-  "thoughtEchoBackupFile": "心跡備份檔案",
+  "tingEchoBackupFile": "婷说備份檔案",
   "backupFileReady": "備份檔案已準備就緒，請透過分享儲存",
   "backupCompleteSelectLocation": "備份完成，請選擇儲存位置",
   "zipFile": "ZIP 檔案",
@@ -3202,7 +3202,7 @@
   "svgContentInvalidFormat": "無效的SVG格式",
   "svgFallbackTitle": "SVG生成失敗",
   "svgFallbackHint": "請嘗試重新生成或檢查AI配置",
-  "svgFallbackIdentifier": "心跡 - 備用模板",
+  "svgFallbackIdentifier": "婷说 - 備用模板",
   "cardGenerating": "正在生成卡片...",
   "generatingCards": "正在生成卡片...",
   "loadMoreCards": "載入更多卡片",
@@ -3769,7 +3769,7 @@
   "smartPushAutoStartHint": "部分 Android 裝置需要開啟自啟動許可權以保證後臺準時推送",
   "smartPushAutoStartTitle": "自啟動設定指引",
   "smartPushAutoStartInstructions": "請按以下步驟操作：",
-  "smartPushAutoStartNote": "注意：不同系統版本介面可能略有差異，請在應用管理中找到心跡並允許自啟動和後臺執行。",
+  "smartPushAutoStartNote": "注意：不同系統版本介面可能略有差異，請在應用管理中找到婷说並允許自啟動和後臺執行。",
   "smartPushUnknownManufacturer": "未知裝置",
   "iHaveConfigured": "我已設定",
   "recommended": "推薦",
@@ -3789,13 +3789,13 @@
   "clearFavoriteFailed": "清除收藏失敗",
   "moreOptions": "更多選項",
   "settingsUserManual": "使用者手冊",
-  "settingsUserManualDesc": "瞭解如何使用心跡的各項功能",
+  "settingsUserManualDesc": "瞭解如何使用婷说的各項功能",
   "manualTitle": "使用者手冊",
   "manualLoadFailed": "無法載入手冊內容",
   "viewing": "檢視中...",
   "backToAnalysis": "回到分析",
   "userGuide": "使用者指南",
-  "userGuideDesc": "瞭解如何使用心跡的各項功能",
+  "userGuideDesc": "瞭解如何使用婷说的各項功能",
   "userGuideSearchHint": "搜尋使用者指南...",
   "userGuideNoResults": "未找到相關內容",
   "userGuideOnlineDoc": "完整線上文件",
@@ -3831,8 +3831,8 @@
   "saveDefaultValue": "儲存",
   "defaultValueSaved": "預設值已儲存",
   "defaultValueCleared": "預設值已清除",
-  "excerptIntentEnabled": "摘錄到心跡",
-  "excerptIntentEnabledDesc": "允許從瀏覽器或其他應用選中文字後直接跳轉到心跡，並開啟非全螢幕編輯器",
+  "excerptIntentEnabled": "摘錄到婷说",
+  "excerptIntentEnabledDesc": "允許從瀏覽器或其他應用選中文字後直接跳轉到婷说，並開啟非全螢幕編輯器",
   "citySelectedWeatherUpdated": "已選擇城市：{cityName}，天氣已更新",
   "@citySelectedWeatherUpdated": {
     "placeholders": {
@@ -3894,7 +3894,7 @@
   "aiReturnedEmptyContent": "AI返回了空內容，請重試",
   "chatWithAiAssistant": "與 Thoughter (AI 助手) 對話，深入探討筆記內容",
   "messageCopied": "訊息已複製到剪貼簿",
-  "anniversaryTitle": "心跡 · ThoughtEcho",
+  "anniversaryTitle": "婷说 · TingEcho",
   "anniversarySubtitle": "{years} 週年 · 感恩有你，一路同行",
   "@anniversarySubtitle": {
     "placeholders": {
@@ -3904,7 +3904,7 @@
     }
   },
   "anniversaryEnterApp": "進入應用",
-  "anniversaryBannerTitle": "心跡 ThoughtEcho {years} 週年",
+  "anniversaryBannerTitle": "婷说 TingEcho {years} 週年",
   "@anniversaryBannerTitle": {
     "placeholders": {
       "years": {
@@ -4208,7 +4208,7 @@
     }
   },
   "searchChatHistory": "搜尋對話...",
-  "dynamicInsightStats": "你已記錄 {count} 條心跡，最近 7 天新增 {recentCount} 條。",
+  "dynamicInsightStats": "你已記錄 {count} 條婷说，最近 7 天新增 {recentCount} 條。",
   "@dynamicInsightStats": {
     "placeholders": {
       "count": {
@@ -4741,7 +4741,7 @@
   "releaseFootprintsPickerTitle": "附近地點選擇",
   "releaseFootprintsPickerDesc": "支援直接搜尋附近地點，自動整理為清晰的「市·區」地名，記錄位置更省心。",
   "releaseFootprintsMemoryTitle": "地圖足跡回憶",
-  "releaseFootprintsMemoryDesc": "在探索頁開啟地圖，沿途回看曾在不同地點寫下的心跡。",
+  "releaseFootprintsMemoryDesc": "在探索頁開啟地圖，沿途回看曾在不同地點寫下的筆記。",
   "releaseDreamingTitle": "Thoughter 夢境整理",
   "releaseDreamingLede": "在後臺輕柔提煉你的文風偏好，讓陪伴更契合。",
   "releaseDreamingIdleTitle": "空閒時整理",
@@ -4770,7 +4770,7 @@
   "releaseThemeSwitchDesc": "預設仍是 Material，可在此試用或在設定中隨時調整。",
   "releaseMediaDisplayTitle": "圖文排版更清爽",
   "releaseMediaDisplayLede": "列表中的配圖改為右側緊湊縮圖，圖文錯落更整潔；雙擊卡片即可隨時展開全文與大圖。",
-  "releaseDiagnosticsNotice": "自 3.7.0 起，心跡支援匿名錯誤診斷上報以定位問題，不含筆記內容。可在「設定 › 反饋與聯絡」中關閉。",
+  "releaseDiagnosticsNotice": "自 3.7.0 起，婷说支援匿名錯誤診斷上報以定位問題，不含筆記內容。可在「設定 › 反饋與聯絡」中關閉。",
   "releasePrivacyNotice": "隱私說明已更新，補充了「匿名體驗改進計劃」的通俗說明，可在「設定 › 反饋與聯絡」檢視；兩項開關均預設關閉。",
   "settingsReleaseNotes": "更新內容",
   "settingsReleaseNotesDesc": "檢視本版本新增的功能",
@@ -4995,7 +4995,7 @@
   "aiTierPrimaryTasksHint": "負責 Thoughter 對話、週期回顧洞察、AI 卡片生成",
   "aiTierPrimarySelectSheetTitle": "選擇主力模型",
   "aiTierLightTitle": "輕量模型",
-  "aiTierLightTasksHint": "負責每日心跡提示、對話標題生成、長期記憶整理",
+  "aiTierLightTasksHint": "負責每日婷说提示、對話標題生成、長期記憶整理",
   "aiTierFollowingPrimary": "跟隨主力（{provider}）",
   "@aiTierFollowingPrimary": {
     "placeholders": {
@@ -5031,7 +5031,7 @@
   "lightModelBadge": "輕量",
   "aiTaskRoutingSectionTitle": "按功能自選模型",
   "aiTaskRoutingSectionDesc": "未單獨指定的功能會自動跟隨上方「使用中」的主力服務，互不影響。",
-  "aiTaskDailyInsightTitle": "每日心跡提示",
+  "aiTaskDailyInsightTitle": "每日婷说提示",
   "aiTaskPeriodicInsightTitle": "週期回顧洞察",
   "aiTaskDreamingTitle": "長期記憶整理",
   "aiTaskAgentTitle": "Thoughter 對話",

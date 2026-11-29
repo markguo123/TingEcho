@@ -95,6 +95,48 @@ void main() {
       await db.close();
     });
 
+    test('comparison position uses date and ID order of visible tag notes',
+        () async {
+      const date = '2026-01-02T00:00:00Z';
+      final batch = db.batch();
+      for (final (id, tags, deleted) in [
+        ('a', ['practice'], 0),
+        ('b', ['practice', DatabaseService.hiddenTagId], 0),
+        ('c', ['practice'], 1),
+        ('d', ['practice'], 0),
+        ('e', ['other'], 0),
+      ]) {
+        batch.insert('quotes', {
+          'id': id,
+          'content': id,
+          'date': date,
+          'is_deleted': deleted,
+        });
+        for (final tag in tags) {
+          batch.insert('quote_tags', {'quote_id': id, 'tag_id': tag});
+        }
+      }
+      await batch.commit(noResult: true);
+
+      Future<int?> offset(String id, {bool newestFirst = false}) =>
+          service.getVisibleTagQuoteOffset(
+            tagId: 'practice',
+            quoteId: id,
+            newestFirst: newestFirst,
+          );
+
+      expect(await offset('d'), 1);
+      expect(await offset('d', newestFirst: true), 0);
+      expect(await offset('a', newestFirst: true), 1);
+      expect(await offset('b'), isNull);
+      expect(await offset('c'), isNull);
+      expect(await offset('e'), isNull);
+
+      await db.update('quotes', {'is_deleted': 0},
+          where: 'id = ?', whereArgs: ['c']);
+      expect(await offset('d'), 2);
+    });
+
     group('Single tag filter', () {
       test('should return only notes with the specified tag', () async {
         final tagA = 'tag-a';

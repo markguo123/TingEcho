@@ -228,8 +228,8 @@ jobs:
           $buildType = "${{ inputs.build_type || 'release' }}"
           $buildPath = if ($buildType -eq "release") { "build/windows/x64/runner/Release" } else { "build/windows/x64/runner/Profile" }
           
-          if (!(Test-Path "$buildPath/thoughtecho.exe")) {
-            Write-Error "Windows构建文件不存在: $buildPath/thoughtecho.exe"
+          if (!(Test-Path "$buildPath/tingecho.exe")) {
+            Write-Error "Windows构建文件不存在: $buildPath/tingecho.exe"
             "msix_success=false" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
             exit 1
           }
@@ -243,8 +243,8 @@ jobs:
           if ($exitCode -eq 0) {
             # 检查MSIX文件是否实际创建成功（尝试多个可能的文件名）
             $possibleMsixPaths = @(
-              "build/windows/x64/runner/Release/ThoughtEcho-Setup.msix",
-              "build/windows/x64/runner/Release/thoughtecho.msix"
+              "build/windows/x64/runner/Release/TingEcho-Setup.msix",
+              "build/windows/x64/runner/Release/tingecho.msix"
             )
             
             $msixPath = $null
@@ -319,12 +319,12 @@ jobs:
         else {
             Write-Host "⚠️ 输出路径未找到MSIX，尝试在构建目录搜索..." -ForegroundColor Yellow
             $possiblePaths = @(
-                "build/windows/x64/runner/Release/ThoughtEcho-Setup.msix",
-                "build/windows/x64/runner/Release/thoughtecho.msix",
-                "build/windows/runner/Release/ThoughtEcho-Setup.msix",
-                "build/windows/runner/Release/thoughtecho.msix",
-                "build/windows/x64/ThoughtEcho-Setup.msix",
-                "build/windows/x64/thoughtecho.msix"
+                "build/windows/x64/runner/Release/TingEcho-Setup.msix",
+                "build/windows/x64/runner/Release/tingecho.msix",
+                "build/windows/runner/Release/TingEcho-Setup.msix",
+                "build/windows/runner/Release/tingecho.msix",
+                "build/windows/x64/TingEcho-Setup.msix",
+                "build/windows/x64/tingecho.msix"
             )
             
             foreach ($path in $possiblePaths) {
@@ -339,7 +339,7 @@ jobs:
         
         # 如果找到MSIX文件，移出构建目录并设置输出（避免后续打便携版 ZIP 时把 MSIX 套娃打进去）
         if ($msixFound) {
-            $msixName = "thoughtecho-windows-x64-v$version-$buildType.msix"
+            $msixName = "tingecho-windows-x64-v$version-$buildType.msix"
             Move-Item -Path $sourceMsixPath -Destination $msixName -Force
             Remove-Item -Path "$buildPath/*.msix" -Force -ErrorAction SilentlyContinue
             
@@ -369,7 +369,7 @@ jobs:
       shell: pwsh
       run: |
         $buildPath = "${{ steps.artifacts.outputs.build_path }}"
-        $zipPath = "thoughtecho-windows-x64-portable.zip"
+        $zipPath = "tingecho-windows-x64-portable.zip"
         Get-ChildItem -Path $buildPath -Exclude "*.msix" | Compress-Archive -DestinationPath $zipPath -Force
         "zip_path=$zipPath" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
       id: zip_portable
@@ -377,7 +377,7 @@ jobs:
     - name: Upload Windows portable zip
       uses: actions/upload-artifact@v7
       with:
-        name: thoughtecho-windows-${{ inputs.build_type || 'release' }}-portable
+        name: tingecho-windows-${{ inputs.build_type || 'release' }}-portable
         path: ${{ steps.zip_portable.outputs.zip_path }}
         archive: false
         if-no-files-found: error
@@ -387,7 +387,7 @@ jobs:
       if: steps.artifacts.outputs.has_msix == 'true'
       uses: actions/upload-artifact@v7
       with:
-        name: thoughtecho-windows-${{ inputs.build_type || 'release' }}-msix
+        name: tingecho-windows-${{ inputs.build_type || 'release' }}-msix
         path: ${{ steps.artifacts.outputs.msix_name }}
         archive: false
         if-no-files-found: error
@@ -421,7 +421,7 @@ jobs:
         Write-Output "" >> $env:GITHUB_STEP_SUMMARY
         Write-Output "### 📥 下载说明" >> $env:GITHUB_STEP_SUMMARY
         Write-Output "1. 在Actions页面的Artifacts部分下载对应的发布包" >> $env:GITHUB_STEP_SUMMARY
-        Write-Output "2. **Windows应用**: 下载后直接运行 thoughtecho.exe" >> $env:GITHUB_STEP_SUMMARY
+        Write-Output "2. **Windows应用**: 下载后直接运行 tingecho.exe" >> $env:GITHUB_STEP_SUMMARY
         
         if ($hasMsix) {
             Write-Output "3. **MSIX包**: 双击安装到系统（推荐）" >> $env:GITHUB_STEP_SUMMARY

@@ -209,10 +209,10 @@ jobs:
             fi
           done
 
-          # 32 位兼容包重命名为 thoughtecho-v7a-arm32Compat-release.apk
+          # 32 位兼容包重命名为 tingecho-v7a-arm32Compat-release.apk
           # 确保字母序排在 standard64 后面，避免仅按字母序挑包的旧版客户端误抓 32 位包
-          if [[ -f dist/thoughtecho-arm32Compat-release.apk ]]; then
-            mv -v dist/thoughtecho-arm32Compat-release.apk dist/thoughtecho-v7a-arm32Compat-release.apk
+          if [[ -f dist/tingecho-arm32Compat-release.apk ]]; then
+            mv -v dist/tingecho-arm32Compat-release.apk dist/tingecho-v7a-arm32Compat-release.apk
           fi
 
           echo "### 待发布产物" >> "$GITHUB_STEP_SUMMARY"
@@ -269,7 +269,7 @@ jobs:
             echo "使用仓库内的发布说明：$NOTES_FILE"
           else
             {
-              echo "## 心迹 ThoughtEcho v${VERSION}"
+              echo "## 婷说 TingEcho v${VERSION}"
               echo ""
               echo "本次发布尚未撰写发布说明。"
             } > "$out"
@@ -283,9 +283,9 @@ jobs:
             echo ""
             echo "### 下载"
             echo ""
-            echo "- **Windows**：建议从 [Microsoft Store](https://apps.microsoft.com/detail/9NC7GDG6KFMC) 安装（可自动更新），或下载免安装便携版 \`thoughtecho-windows-x64-portable.zip\` 解压即用"
-            echo "- **Android**：下载 \`thoughtecho-standard64-release.apk\`（64 位，绝大多数设备）；老设备用 \`thoughtecho-v7a-arm32Compat-release.apk\`"
-            echo "- **iOS**：\`ThoughtEcho-unsigned.ipa\` 未签名，需自行签名侧载，尚未上架 App Store"
+            echo "- **Windows**：建议从 [Microsoft Store](https://apps.microsoft.com/detail/9NC7GDG6KFMC) 安装（可自动更新），或下载免安装便携版 \`tingecho-windows-x64-portable.zip\` 解压即用"
+            echo "- **Android**：下载 \`tingecho-standard64-release.apk\`（64 位，绝大多数设备）；老设备用 \`tingecho-v7a-arm32Compat-release.apk\`"
+            echo "- **iOS**：\`TingEcho-unsigned.ipa\` 未签名，需自行签名侧载，尚未上架 App Store"
             echo ""
             echo "完整下载指引：https://note.shangjinyun.cn/dl"
             echo ""
@@ -322,7 +322,7 @@ jobs:
           args=(
             "$tag_name"
             dist/*
-            --title "心迹 ThoughtEcho v${VERSION}"
+            --title "婷说 TingEcho v${VERSION}"
             --notes-file "$BODY_FILE"
           )
 
@@ -341,7 +341,7 @@ jobs:
           if gh release view "$tag_name" >/dev/null 2>&1; then
             echo "::notice::Release $tag_name 已存在，更新元数据并上传/覆盖产物"
             gh release edit "$tag_name" \
-              --title "心迹 ThoughtEcho v${VERSION}" \
+              --title "婷说 TingEcho v${VERSION}" \
               --notes-file "$BODY_FILE"
             if [[ "$PRERELEASE" == "true" ]]; then
               gh release edit "$tag_name" --prerelease

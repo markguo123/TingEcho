@@ -125,7 +125,7 @@ void main() {
       expect(toolbarRenderObject.debugNeedsPaint, isFalse);
 
       // Trigger text modification in the editor
-      controller.document.insert(0, 'Hello ThoughtEcho');
+      controller.document.insert(0, 'Hello TingEcho');
       expect(toolbarRenderObject.debugNeedsPaint, isFalse);
 
       await tester.pump();

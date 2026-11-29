@@ -7,7 +7,7 @@ param(
     [string]$MsixPath = ""
 )
 
-Write-Host "=== ThoughtEcho MSIX 包验证工具 ===" -ForegroundColor Cyan
+Write-Host "=== TingEcho MSIX 包验证工具 ===" -ForegroundColor Cyan
 Write-Host ""
 
 # 如果未指定路径，尝试查找
@@ -15,10 +15,10 @@ if ([string]::IsNullOrEmpty($MsixPath)) {
     Write-Host "未指定 MSIX 路径，正在搜索..." -ForegroundColor Yellow
     
     $possiblePaths = @(
-        "build/windows/x64/runner/Release/ThoughtEcho-Setup.msix",
-        "build/windows/x64/runner/Release/thoughtecho.msix",
-        "ThoughtEcho-Setup.msix",
-        "thoughtecho.msix"
+        "build/windows/x64/runner/Release/TingEcho-Setup.msix",
+        "build/windows/x64/runner/Release/tingecho.msix",
+        "TingEcho-Setup.msix",
+        "tingecho.msix"
     )
     
     foreach ($path in $possiblePaths) {
@@ -56,7 +56,7 @@ $EXPECTED_PUBLISHER_DISPLAY_NAME = "Shangjinyun"
 $EXPECTED_PFN = "Shangjinyun.330094822087A_q4mj6h6cp1xbc"
 
 # 创建临时目录解压 MSIX
-$tempDir = Join-Path $env:TEMP "ThoughtEcho_MSIX_Verify_$(Get-Random)"
+$tempDir = Join-Path $env:TEMP "TingEcho_MSIX_Verify_$(Get-Random)"
 New-Item -ItemType Directory -Path $tempDir -Force | Out-Null
 
 try {

@@ -2,7 +2,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 
-/// 心迹自绘的空状态动画样式。
+/// 婷说自绘的空状态动画样式。
 ///
 /// 与 `AppLoadingStyle` 同一套做法：[CustomPainter] 实时绘制、颜色只取自
 /// [ColorScheme]，在单位坐标里作画并按 [viewport] 缩放，因此亮暗色、动态取色

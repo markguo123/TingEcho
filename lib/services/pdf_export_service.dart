@@ -53,8 +53,8 @@ class PdfExportService {
     BuildContext context,
   ) async {
     final pdf = pw.Document(
-      title: "ThoughtEcho Notes Export",
-      author: "ThoughtEcho",
+      title: "TingEcho Notes Export",
+      author: "TingEcho",
       theme: pw.ThemeData.withFont(
         base: fontSet.regular,
         bold: fontSet.bold,
@@ -86,8 +86,8 @@ class PdfExportService {
 
     final isZh = Localizations.maybeLocaleOf(context)?.languageCode == 'zh';
     final headerTitle = isZh
-        ? "心迹 — 你的专属灵感摘录本"
-        : "ThoughtEcho — Your Personal Inspiration Notebook";
+        ? "婷说 — 你的专属灵感摘录本"
+        : "TingEcho — Your Personal Inspiration Notebook";
 
     // 3. 组装 PDF 页面布局
     pdf.addPage(

@@ -727,8 +727,7 @@ class LocationService extends ChangeNotifier {
       url,
       headers: {
         'Accept-Language': acceptLanguage,
-        'User-Agent':
-            'ThoughtEcho/3.4 (https://github.com/Shangjin-Xiao/ThoughtEcho)',
+        'User-Agent': 'TingEcho/3.4 (https://github.com/markguo123/TingEcho)',
       },
       timeoutSeconds: 15,
     );
@@ -1032,8 +1031,7 @@ class LocationService extends ChangeNotifier {
         url,
         headers: {
           'Accept-Language': acceptLanguage,
-          'User-Agent':
-              'ThoughtEcho/3.4 (https://github.com/Shangjin-Xiao/ThoughtEcho)',
+          'User-Agent': 'TingEcho/3.4 (https://github.com/markguo123/TingEcho)',
         },
         timeoutSeconds: 8,
       );

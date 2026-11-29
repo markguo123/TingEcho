@@ -95,7 +95,7 @@ void main() {
       final progress = <int>[];
 
       try {
-        await sourceFile.writeAsString('ThoughtEcho backup');
+        await sourceFile.writeAsString('TingEcho backup');
 
         await ZipStreamProcessor.createZipStreaming(
           zipPath,

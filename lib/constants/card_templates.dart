@@ -27,7 +27,7 @@ class CardTemplates {
   /// 现代化知识卡片模板
   /// 特点：极光渐变背景，磨砂玻璃质感，高对比度文字
   static String knowledgeTemplate({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required String content,
     String? author,
     String? date,
@@ -105,7 +105,7 @@ class CardTemplates {
   /// SOTA 现代旗舰模板 (SOTA Modern)
   /// 特点：顶级弥散背景，极致排版，动态阴影，完整图标化元数据
   static String sotaModernTemplate({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required String content,
     String? author,
     String? date,
@@ -198,7 +198,7 @@ class CardTemplates {
   /// 正念/自然模板
   /// 特点：有机流体形状，大地色系，纸张质感，SOTA 柔和度
   static String mindfulTemplate({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required String content,
     String? author,
     String? date,
@@ -272,7 +272,7 @@ class CardTemplates {
   /// 霓虹赛博模板
   /// 特点：暗黑网格，霓虹线条，等宽字体，SOTA 科技感
   static String neonCyberTemplate({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required String content,
     String? author,
     String? date,
@@ -359,7 +359,7 @@ class CardTemplates {
   /// 引用卡片模板
   /// 特点：暖色调，大引号装饰，强调作者
   static String quoteTemplate({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required String content,
     String? author,
     String? date,
@@ -432,7 +432,7 @@ class CardTemplates {
   /// 哲学思考卡片模板
   /// 特点：深邃星空，思考泡泡，沉浸感
   static String philosophicalTemplate({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required String content,
     String? author,
     String? date,
@@ -506,7 +506,7 @@ ${_renderTextLines(textLines, 200.0, contentStartY, _contentFontSize, '#f8fafc',
   /// 简约卡片模板
   /// 特点：极简黑白灰，重点突出，留白
   static String minimalistTemplate({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required String content,
     String? author,
     String? date,
@@ -570,7 +570,7 @@ ${_renderTextLines(textLines, 200.0, contentStartY, _contentFontSize, '#f8fafc',
   /// 自然卡片模板
   /// 特点：绿色系，有机形状，清新自然
   static String natureTemplate({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required String content,
     String? author,
     String? date,
@@ -632,7 +632,7 @@ ${_renderTextLines(textLines, 200.0, contentStartY, _contentFontSize, '#14532d',
   /// 复古卡片模板
   /// 特点：纸张纹理，衬线字体，怀旧色调
   static String retroTemplate({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required String content,
     String? author,
     String? date,
@@ -696,7 +696,7 @@ ${_renderTextLines(textLines, 200.0, contentStartY, _contentFontSize, '#451a03',
   /// 水墨卡片模板
   /// 特点：黑白水墨，中国风，禅意
   static String inkTemplate({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required String content,
     String? author,
     String? date,
@@ -756,7 +756,7 @@ ${_renderTextLines(textLines, 200.0, contentStartY, _contentFontSize, '#1c1917',
   /// 赛博朋克模板
   /// 特点：霓虹色，故障风，科技感
   static String cyberpunkTemplate({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required String content,
     String? author,
     String? date,
@@ -825,7 +825,7 @@ ${_renderTextLines(textLines, 200.0, contentStartY, _contentFontSize, '#e2e8f0',
   /// 几何抽象模板
   /// 特点：几何图形，鲜艳色彩，现代艺术
   static String geometricTemplate({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required String content,
     String? author,
     String? date,
@@ -885,7 +885,7 @@ ${_renderTextLines(textLines, 200.0, contentStartY, _contentFontSize, '#111827',
   /// 学术/笔记模板（新增）
   /// 特点：蓝图风格，网格纸，严谨
   static String academicTemplate({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required String content,
     String? author,
     String? date,
@@ -946,7 +946,7 @@ ${_renderTextLines(textLines, 200.0, contentStartY, _contentFontSize, '#0c4a6e',
   /// 情感/日记模板（新增）
   /// 特点：柔和渐变，圆润，温馨
   static String emotionalTemplate({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required String content,
     String? author,
     String? date,
@@ -1006,7 +1006,7 @@ ${_renderTextLines(textLines, 200.0, contentStartY, _contentFontSize, '#881337',
   /// 开发者/代码模板（新增）
   /// 特点：IDE风格，深色，行号
   static String devTemplate({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required String content,
     String? author,
     String? date,
@@ -1076,7 +1076,7 @@ ${_renderTextLines(textLines, 200.0, contentStartY, _contentFontSize, '#881337',
   /// 1. 经典衬线模板 (Classic Serif)
   /// 特点：优雅，书本质感，奶油色背景，装饰线条
   static String classicSerifTemplate({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required String content,
     String? author,
     String? date,
@@ -1145,7 +1145,7 @@ ${_renderTextLines(textLines, 200.0, contentStartY, _contentFontSize, '#2C1810',
   /// 2. 现代波普模板 (Modern Pop)
   /// 特点：大胆撞色，粗线条，粗犷布局
   static String modernPopTemplate({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required String content,
     String? author,
     String? date,
@@ -1223,7 +1223,7 @@ ${_renderTextLines(textLines, 200.0, contentStartY, _contentFontSize, '#2C1810',
   /// 3. 柔和渐变模板 (Soft Gradient)
   /// 特点：弥散光感，毛玻璃，现代Web风格
   static String softGradientTemplate({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required String content,
     String? author,
     String? date,
@@ -1292,7 +1292,7 @@ ${_renderTextLines(textLines, 200.0, contentStartY, _contentFontSize, '#ffffff',
   /// 4. 拍立得模板 (Polaroid)
   /// 特点：复古照片框，暗角，手写字
   static String polaroidTemplate({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required String content,
     String? author,
     String? date,
@@ -1362,7 +1362,7 @@ ${_renderTextLines(textLines, 200.0, contentStartY, _contentFontSize, '#ffffff',
   /// 5. 杂志排版模板 (Magazine)
   /// 特点：编辑风格，大字号首字，分割线，衬线与无衬线混排
   static String magazineTemplate({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required String content,
     String? author,
     String? date,
@@ -1447,7 +1447,7 @@ ${_renderTextLines(textLines, 200.0, contentStartY, _contentFontSize, '#ffffff',
 
   /// 根据卡片类型获取对应模板
   static String getTemplateByType({
-    String brandName = '心迹',
+    String brandName = '婷说',
     required CardType type,
     required String content,
     String? author,

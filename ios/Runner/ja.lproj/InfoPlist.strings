@@ -1,5 +1,5 @@
 /* Japanese InfoPlist.strings */
-"CFBundleDisplayName" = "ThoughtEcho";
+"CFBundleDisplayName" = "TingEcho";
 "NSPhotoLibraryUsageDescription" = "写真、動画、Live Photosをノートに挿入したり、ノートカードを写真ライブラリに保存するために使用します。";
 "NSPhotoLibraryAddUsageDescription" = "作成したノート画像やカードを写真ライブラリに保存するために使用します。";
 "NSCameraUsageDescription" = "ノート作成時に写真や動画を撮影して添付するために使用します。";

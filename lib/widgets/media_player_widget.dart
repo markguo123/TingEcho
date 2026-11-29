@@ -13,6 +13,79 @@ import '../theme/app_semantic_colors.dart';
 import 'app_snackbar.dart';
 import '../theme/theme_style.dart';
 
+/// Limits playback to one player in a group of embedded note media.
+class MediaPlaybackScope extends InheritedWidget {
+  const MediaPlaybackScope({
+    super.key,
+    required this.playback,
+    required super.child,
+  });
+
+  final MediaPlaybackGroup playback;
+
+  static MediaPlaybackGroup? maybeOf(BuildContext context) =>
+      context.getInheritedWidgetOfExactType<MediaPlaybackScope>()?.playback;
+
+  @override
+  bool updateShouldNotify(MediaPlaybackScope oldWidget) =>
+      playback != oldWidget.playback;
+}
+
+class MediaPlaybackGroup {
+  Future<void> _pending = Future<void>.value();
+  Object? _player;
+  Future<void> Function()? _pause;
+
+  Future<void> _enqueue(Future<void> Function() action) {
+    final next = _pending.then((_) => action());
+    _pending = next.then<void>((_) {}, onError: (Object _, StackTrace __) {});
+    return next;
+  }
+
+  Future<void> play(
+    Object player, {
+    required Future<void> Function() start,
+    required Future<void> Function() pause,
+  }) =>
+      _enqueue(() async {
+        if (!identical(_player, player)) await _pause?.call();
+        _player = player;
+        _pause = pause;
+        await start();
+      });
+
+  Future<void> pause() => _enqueue(() async {
+        final pause = _pause;
+        _player = null;
+        _pause = null;
+        await pause?.call();
+      });
+}
+
+class _ScopedVideoController extends VideoPlayerController {
+  _ScopedVideoController.file(super.file, this._playback) : super.file();
+
+  final MediaPlaybackGroup _playback;
+  bool _disposed = false;
+
+  @override
+  Future<void> play() => _playback.play(
+        this,
+        start: () async {
+          if (!_disposed) await super.play();
+        },
+        pause: () async {
+          if (!_disposed) await pause();
+        },
+      );
+
+  @override
+  Future<void> dispose() {
+    _disposed = true;
+    return super.dispose();
+  }
+}
+
 /// 统一的媒体播放器组件
 /// 支持视频和音频播放，提供丰富的用户体验
 class MediaPlayerWidget extends StatefulWidget {
@@ -136,7 +209,11 @@ class _MediaPlayerWidgetState extends State<MediaPlayerWidget> {
       }
 
       // 创建视频控制器
-      _videoController = VideoPlayerController.file(file);
+      if (!mounted) return;
+      final playback = MediaPlaybackScope.maybeOf(context);
+      _videoController = playback == null
+          ? VideoPlayerController.file(file)
+          : _ScopedVideoController.file(file, playback);
       _activeVideoControllers.add(_videoController!);
 
       // 使用超时保护，防止初始化过程卡死
@@ -752,13 +829,33 @@ class _MediaPlayerWidgetState extends State<MediaPlayerWidget> {
     }
   }
 
-  void _toggleAudioPlayback() async {
-    if (_audioPlayer == null) return;
+  Future<void> _toggleAudioPlayback() async {
+    final player = _audioPlayer;
+    if (player == null) return;
 
     if (_isPlaying) {
-      await _audioPlayer!.pause();
+      await player.pause();
+      return;
+    }
+
+    final source = DeviceFileSource(widget.filePath);
+    final playback = MediaPlaybackScope.maybeOf(context);
+    if (playback == null) {
+      await player.play(source);
     } else {
-      await _audioPlayer!.play(DeviceFileSource(widget.filePath));
+      await playback.play(
+        player,
+        start: () async {
+          if (mounted && identical(_audioPlayer, player)) {
+            await player.play(source);
+          }
+        },
+        pause: () async {
+          if (mounted && identical(_audioPlayer, player)) {
+            await player.pause();
+          }
+        },
+      );
     }
   }
 

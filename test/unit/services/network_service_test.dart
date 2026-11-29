@@ -147,8 +147,8 @@ void main() {
       expect(headers.length, 4);
       expect(headers['Content-Type'], 'application/json');
       expect(headers['Authorization'], 'Bearer test-openrouter-key');
-      expect(headers['HTTP-Referer'], 'https://thoughtecho.app');
-      expect(headers['X-Title'], 'ThoughtEcho App');
+      expect(headers['HTTP-Referer'], 'https://github.com/markguo123/TingEcho');
+      expect(headers['X-Title'], 'TingEcho App');
     });
 
     test('should build headers for standard provider (like OpenAI)', () {

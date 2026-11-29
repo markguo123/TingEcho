@@ -1,6 +1,6 @@
 enum ThoughterEntrySource { explore, note }
 
-/// 开场引文的业务来源，用于在模型上下文中区分周期回顾洞察与每日心迹提示。
+/// 开场引文的业务来源，用于在模型上下文中区分周期回顾洞察与每日婷说提示。
 enum ThoughterOpeningSource { periodicInsight, dailyPrompt }
 
 extension ThoughterOpeningSourceStorage on ThoughterOpeningSource {

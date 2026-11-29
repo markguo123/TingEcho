@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'package:http/http.dart' as http;
 
-/// Simplified HTTP client for ThoughtEcho LocalSend integration
+/// Simplified HTTP client for TingEcho LocalSend integration
 class SimpleHttpClient {
   final http.Client _client;
 

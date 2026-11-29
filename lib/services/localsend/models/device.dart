@@ -1,4 +1,4 @@
-// LocalSend device models adapted for ThoughtEcho
+// LocalSend device models adapted for TingEcho
 
 enum DeviceType { mobile, desktop, web, headless, server }
 

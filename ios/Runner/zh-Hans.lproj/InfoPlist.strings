@@ -1,5 +1,5 @@
 /* Simplified Chinese InfoPlist.strings */
-"CFBundleDisplayName" = "心迹";
+"CFBundleDisplayName" = "婷说";
 "NSPhotoLibraryUsageDescription" = "用于在笔记中插入相册中的照片、视频与实况照片，或将笔记卡片保存到相册。";
 "NSPhotoLibraryAddUsageDescription" = "用于将生成的笔记长图或精美卡片保存至您的系统相册。";
 "NSCameraUsageDescription" = "用于在编写笔记时拍摄照片或视频并直接插入作为附件。";

@@ -145,8 +145,8 @@ class StreamingUtils {
         'stream': true, // 确保是boolean类型
       };
       headers['Authorization'] = 'Bearer $apiKey';
-      headers['HTTP-Referer'] = 'https://thoughtecho.app';
-      headers['X-Title'] = 'ThoughtEcho App';
+      headers['HTTP-Referer'] = 'https://github.com/markguo123/TingEcho';
+      headers['X-Title'] = 'TingEcho App';
     } else if (url.contains('deepseek.com')) {
       // DeepSeek API格式
       requestBody = {

@@ -22,7 +22,7 @@ import 'models/session_status.dart';
 
 const _uuid = Uuid();
 
-/// Simplified send provider for ThoughtEcho
+/// Simplified send provider for TingEcho
 /// Based on LocalSend's send_provider but with minimal dependencies
 class _NonRetriableUploadException implements Exception {
   final String message;
@@ -165,7 +165,7 @@ class LocalSendProvider {
             Uri.parse(url),
             headers: {
               'Content-Type': 'application/json',
-              'User-Agent': 'ThoughtEcho/1.0',
+              'User-Agent': 'TingEcho/1.0',
             },
             body: requestBody,
           )
@@ -186,7 +186,7 @@ class LocalSendProvider {
               Uri.parse(fallbackUrl),
               headers: {
                 'Content-Type': 'application/json',
-                'User-Agent': 'ThoughtEcho/1.0',
+                'User-Agent': 'TingEcho/1.0',
               },
               body: requestBody,
             )
@@ -390,7 +390,7 @@ class LocalSendProvider {
         );
 
         final request = http.MultipartRequest('POST', Uri.parse(url));
-        request.headers['User-Agent'] = 'ThoughtEcho/1.0';
+        request.headers['User-Agent'] = 'TingEcho/1.0';
 
         // 构建带进度的流
         int attemptSent = 0;
@@ -429,7 +429,7 @@ class LocalSendProvider {
               '${ApiRoute.upload.targetRaw(activeSession.target.ip ?? '127.0.0.1', activeSession.target.port, activeSession.target.https, '1.0')}?sessionId=${Uri.encodeQueryComponent(activeRemoteSessionId)}&fileId=$fileId&token=$activeToken';
           logInfo('v2 upload 404, trying v1 route: $url', source: 'LocalSend');
           final legacyReq = http.MultipartRequest('POST', Uri.parse(url));
-          legacyReq.headers['User-Agent'] = 'ThoughtEcho/1.0';
+          legacyReq.headers['User-Agent'] = 'TingEcho/1.0';
           int legacyAttemptSent = 0;
           final legacyStream = file.openRead().transform<List<int>>(
             StreamTransformer.fromHandlers(
@@ -656,9 +656,9 @@ class LocalSendProvider {
         ? localPort
         : null;
     return InfoRegisterDto(
-      alias: 'ThoughtEcho',
+      alias: 'TingEcho',
       version: protocolVersion,
-      deviceModel: 'ThoughtEcho App',
+      deviceModel: 'TingEcho App',
       deviceType: DeviceType.mobile,
       fingerprint: stableFingerprint,
       port: validPort,

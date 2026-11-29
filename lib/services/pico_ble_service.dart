@@ -83,7 +83,7 @@ class PicoBleService {
         'type': 'note',
         'content': quote.content,
         // 如果没有作者信息，传默认值
-        'author': quote.sourceAuthor ?? 'ThoughtEcho',
+        'author': quote.sourceAuthor ?? 'TingEcho',
         'weather': quote.weather,
         'loc': quote.location,
         'date': quote.date.split('T').first,
@@ -155,7 +155,8 @@ class PicoBleService {
           .firstWhere(
             (results) =>
                 results.isNotEmpty &&
-                results.any((r) => r.device.platformName == targetDeviceName),
+                results.any((r) =>
+                    r.device.platformName == targetDeviceName),
             orElse: () => <ScanResult>[],
           )
           .timeout(
@@ -168,8 +169,8 @@ class PicoBleService {
         return false;
       }
 
-      final targetResult =
-          results.firstWhere((r) => r.device.platformName == targetDeviceName);
+      final targetResult = results.firstWhere(
+          (r) => r.device.platformName == targetDeviceName);
       _connectedDevice = targetResult.device;
 
       AppLogger.i('找到 Pico! 准备建立 BLE 连接...');

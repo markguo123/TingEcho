@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://note.shangjinyun.cn/">
-    <img src="https://img.shangjinyun.cn/projects/thoughtecho/readme-banner-en.png" alt="ThoughtEcho - AI-Powered Inspiration Notebook" width="100%">
+    <img src="https://img.shangjinyun.cn/projects/thoughtecho/readme-banner-en.png" alt="TingEcho - AI-Powered Inspiration Notebook" width="100%">
   </a>
   
-  # ThoughtEcho (心迹)
+  # TingEcho (婷说)
   
   <p align="center">
     <b>📝 你的专属 AI 灵感摘录本 · 想到就记，读到就摘，剩下的交给 AI。</b><br>
@@ -11,11 +11,11 @@
   </p>
 
   <p align="center">
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/releases/latest">
-      <img src="https://img.shields.io/github/v/release/Shangjin-Xiao/ThoughtEcho?style=flat-square&color=3cb371" alt="Latest Release">
+    <a href="https://github.com/markguo123/TingEcho/releases/latest">
+      <img src="https://img.shields.io/github/v/release/markguo123/TingEcho?style=flat-square&color=3cb371" alt="Latest Release">
     </a>
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/releases">
-      <img src="https://img.shields.io/github/downloads/Shangjin-Xiao/ThoughtEcho/total?style=flat-square&color=0078D7" alt="Total Downloads">
+    <a href="https://github.com/markguo123/TingEcho/releases">
+      <img src="https://img.shields.io/github/downloads/markguo123/TingEcho/total?style=flat-square&color=0078D7" alt="Total Downloads">
     </a>
     <a href="https://www.microsoft.com/store/apps/9NC7GDG6KFMC">
       <img src="https://img.shields.io/badge/Microsoft_Store-0078D7?style=flat-square&logo=windows&logoColor=white" alt="Microsoft Store">
@@ -23,14 +23,14 @@
     <a href="https://flutter.dev/">
       <img src="https://img.shields.io/badge/Flutter-3.29+-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter 3.29+">
     </a>
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho">
+    <a href="https://github.com/markguo123/TingEcho">
       <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Android%20%7C%20iOS-informational?style=flat-square" alt="Platform: Windows | Android | iOS">
     </a>
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/stargazers">
-      <img src="https://img.shields.io/github/stars/Shangjin-Xiao/ThoughtEcho?style=flat-square&color=FFD700" alt="GitHub Stars">
+    <a href="https://github.com/markguo123/TingEcho/stargazers">
+      <img src="https://img.shields.io/github/stars/markguo123/TingEcho?style=flat-square&color=FFD700" alt="GitHub Stars">
     </a>
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/blob/main/LICENSE">
-      <img src="https://img.shields.io/github/license/Shangjin-Xiao/ThoughtEcho?style=flat-square" alt="License: MIT">
+    <a href="https://github.com/markguo123/TingEcho/blob/TingEcho/LICENSE">
+      <img src="https://img.shields.io/github/license/markguo123/TingEcho?style=flat-square" alt="License: MIT">
     </a>
   </p>
 
@@ -50,19 +50,19 @@
     <a href="https://www.microsoft.com/store/apps/9NC7GDG6KFMC"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="160" alt="Get from Microsoft Store"></a>
   </p>
 
-  <p><sub>Windows: Recommended from Microsoft Store (auto-update) · Android: Download APK from <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/releases/latest">GitHub Releases</a></sub></p>
+  <p><sub>Windows: Recommended from Microsoft Store (auto-update) · Android: Download APK from <a href="https://github.com/markguo123/TingEcho/releases/latest">GitHub Releases</a></sub></p>
   <p><sub>🌍 <b>Localization:</b> Full support for <b>English</b>, <b>简体中文</b>, <b>繁體中文</b>, <b>日本語</b>, and <b>한국어</b> (German, Spanish, French in progress)</sub></p>
   
 </div>
 
 ---
 
-> **ThoughtEcho（心迹）** 是一款优雅、本地优先、AI 赋能的跨平台灵感笔记与知识摘录应用。  
-> **ThoughtEcho** is an elegant, local-first, AI-powered cross-platform inspiration and quote notebook designed to capture fleeting thoughts, organize reading excerpts, and unlock deeper creative potential.
+> **TingEcho（婷说）** 是一款优雅、本地优先、AI 赋能的跨平台灵感笔记与知识摘录应用。
+> **TingEcho** is an elegant, local-first, AI-powered cross-platform inspiration and quote notebook designed to capture fleeting thoughts, organize reading excerpts, and unlock deeper creative potential.
 
 ---
 
-## 🌟 Why ThoughtEcho?
+## 🌟 Why TingEcho?
 
 - 🔒 **Local-First & Privacy**: 100% data ownership stored locally with SQLite and SharedPreferences, with API keys and credentials encrypted via flutter_secure_storage. Sensitive notes can be hidden and protected by biometric authentication (Fingerprint / Face ID). No tracking, no forced cloud lock-in.
 - 💡 **Thoughter AI Agent & Long-Term Memory**: Multi-provider AI architecture (OpenAI, DeepSeek, Ollama, Gemini, Claude, OpenRouter, SiliconFlow, etc.). Features an autonomous Thoughter agent with cross-session long-term memory that understands your writing personality.
@@ -185,8 +185,8 @@
 
 2. **Clone the Repository**
    ```bash
-   git clone https://github.com/Shangjin-Xiao/ThoughtEcho.git
-   cd ThoughtEcho
+   git clone https://github.com/Shangjin-Xiao/TingEcho.git
+   cd TingEcho
    ```
 
 3. **Install Dependencies**
@@ -255,7 +255,7 @@
 
 We welcome contributions of all kinds! Here's how you can get involved:
 
-1. **Report Issues or Suggestions**: Open an issue on [GitHub Issues](https://github.com/Shangjin-Xiao/ThoughtEcho/issues)
+1. **Report Issues or Suggestions**: Open an issue on [GitHub Issues](https://github.com/markguo123/TingEcho/issues)
 2. **Help with Localization 🌍**:
    - Help complete and refine translation strings (German, Spanish, French, etc.)
    - Review and improve existing translations (English, Chinese, Japanese, Korean)
@@ -263,7 +263,7 @@ We welcome contributions of all kinds! Here's how you can get involved:
    - Fork the repository and create a feature branch `feature/YourFeature` or `fix/YourBugFix`
    - Ensure your code passes analysis and tests
    - Open a Pull Request with a clear description of the changes
-4. **Spread the Word**: Star ⭐ the repository and share ThoughtEcho with others!
+4. **Spread the Word**: Star ⭐ the repository and share TingEcho with others!
 
 ## 📄 License
 

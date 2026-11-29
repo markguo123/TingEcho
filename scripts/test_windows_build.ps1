@@ -39,7 +39,7 @@ if ($LASTEXITCODE -ne 0) {
 }
 
 # 检查构建产物
-$exePath = "build/windows/x64/runner/Release/thoughtecho.exe"
+$exePath = "build/windows/x64/runner/Release/tingecho.exe"
 if (Test-Path $exePath) {
     $fileInfo = Get-ItemProperty $exePath
     Write-Host "`n✅ Windows应用构建成功!" -ForegroundColor Green
@@ -58,7 +58,7 @@ Write-Host "注意：如果提示安装证书，请选择 'n' (不安装)" -Fore
 try {
     flutter pub run msix:create
     
-    $msixPath = "build/windows/x64/runner/Release/ThoughtEcho-Setup.msix"
+    $msixPath = "build/windows/x64/runner/Release/TingEcho-Setup.msix"
     if (Test-Path $msixPath) {
         $msixInfo = Get-ItemProperty $msixPath
         Write-Host "`n✅ MSIX安装包构建成功!" -ForegroundColor Green

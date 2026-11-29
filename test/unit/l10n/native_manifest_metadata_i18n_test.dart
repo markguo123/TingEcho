@@ -16,7 +16,7 @@ void main() {
       );
       expect(
         manifestContent,
-        isNot(contains('android:label="心迹"')),
+        isNot(contains('android:label="婷说"')),
         reason: 'Hardcoded Chinese app name should be removed from manifest',
       );
       expect(
@@ -33,31 +33,31 @@ void main() {
       final defaultStrings = File('android/app/src/main/res/values/strings.xml')
           .readAsStringSync();
       expect(defaultStrings,
-          contains('<string name="app_name">ThoughtEcho</string>'));
+          contains('<string name="app_name">TingEcho</string>'));
       expect(
           defaultStrings,
           contains(
-              '<string name="excerpt_intent_label">Excerpt to ThoughtEcho</string>'));
+              '<string name="excerpt_intent_label">Excerpt to TingEcho</string>'));
 
       final zhStrings = File('android/app/src/main/res/values-zh/strings.xml')
           .readAsStringSync();
-      expect(zhStrings, contains('<string name="app_name">心迹</string>'));
+      expect(zhStrings, contains('<string name="app_name">婷说</string>'));
       expect(zhStrings,
-          contains('<string name="excerpt_intent_label">摘录到心迹</string>'));
+          contains('<string name="excerpt_intent_label">摘录到婷说</string>'));
 
       final zhCnStrings =
           File('android/app/src/main/res/values-zh-rCN/strings.xml')
               .readAsStringSync();
-      expect(zhCnStrings, contains('<string name="app_name">心迹</string>'));
+      expect(zhCnStrings, contains('<string name="app_name">婷说</string>'));
       expect(zhCnStrings,
-          contains('<string name="excerpt_intent_label">摘录到心迹</string>'));
+          contains('<string name="excerpt_intent_label">摘录到婷说</string>'));
 
       final zhTwStrings =
           File('android/app/src/main/res/values-zh-rTW/strings.xml')
               .readAsStringSync();
-      expect(zhTwStrings, contains('<string name="app_name">心跡</string>'));
+      expect(zhTwStrings, contains('<string name="app_name">婷说</string>'));
       expect(zhTwStrings,
-          contains('<string name="excerpt_intent_label">摘錄到心跡</string>'));
+          contains('<string name="excerpt_intent_label">摘錄到婷说</string>'));
     });
 
     test('Native strings align with Flutter ARB language definitions', () {
@@ -69,9 +69,9 @@ void main() {
           jsonDecode(File('lib/l10n/app_zh_Hant.arb').readAsStringSync())
               as Map<String, dynamic>;
 
-      expect(enArb['appTitle'], 'ThoughtEcho');
-      expect(zhArb['appTitle'], '心迹');
-      expect(zhHantArb['appTitle'], '心跡');
+      expect(enArb['appTitle'], 'TingEcho');
+      expect(zhArb['appTitle'], '婷说');
+      expect(zhHantArb['appTitle'], '婷说');
     });
 
     test('Windows Runner.rc supports multilingual resource blocks and UTF-8',
@@ -89,26 +89,26 @@ void main() {
         rcContent.indexOf('BLOCK "040904e4"'),
         rcContent.indexOf('BLOCK "080404b0"'),
       );
-      expect(block0409, contains('VALUE "FileDescription", "ThoughtEcho"'));
-      expect(block0409, contains('VALUE "ProductName", "ThoughtEcho"'));
+      expect(block0409, contains('VALUE "FileDescription", "TingEcho"'));
+      expect(block0409, contains('VALUE "ProductName", "TingEcho"'));
 
       // Check Chinese block content
       final block0804 = rcContent.substring(
         rcContent.indexOf('BLOCK "080404b0"'),
         rcContent.indexOf('BLOCK "VarFileInfo"'),
       );
-      expect(block0804, contains('VALUE "FileDescription", "心迹"'));
-      expect(block0804, contains('VALUE "ProductName", "心迹"'));
+      expect(block0804, contains('VALUE "FileDescription", "婷说"'));
+      expect(block0804, contains('VALUE "ProductName", "婷说"'));
     });
 
     test(
-        'Web Manifest file provides static ThoughtEcho metadata and no Chinese variant',
+        'Web Manifest file provides static TingEcho metadata and no Chinese variant',
         () {
       final defaultManifest =
           jsonDecode(File('web/manifest.json').readAsStringSync())
               as Map<String, dynamic>;
-      expect(defaultManifest['name'], 'ThoughtEcho');
-      expect(defaultManifest['short_name'], 'ThoughtEcho');
+      expect(defaultManifest['name'], 'TingEcho');
+      expect(defaultManifest['short_name'], 'TingEcho');
       expect(defaultManifest['description'], isNotEmpty);
 
       expect(
@@ -123,11 +123,10 @@ void main() {
         () {
       final htmlContent = File('web/index.html').readAsStringSync();
 
-      expect(htmlContent, contains('<title>ThoughtEcho</title>'));
+      expect(htmlContent, contains('<title>TingEcho</title>'));
       expect(
         htmlContent,
-        contains(
-            '<meta name="apple-mobile-web-app-title" content="ThoughtEcho">'),
+        contains('<meta name="apple-mobile-web-app-title" content="TingEcho">'),
       );
       expect(
           htmlContent, contains('<link rel="manifest" href="manifest.json">'));

@@ -347,7 +347,7 @@ void main() {
     }, timeout: const Timeout(Duration(minutes: 8)));
 
     // =========================================================================
-    // 场景 3：个人周总结梳理（过滤名家名篇，提取真实个人心迹）
+    // 场景 3：个人周总结梳理（过滤名家名篇，提取真实个人婷说）
     // =========================================================================
     test('场景 3: 个人周总结（精准过滤名家摘录，聚焦个人真实日记）', () async {
       final probe = await AgentProbe.start(
@@ -366,7 +366,7 @@ void main() {
       final askSummary = await probe.ask(
         '最近想写个个人周总结，你帮我梳理一下我最近真实记录的生活和技术思考呗，把那些名家名著名言先撇开哈。',
       );
-      reportTurn('个人心迹周总结', askSummary);
+      reportTurn('个人婷说周总结', askSummary);
 
       final reply = askSummary.response?.content ?? '';
       print('\n>>> [场景 3] AI 回复内容:\n$reply\n');

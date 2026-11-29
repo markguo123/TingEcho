@@ -425,7 +425,7 @@ class _AddNoteDialogState extends State<AddNoteDialog>
     );
 
     _dialogOpenTimelineTask = AppTracer.start(
-      'ThoughtEcho.AddNoteDialog.open',
+      'TingEcho.AddNoteDialog.open',
       operation: 'ui.load',
       arguments: <String, Object>{
         'mode': widget.initialQuote == null ? 'create' : 'edit',
@@ -435,12 +435,11 @@ class _AddNoteDialogState extends State<AddNoteDialog>
                 .length,
       },
     );
-    _dialogOpenTimelineTask
-        .instant('ThoughtEcho.AddNoteDialog.initState.start');
+    _dialogOpenTimelineTask.instant('TingEcho.AddNoteDialog.initState.start');
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) {
         _dialogOpenTimelineTask
-            .instant('ThoughtEcho.AddNoteDialog.firstFrame.complete');
+            .instant('TingEcho.AddNoteDialog.firstFrame.complete');
       }
     });
     _dialogOpenTimelineTimeout = Timer(
@@ -566,7 +565,7 @@ class _AddNoteDialogState extends State<AddNoteDialog>
           if (route.animation!.isCompleted) {
             // 动画已完成（如无障碍关闭动画），直接请求焦点
             _dialogOpenTimelineTask
-                .instant('ThoughtEcho.AddNoteDialog.routeAnimation.complete');
+                .instant('TingEcho.AddNoteDialog.routeAnimation.complete');
             _scheduleContentFocus('routeCompleted');
             _focusRequested = true;
           } else {
@@ -576,7 +575,7 @@ class _AddNoteDialogState extends State<AddNoteDialog>
         } else {
           // 无法获取路由动画，直接请求焦点
           _dialogOpenTimelineTask
-              .instant('ThoughtEcho.AddNoteDialog.routeAnimation.unavailable');
+              .instant('TingEcho.AddNoteDialog.routeAnimation.unavailable');
           _scheduleContentFocus('noRouteAnimation');
           _focusRequested = true;
         }
@@ -698,7 +697,7 @@ class _AddNoteDialogState extends State<AddNoteDialog>
     if (!mounted) return;
 
     _dialogOpenTimelineTask.instant(
-      'ThoughtEcho.AddNoteDialog.deferredMetadata.start',
+      'TingEcho.AddNoteDialog.deferredMetadata.start',
       arguments: <String, Object>{'reason': reason},
     );
     if (_dialogPerfEnabled) {
@@ -767,7 +766,7 @@ class _AddNoteDialogState extends State<AddNoteDialog>
     }
 
     _dialogOpenTimelineTask
-        .instant('ThoughtEcho.AddNoteDialog.deferredMetadata.complete');
+        .instant('TingEcho.AddNoteDialog.deferredMetadata.complete');
     _finalizeAutoMetadataCapture(reason);
   }
 
@@ -920,7 +919,7 @@ class _AddNoteDialogState extends State<AddNoteDialog>
       _focusRequested = true;
       animation.removeListener(_onRouteAnimationProgress);
       _dialogOpenTimelineTask
-          .instant('ThoughtEcho.AddNoteDialog.routeAnimation.complete');
+          .instant('TingEcho.AddNoteDialog.routeAnimation.complete');
       _scheduleContentFocus('routeCompleted');
     }
   }
@@ -993,7 +992,7 @@ class _AddNoteDialogState extends State<AddNoteDialog>
 
   void _requestContentFocus(String reason) {
     _dialogOpenTimelineTask.instant(
-      'ThoughtEcho.AddNoteDialog.focus.requested',
+      'TingEcho.AddNoteDialog.focus.requested',
       arguments: <String, Object>{'reason': reason},
     );
     if (_dialogPerfEnabled) {
@@ -1013,7 +1012,7 @@ class _AddNoteDialogState extends State<AddNoteDialog>
     _deferredControlsTimer?.cancel();
     _recordDialogPerfStateChange('deferredControlsVisible');
     _dialogOpenTimelineTask.instant(
-      'ThoughtEcho.AddNoteDialog.deferredControls.visible',
+      'TingEcho.AddNoteDialog.deferredControls.visible',
     );
     setState(() {
       _deferredControlsVisible = true;
@@ -1023,7 +1022,7 @@ class _AddNoteDialogState extends State<AddNoteDialog>
   void _scheduleContentFocus(String reason) {
     _autoFocusTimer?.cancel();
     _dialogOpenTimelineTask.instant(
-      'ThoughtEcho.AddNoteDialog.focus.scheduled',
+      'TingEcho.AddNoteDialog.focus.scheduled',
       arguments: <String, Object>{'reason': reason},
     );
     _autoFocusTimer = Timer(Duration.zero, () {
@@ -1098,7 +1097,7 @@ class _AddNoteDialogState extends State<AddNoteDialog>
       return;
     }
 
-    _dialogOpenTimelineTask.instant('ThoughtEcho.AddNoteDialog.focus.acquired');
+    _dialogOpenTimelineTask.instant('TingEcho.AddNoteDialog.focus.acquired');
     if (!_dialogPerfEnabled || _dialogPerfFocusLogged) {
       return;
     }
@@ -1157,7 +1156,7 @@ class _AddNoteDialogState extends State<AddNoteDialog>
           _dialogPerfKeyboardStartMs = _dialogPerfStopwatch.elapsedMilliseconds;
         }
         _dialogOpenTimelineTask.instant(
-          'ThoughtEcho.AddNoteDialog.keyboardInset.started',
+          'TingEcho.AddNoteDialog.keyboardInset.started',
           arguments: <String, Object>{'inset': keyboardInset.round()},
         );
         if (_dialogPerfRecording) {
@@ -1180,7 +1179,7 @@ class _AddNoteDialogState extends State<AddNoteDialog>
                 _dialogPerfStopwatch.elapsedMilliseconds;
           }
           _dialogOpenTimelineTask.instant(
-            'ThoughtEcho.AddNoteDialog.keyboardInset.settled',
+            'TingEcho.AddNoteDialog.keyboardInset.settled',
             arguments: <String, Object>{
               'inset': _lastKeyboardInset.round(),
             },

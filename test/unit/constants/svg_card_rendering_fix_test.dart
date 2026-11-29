@@ -91,7 +91,7 @@ void main() {
 
       // 验证包含所有元数据
       expect(svg, contains('2025年10月1日'));
-      expect(svg, contains('心迹'));
+      expect(svg, contains('婷说'));
 
       // 验证SVG结构完整
       expect(svg, contains('<svg'));

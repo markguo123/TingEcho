@@ -342,8 +342,8 @@ class NetworkService {
         headers['x-api-key'] = provider.apiKey;
       } else if (provider.isOpenRouter) {
         headers['Authorization'] = 'Bearer ${provider.apiKey}';
-        headers['HTTP-Referer'] = 'https://thoughtecho.app';
-        headers['X-Title'] = 'ThoughtEcho App';
+        headers['HTTP-Referer'] = 'https://github.com/markguo123/TingEcho';
+        headers['X-Title'] = 'TingEcho App';
       } else {
         headers['Authorization'] = 'Bearer ${provider.apiKey}';
       }

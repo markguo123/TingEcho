@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ThoughtEcho Thoughter AI 100条拟真真实生活场景基准评测引擎
+TingEcho Thoughter AI 100条拟真真实生活场景基准评测引擎
 涵盖：出游足迹、景点随感、生活琐记、名家摘录、富文本清单、媒体图片附件
 对比测试 Agent 框架修复前后的归属识别率、Dreaming画像纯度、记忆动态修改能力与实机 Gemini 表现。
 """
@@ -316,7 +316,7 @@ def is_builtin_personal_work(work):
     self_keywords = {
         "日记", "随笔", "随手记", "我的日记", "思考", "随想", "自留地",
         "diary", "journal", "notes", "memo", "手记", "札记", "杂记",
-        "杂感", "随感", "自述", "自语", "心迹", "备忘", "碎碎念", "清单", "复盘", "手账"
+        "杂感", "随感", "自述", "自语", "婷说", "备忘", "碎碎念", "清单", "复盘", "手账"
     }
     if w in self_keywords:
         return True
@@ -368,7 +368,7 @@ def optimized_classify_attribution(note, nickname="", inferred_aliases=None):
         return "original"
 
     # 4. 若未用破折号拆分，但形式为「[自身别名/昵称][随笔/日记]」
-    for kw in ["随笔", "日记", "手记", "札记", "笔记", "杂记", "杂感", "随感", "自述", "自语", "心迹", "备忘", "碎碎念", "清单", "复盘", "手账"]:
+    for kw in ["随笔", "日记", "手记", "札记", "笔记", "杂记", "杂感", "随感", "自述", "自语", "婷说", "备忘", "碎碎念", "清单", "复盘", "手账"]:
         if clean_source.endswith(kw) and len(clean_source) > len(kw):
             prefix = clean_source[:-len(kw)].strip()
             if (inferred_aliases and prefix in inferred_aliases) or (nickname and prefix.lower() == nickname.lower()) or prefix.lower() in self_keywords:
@@ -388,7 +388,7 @@ def infer_aliases_from_notes(notes, nickname=""):
     }
     personal_work_suffixes = [
         "日记", "随笔", "手记", "札记", "笔记", "杂记", "杂感", "随感",
-        "自述", "自语", "心迹", "备忘", "碎碎念", "清单", "复盘", "手账",
+        "自述", "自语", "婷说", "备忘", "碎碎念", "清单", "复盘", "手账",
         "diary", "journal", "notes"
     ]
 
@@ -537,7 +537,7 @@ class ResilientGeminiClient:
 # -----------------------------------------------------------------------------
 def run_benchmark():
     print("=" * 80)
-    print("🚀 开始执行 ThoughtEcho Thoughter AI 100条真实生活场景全景基准测试")
+    print("🚀 开始执行 TingEcho Thoughter AI 100条真实生活场景全景基准测试")
     print("=" * 80)
 
     notes = generate_100_realistic_notes()

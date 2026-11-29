@@ -1,6 +1,6 @@
 import 'dart:async';
 
-/// Simplified provider system for ThoughtEcho LocalSend integration
+/// Simplified provider system for TingEcho LocalSend integration
 /// Based on concepts from Refena but much simpler
 
 abstract class Notifier<T> {

@@ -195,7 +195,7 @@ void main() {
         'removes native MMKV dependencies and initialization from Android build and application config',
         () {
       final application = File(
-        'android/app/src/main/kotlin/com/shangjin/thoughtecho/ThoughtEchoApplication.kt',
+        'android/app/src/main/kotlin/com/shangjin/thoughtecho/TingEchoApplication.kt',
       ).readAsStringSync();
       final buildGradle = File('android/app/build.gradle').readAsStringSync();
       final proguardRules =

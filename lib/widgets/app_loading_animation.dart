@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../gen_l10n/app_localizations.dart';
 
-/// 心迹自绘的加载动画样式。
+/// 婷说自绘的加载动画样式。
 ///
 /// 全部由 [CustomPainter] 实时绘制，颜色只取自 [ColorScheme]，因此亮暗色、
 /// 动态取色与纸墨/素笺主题下都不需要另备素材——这是替换 Lottie 的主要理由：

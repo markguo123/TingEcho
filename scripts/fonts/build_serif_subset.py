@@ -165,7 +165,7 @@ def main() -> None:
 
     # 每次独占私有目录，避免复用共享临时目录中预先放置的文件或符号链接。
     with tempfile.TemporaryDirectory(
-        prefix="thoughtecho-fonts-", dir=args.work_dir or None
+        prefix="tingecho-fonts-", dir=args.work_dir or None
     ) as temp_dir:
         work_dir = Path(temp_dir)
         OUT_DIR.mkdir(parents=True, exist_ok=True)

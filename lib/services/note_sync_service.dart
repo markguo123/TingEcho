@@ -309,7 +309,7 @@ class NoteSyncService extends ChangeNotifier {
       await _discoveryService!.startDiscovery();
       AppLogger.i('设备发现服务启动成功', source: 'NoteSyncService');
       AppLogger.i(
-        'ThoughtEcho sync server started on port ${_localSendServer?.port}',
+        'TingEcho sync server started on port ${_localSendServer?.port}',
         source: 'NoteSyncService',
       );
     } catch (e) {
@@ -408,7 +408,7 @@ class NoteSyncService extends ChangeNotifier {
     _localSendProvider = null;
 
     AppLogger.i(
-      'ThoughtEcho sync servers stopped and cleaned up',
+      'TingEcho sync servers stopped and cleaned up',
       source: 'NoteSyncService',
     );
   }
@@ -628,7 +628,7 @@ class NoteSyncService extends ChangeNotifier {
     try {
       final fp = await DeviceIdentityManager.I.getFingerprint();
       // 直接使用 discoveryService 的设备型号，它已经正确地从设备信息中获取
-      String alias = 'ThoughtEcho';
+      String alias = 'TingEcho';
       try {
         if (_discoveryService != null) {
           // 先尝试从 _deviceModel 字段（这是真实的设备型号）
@@ -646,7 +646,7 @@ class NoteSyncService extends ChangeNotifier {
                 port: _localSendServer?.port ?? defaultPort,
                 https: false,
                 fingerprint: fp,
-                alias: 'ThoughtEcho',
+                alias: 'TingEcho',
                 deviceModel: null,
                 deviceType: DeviceType.desktop,
                 download: false,
@@ -661,7 +661,7 @@ class NoteSyncService extends ChangeNotifier {
           }
         }
       } catch (_) {
-        // 忽略，Fallback 保持 ThoughtEcho
+        // 忽略，Fallback 保持 TingEcho
       }
       final response = await dio.postUri<Map<String, dynamic>>(
         uri,

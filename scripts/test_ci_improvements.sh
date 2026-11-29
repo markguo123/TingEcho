@@ -11,7 +11,7 @@ export CI=true
 export GITHUB_ACTIONS=true
 export PATH="$PATH:/tmp/flutter/bin"
 
-cd /home/runner/work/ThoughtEcho/ThoughtEcho
+cd /home/runner/work/TingEcho/TingEcho
 
 echo ""
 echo "📋 Step 1: Code Quality Checks"

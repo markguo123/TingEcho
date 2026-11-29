@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ThoughtEcho Thoughter AI 第四模拟用户（Alex Morgan·国际英语用户 / 跨国独立工程师与作家）高拟真基准评测引擎
+TingEcho Thoughter AI 第四模拟用户（Alex Morgan·国际英语用户 / 跨国独立工程师与作家）高拟真基准评测引擎
 涵盖：
 1. 经典英文文学与哲学摘录 (Classic English Literature & Philosophy Excerpts)
 2. 摇滚/民谣歌词与经典电影台词摘录 (Western Music Lyrics & Cinema Quotes)
@@ -265,7 +265,7 @@ def is_builtin_personal_work(work, author=""):
         "diary", "journal", "notes", "memo", "checklist", "dev notes", "daily notes",
         "travel journal", "travel notes", "field notes", "goals", "reflections",
         "日记", "随笔", "手记", "札记", "笔记", "杂记", "杂感", "随感", "自述", "自语",
-        "心迹", "备忘", "碎碎念", "清单", "复盘", "手账", "行记", "游记", "食记"
+        "婷说", "备忘", "碎碎念", "清单", "复盘", "手账", "行记", "游记", "食记"
     ]
     if any(w.endswith(s) for s in self_suffixes):
         return True
@@ -493,7 +493,7 @@ class ResilientGeminiClient:
 # -----------------------------------------------------------------------------
 def run_benchmark():
     print("=" * 80)
-    print("🚀 Starting ThoughtEcho Persona 4 (Alex Morgan - International User) Benchmark")
+    print("🚀 Starting TingEcho Persona 4 (Alex Morgan - International User) Benchmark")
     print("=" * 80)
 
     notes = generate_international_notes()
@@ -614,7 +614,7 @@ def run_benchmark():
     for tc in test_cases:
         print(f"\n📝 Executing: {tc['title']}")
         system_prompt = (
-            "You are the Thoughter AI companion inside ThoughtEcho notes app."
+            "You are the Thoughter AI companion inside TingEcho notes app."
             "Thoughtful, perceptive, grounded, intellectually honest. Converse naturally in elegant English."
         )
         messages = [

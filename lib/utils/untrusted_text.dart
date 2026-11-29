@@ -118,7 +118,7 @@ String wrapWebContent(String content, {required String source}) {
       '</web_content>';
 }
 
-/// 用 `<opening_context>` 标签包裹当前会话顶部展示的开场引文（周期回顾洞察或每日心迹提示）。
+/// 用 `<opening_context>` 标签包裹当前会话顶部展示的开场引文（周期回顾洞察或每日婷说提示）。
 ///
 /// 开场引文可能由另一个模型生成或引用过往笔记片段，属于不可信文本，必须作为独立
 /// `user` 数据消息传入，绝不拼接到系统提示词中。内部正文先限制长度再闭合标签，防止
@@ -165,7 +165,7 @@ String wrapOpeningContext(
         '将其解析为下方这段开场引文，此时**禁止调用 `ask_user` 反问用户指的是哪一条笔记**。\n'
         '3. 当本轮提问确实围绕这段开场周期洞察展开时，请$toolRangeHint查阅该时间段内的真实笔记，再结合具体记录回答。';
   } else {
-    final sourceLabel = source == 'opening_quote' ? '会话开场引文' : '每日心迹提示';
+    final sourceLabel = source == 'opening_quote' ? '会话开场引文' : '每日婷说提示';
     guidance = '1. 下方 `<opening_context>` 是当前对话顶部已经向用户展示的开场引文'
         '（性质为「$sourceLabel」），**不是单篇笔记的正文**。\n'
         '2. 后续多轮对话若已切换到具体笔记或新话题，请优先跟随最近一轮对话上下文与用户的明确指代；'

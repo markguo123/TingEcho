@@ -39,7 +39,7 @@ void main() {
       const mockResponse = {
         'tag_name': 'v1.2.0',
         'html_url':
-            'https://github.com/Shangjin-Xiao/ThoughtEcho/releases/tag/v1.2.0',
+            'https://github.com/markguo123/TingEcho/releases/tag/v1.2.0',
         'body': '## 新功能\n- 添加了版本检查功能\n- 优化了UI界面',
         'published_at': '2024-07-29T10:00:00Z',
       };
@@ -51,7 +51,7 @@ void main() {
       expect(versionInfo.hasUpdate, true);
       expect(
         versionInfo.downloadUrl,
-        'https://github.com/Shangjin-Xiao/ThoughtEcho/releases/tag/v1.2.0',
+        'https://github.com/markguo123/TingEcho/releases/tag/v1.2.0',
       );
       expect(versionInfo.releaseNotes, '## 新功能\n- 添加了版本检查功能\n- 优化了UI界面');
     });
@@ -130,44 +130,44 @@ void main() {
 
     // 当前 workflow 的产物名，以及建议的新命名，都必须能被正确识别。
     final splitAssets = assets([
-      'thoughtecho-arm32Compat-release.apk',
-      'thoughtecho-standard64-release.apk',
+      'tingecho-arm32Compat-release.apk',
+      'tingecho-standard64-release.apk',
     ]);
     final renamedAssets = assets([
-      'ThoughtEcho-3.8.0-arm32.apk',
-      'ThoughtEcho-3.8.0-arm64.apk',
+      'TingEcho-3.8.0-arm32.apk',
+      'TingEcho-3.8.0-arm64.apk',
     ]);
 
     test('arm64 设备拿 64 位包，即使 32 位包排在前面', () {
       expect(
         selectApkAssetUrl(splitAssets, arm64),
-        'https://example.com/thoughtecho-standard64-release.apk',
+        'https://example.com/tingecho-standard64-release.apk',
       );
       expect(
         selectApkAssetUrl(renamedAssets, arm64),
-        'https://example.com/ThoughtEcho-3.8.0-arm64.apk',
+        'https://example.com/TingEcho-3.8.0-arm64.apk',
       );
     });
 
     test('arm32 设备拿 32 位包', () {
       expect(
         selectApkAssetUrl(splitAssets, arm32),
-        'https://example.com/thoughtecho-arm32Compat-release.apk',
+        'https://example.com/tingecho-arm32Compat-release.apk',
       );
       expect(
         selectApkAssetUrl(renamedAssets, arm32),
-        'https://example.com/ThoughtEcho-3.8.0-arm32.apk',
+        'https://example.com/TingEcho-3.8.0-arm32.apk',
       );
     });
 
     test('32 位设备遇到只有 64 位包的 Release 时不给下载链接', () {
       // 装上只含 arm64-v8a 的包会因为找不到 native 库崩溃，
       // 返回 null 让 UI 回退到浏览器打开 Release 页面。
-      final only64 = assets(['ThoughtEcho-3.8.0-arm64.apk']);
+      final only64 = assets(['TingEcho-3.8.0-arm64.apk']);
       expect(selectApkAssetUrl(only64, arm32), isNull);
       expect(
         selectApkAssetUrl(only64, arm64),
-        'https://example.com/ThoughtEcho-3.8.0-arm64.apk',
+        'https://example.com/TingEcho-3.8.0-arm64.apk',
       );
     });
 
@@ -187,27 +187,27 @@ void main() {
     test('设备 ABI 未知时退回第一个 APK', () {
       expect(
         selectApkAssetUrl(splitAssets, const []),
-        'https://example.com/thoughtecho-arm32Compat-release.apk',
+        'https://example.com/tingecho-arm32Compat-release.apk',
       );
     });
 
     test('arm64 设备在只有 32 位包时仍可下载', () {
-      final only32 = assets(['ThoughtEcho-3.8.0-arm32.apk']);
+      final only32 = assets(['TingEcho-3.8.0-arm32.apk']);
       expect(
         selectApkAssetUrl(only32, arm64),
-        'https://example.com/ThoughtEcho-3.8.0-arm32.apk',
+        'https://example.com/TingEcho-3.8.0-arm32.apk',
       );
     });
 
     test('忽略非 APK 资产', () {
       final mixed = assets([
-        'thoughtecho-windows-x64-v3.8.0-release.msix',
-        'ThoughtEcho-unsigned.ipa',
-        'ThoughtEcho-3.8.0-arm64.apk',
+        'tingecho-windows-x64-v3.8.0-release.msix',
+        'TingEcho-unsigned.ipa',
+        'TingEcho-3.8.0-arm64.apk',
       ]);
       expect(
         selectApkAssetUrl(mixed, arm64),
-        'https://example.com/ThoughtEcho-3.8.0-arm64.apk',
+        'https://example.com/TingEcho-3.8.0-arm64.apk',
       );
       // Windows 的 x64 资产不是 APK，不该被 32 位设备当成候选。
       expect(selectApkAssetUrl(mixed, arm32), isNull);

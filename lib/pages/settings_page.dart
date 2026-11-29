@@ -54,7 +54,7 @@ class SettingsPage extends StatefulWidget {
 
 class SettingsPageState extends State<SettingsPage> {
   // --- 定义链接地址 ---
-  final String _projectUrl = 'https://github.com/Shangjin-Xiao/ThoughtEcho';
+  final String _projectUrl = 'https://github.com/markguo123/TingEcho';
   final String _websiteUrl = 'https://note.shangjinyun.cn/';
   final String _privacyUrl = AppConstants.privacyPolicyUrl;
   final String _termsUrl = AppConstants.termsOfServiceUrl;
@@ -760,9 +760,9 @@ class SettingsPageState extends State<SettingsPage> {
                       showDialog(
                         context: context,
                         builder: (dialogContext) => AlertDialog(
-                          // **不给 title。** 「关于 心迹 (ThoughtEcho)」在对话框那点
+                          // **不给 title。** 「关于 婷说 (TingEcho)」在对话框那点
                           // 宽度里必然折行，折出来的第二行是孤零零一个
-                          // 「(ThoughtEcho)」压在图标上方。应用名本来就该在图标
+                          // 「(TingEcho)」压在图标上方。应用名本来就该在图标
                           // 底下——那是关于页的读法，也不用再重复一遍「关于」。
                           contentPadding: const EdgeInsets.only(top: 28),
                           content: SizedBox(

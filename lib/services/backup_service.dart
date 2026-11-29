@@ -118,7 +118,7 @@ class BackupService {
     final archivePath = customPath ??
         path.join(
           tempDir.path,
-          'thoughtecho_backup_$backupId.${includeMediaFiles ? 'zip' : 'json'}',
+          'tingecho_backup_$backupId.${includeMediaFiles ? 'zip' : 'json'}',
         );
 
     File? jsonFile;

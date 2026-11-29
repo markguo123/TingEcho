@@ -37,7 +37,7 @@ const ValueKey<String> _listKey = ValueKey<String>(
 const ValueKey<String> _openAddNoteKey = ValueKey<String>(
   'note_list_performance.open_add_note',
 );
-const String _resultChunkPrefix = 'THOUGHTECHO_PERF_CHUNK:';
+const String _resultChunkPrefix = 'TINGECHO_PERF_CHUNK:';
 
 enum _ListScenario { plainText, richText, images }
 
@@ -162,7 +162,7 @@ Future<List<String>> _prepareImageFilePaths({
     'assets/large_test_5.jpg',
   ];
   final Directory directory = Directory(
-    '${(await getTemporaryDirectory()).path}/thoughtecho-performance-images/'
+    '${(await getTemporaryDirectory()).path}/tingecho-performance-images/'
     '$namespace',
   );
   await directory.create(recursive: true);
@@ -358,9 +358,9 @@ Future<void> _runScrollSequence(WidgetTester tester, String scenario) async {
   final Finder list = _findBenchmarkListScrollable();
   for (int i = 0; i < 5; i++) {
     final developer.TimelineTask flingTask =
-        developer.TimelineTask(filterKey: 'ThoughtEcho')
+        developer.TimelineTask(filterKey: 'TingEcho')
           ..start(
-            'ThoughtEcho.NoteList.fling',
+            'TingEcho.NoteList.fling',
             arguments: <String, Object>{
               'scenario': scenario,
               'direction': 'down',
@@ -373,9 +373,9 @@ Future<void> _runScrollSequence(WidgetTester tester, String scenario) async {
   }
   for (int i = 0; i < 2; i++) {
     final developer.TimelineTask flingTask =
-        developer.TimelineTask(filterKey: 'ThoughtEcho')
+        developer.TimelineTask(filterKey: 'TingEcho')
           ..start(
-            'ThoughtEcho.NoteList.fling',
+            'TingEcho.NoteList.fling',
             arguments: <String, Object>{
               'scenario': scenario,
               'direction': 'up',
@@ -394,9 +394,9 @@ Future<void> _runDiagnosticScrollSequence(
 ) async {
   final Finder list = _findBenchmarkListScrollable();
   final developer.TimelineTask flingTask =
-      developer.TimelineTask(filterKey: 'ThoughtEcho')
+      developer.TimelineTask(filterKey: 'TingEcho')
         ..start(
-          'ThoughtEcho.NoteList.diagnosticFling',
+          'TingEcho.NoteList.diagnosticFling',
           arguments: <String, Object>{'scenario': scenario},
         );
   await tester.fling(list, const Offset(0, -900), 4200);
@@ -454,7 +454,7 @@ Map<String, dynamic> _diagnosticSummary(
       continue;
     }
     final String name = rawEvent['name']?.toString() ?? '';
-    if (name.startsWith('ThoughtEcho.')) {
+    if (name.startsWith('TingEcho.')) {
       customEventCounts[name] = (customEventCounts[name] ?? 0) + 1;
       final Object? timestamp = rawEvent['ts'];
       if (timestamp is num) {
@@ -462,7 +462,7 @@ Map<String, dynamic> _diagnosticSummary(
       }
     }
     if (name == 'NoteListItemSizeChanged' ||
-        name == 'ThoughtEcho.NoteListView.itemSizeChanged') {
+        name == 'TingEcho.NoteListView.itemSizeChanged') {
       final Map<String, dynamic> sizeEvent = <String, dynamic>{
         if (rawEvent['args'] is Map<String, dynamic>)
           ...rawEvent['args'] as Map<String, dynamic>,
@@ -528,7 +528,7 @@ Map<String, dynamic> _diagnosticSummary(
   final List<Map<String, dynamic>> itemLayoutSlices =
       extractTimelineSlices(events).where((Map<String, dynamic> slice) {
     return slice['name'] == 'NoteListItemLayout' ||
-        slice['name'] == 'ThoughtEcho.NoteListView.itemLayout';
+        slice['name'] == 'TingEcho.NoteListView.itemLayout';
   }).map((Map<String, dynamic> slice) {
     return <String, dynamic>{
       'duration_ms': double.parse(
@@ -545,7 +545,7 @@ Map<String, dynamic> _diagnosticSummary(
         );
   final List<Map<String, dynamic>> itemBuildSlices =
       extractTimelineSlices(events).where((Map<String, dynamic> slice) {
-    return slice['name'] == 'ThoughtEcho.NoteListView.itemBuilder';
+    return slice['name'] == 'TingEcho.NoteListView.itemBuilder';
   }).map((Map<String, dynamic> slice) {
     return <String, dynamic>{
       'duration_ms': double.parse(
@@ -681,7 +681,7 @@ Future<void> _traceScenario(
   String scenario,
   Future<void> Function() action,
 ) async {
-  final String reportKey = 'thoughtecho_$scenario';
+  final String reportKey = 'tingecho_$scenario';
   await binding.traceAction(action, reportKey: reportKey);
   final Object? rawTimeline = binding.reportData?[reportKey];
   if (rawTimeline is Map<String, dynamic>) {

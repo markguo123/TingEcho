@@ -310,7 +310,7 @@ class StorageManagementService {
   static Future<int> _getCacheSizeIsolate(String tempDirPath) async {
     try {
       // Windows 平台的临时目录 (如 %TEMP%) 是系统共享的
-      // 包含了所有应用的临时文件，无法准确统计心迹自己的缓存
+      // 包含了所有应用的临时文件，无法准确统计婷说自己的缓存
       // 为避免显示几百兆的虚假缓存数据，Windows 平台直接返回 0
       if (Platform.isWindows) {
         return 0;

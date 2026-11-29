@@ -236,8 +236,8 @@ class OpenAIStreamService extends ChangeNotifier {
 
     // OpenRouter 需要额外的头
     if (provider.isOpenRouter) {
-      headers['HTTP-Referer'] ??= 'https://thoughtecho.app';
-      headers['X-Title'] ??= 'ThoughtEcho App';
+      headers['HTTP-Referer'] ??= 'https://github.com/markguo123/TingEcho';
+      headers['X-Title'] ??= 'TingEcho App';
     }
 
     return openai.OpenAIConfig(

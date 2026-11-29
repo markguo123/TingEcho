@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ThoughtEcho Thoughter AI 富文本与媒体笔记专项评测引擎
+TingEcho Thoughter AI 富文本与媒体笔记专项评测引擎
 涵盖：
   1. 富文本局部精准修改 (replace / insertBefore / insertAfter)
   2. 结构化块级格式插入 (insert_blocks: 标题、复选框待办、引用块)
@@ -47,9 +47,9 @@ def get_richtext_seed_notes():
         # 1. 结构化富文本笔记 (带标题、正文、待办清单)
         {
             "id": "note-rich-plan",
-            "content": "心迹 2.0 发布规划\n\n核心要点：\n- 支持富文本与多端同步\n- 强化 Thoughter AI 长期记忆\n- 完善本地优先离线能力\n\n上线前务必做好全量回归测试。",
+            "content": "婷说 2.0 发布规划\n\n核心要点：\n- 支持富文本与多端同步\n- 强化 Thoughter AI 长期记忆\n- 完善本地优先离线能力\n\n上线前务必做好全量回归测试。",
             "delta_content": json.dumps([
-                {"insert": "心迹 2.0 发布规划"},
+                {"insert": "婷说 2.0 发布规划"},
                 {"attributes": {"header": 1}, "insert": "\n"},
                 {"insert": "\n核心要点：\n"},
                 {"insert": "支持富文本与多端同步"},
@@ -72,7 +72,7 @@ def get_richtext_seed_notes():
             "content": "在天目里美术馆看到的那幅画。\n\n[media]\n\n拍的不好看，反正就是很蓝，很安静，说不上来哪里好。",
             "delta_content": json.dumps([
                 {"insert": "在天目里美术馆看到的那幅画。\n\n"},
-                {"insert": {"image": "file:///data/user/0/com.thoughtecho/media/art_blue.jpg"}},
+                {"insert": {"image": "file:///data/user/0/com.shangjin.thoughtecho/media/art_blue.jpg"}},
                 {"insert": "\n\n拍的不好看，反正就是很蓝，很安静，说不上来哪里好。\n"}
             ]),
             "edit_source": "fullscreen",
@@ -194,7 +194,7 @@ class RichTextAgentSession:
 {self.bound_note['content']}
 </note>
 """
-        return f"""你叫 Thoughter，是笔记应用 ThoughtEcho（心迹）里的 AI 助手。
+        return f"""你叫 Thoughter，是笔记应用 TingEcho（婷说）里的 AI 助手。
 
 ## 笔记修改规则
 1. 修改笔记前必须通过 `get_note_detail` 获取最新正文与 `base_revision`。
@@ -393,7 +393,7 @@ def run_richtext_media_tests():
     report.append(f"- **格式保持与文本替换**: {'✅' if c3_insert_poem else '❌'}")
     report.append(f"- **提案内容**: `{json.dumps(s3.proposals[0] if s3.proposals else {}, ensure_ascii=False)}`\n")
 
-    out_file = f"/workspaces/ThoughtEcho/build/agent-probe/00-富文本与媒体评测-{MODEL.replace(':', '_')}.md"
+    out_file = f"/workspaces/TingEcho/build/agent-probe/00-富文本与媒体评测-{MODEL.replace(':', '_')}.md"
     with open(out_file, "w", encoding="utf-8") as f:
         f.write("\n".join(report))
     print(f"\n📄 富文本与媒体专项评测报告已生成: {out_file}")

@@ -87,7 +87,7 @@ class NominatimPlaceSearchService implements PlaceSearchService {
 
   static const String _searchUrl = 'https://nominatim.openstreetmap.org/search';
   static const String _userAgent =
-      'ThoughtEcho/3.4 (https://github.com/Shangjin-Xiao/ThoughtEcho)';
+      'TingEcho/3.4 (https://github.com/markguo123/TingEcho)';
   static const Duration _defaultMinRequestInterval = Duration(
     milliseconds: 1100,
   );

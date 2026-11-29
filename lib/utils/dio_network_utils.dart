@@ -585,8 +585,8 @@ class DioNetworkUtils {
         provider.id == 'openrouter') {
       headers['Authorization'] = 'Bearer ${provider.apiKey}';
       if (provider.id == 'openrouter') {
-        headers['HTTP-Referer'] = 'https://thoughtecho.app';
-        headers['X-Title'] = 'ThoughtEcho App';
+        headers['HTTP-Referer'] = 'https://github.com/markguo123/TingEcho';
+        headers['X-Title'] = 'TingEcho App';
       }
     } else if (provider.isAnthropicMessagesApi) {
       headers['x-api-key'] = provider.apiKey;

@@ -491,7 +491,7 @@ class _BackupRestorePageState extends State<BackupRestorePage> {
       final formattedDate = TimeUtils.formatFileTimestamp(now);
       final extension = _includeMediaFiles ? 'zip' : 'json';
       final fileName =
-          '${l10n.appTitle}_${l10n.thoughtEchoBackupFile}_$formattedDate.$extension';
+          '${l10n.appTitle}_${l10n.tingEchoBackupFile}_$formattedDate.$extension';
 
       String? backupPath;
       void onBackupProgress(int current, int total) {
@@ -509,7 +509,7 @@ class _BackupRestorePageState extends State<BackupRestorePage> {
         if (mounted) {
           await SharePlus.instance.share(
             ShareParams(
-              text: l10n.thoughtEchoBackupFile,
+              text: l10n.tingEchoBackupFile,
               subject: fileName,
               files: [XFile(backupPath)],
             ),
@@ -775,7 +775,7 @@ class _BackupRestorePageState extends State<BackupRestorePage> {
         final skippedEmpty = report?.skippedEmptyQuotes ?? 0;
         if (sanitized > 0 || skippedEmpty > 0) {
           // 备份里有本应用认不出的字段值、或有正文为空进不来的笔记时，必须让用户
-          // 看见一眼——这类数据只可能来自非心迹产生的文件，只写日志等于没说。
+          // 看见一眼——这类数据只可能来自非婷说产生的文件，只写日志等于没说。
           AppSnackBar.warning(
             context,
             l10n.importCleanupNotice(sanitized, skippedEmpty),

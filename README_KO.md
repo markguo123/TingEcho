@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://note.shangjinyun.cn/">
-    <img src="https://img.shangjinyun.cn/projects/thoughtecho/readme-banner-en.png" alt="ThoughtEcho - AI-Powered Inspiration Notebook" width="100%">
+    <img src="https://img.shangjinyun.cn/projects/thoughtecho/readme-banner-en.png" alt="TingEcho - AI-Powered Inspiration Notebook" width="100%">
   </a>
   
-  # ThoughtEcho (心迹)
+  # TingEcho (婷说)
   
   <p align="center">
     <b>📝 나만의 AI 영감 스크랩북 · 떠오르면 바로 적고, 읽으면 바로 발췌하고, 나머지는 AI에게 맡기세요.</b><br>
@@ -11,11 +11,11 @@
   </p>
 
   <p align="center">
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/releases/latest">
-      <img src="https://img.shields.io/github/v/release/Shangjin-Xiao/ThoughtEcho?style=flat-square&color=3cb371" alt="Latest Release">
+    <a href="https://github.com/markguo123/TingEcho/releases/latest">
+      <img src="https://img.shields.io/github/v/release/markguo123/TingEcho?style=flat-square&color=3cb371" alt="Latest Release">
     </a>
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/releases">
-      <img src="https://img.shields.io/github/downloads/Shangjin-Xiao/ThoughtEcho/total?style=flat-square&color=0078D7" alt="Total Downloads">
+    <a href="https://github.com/markguo123/TingEcho/releases">
+      <img src="https://img.shields.io/github/downloads/markguo123/TingEcho/total?style=flat-square&color=0078D7" alt="Total Downloads">
     </a>
     <a href="https://www.microsoft.com/store/apps/9NC7GDG6KFMC">
       <img src="https://img.shields.io/badge/Microsoft_Store-0078D7?style=flat-square&logo=windows&logoColor=white" alt="Microsoft Store">
@@ -23,14 +23,14 @@
     <a href="https://flutter.dev/">
       <img src="https://img.shields.io/badge/Flutter-3.29+-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter 3.29+">
     </a>
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho">
+    <a href="https://github.com/markguo123/TingEcho">
       <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Android%20%7C%20iOS-informational?style=flat-square" alt="Platform: Windows | Android | iOS">
     </a>
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/stargazers">
-      <img src="https://img.shields.io/github/stars/Shangjin-Xiao/ThoughtEcho?style=flat-square&color=FFD700" alt="GitHub Stars">
+    <a href="https://github.com/markguo123/TingEcho/stargazers">
+      <img src="https://img.shields.io/github/stars/markguo123/TingEcho?style=flat-square&color=FFD700" alt="GitHub Stars">
     </a>
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/blob/main/LICENSE">
-      <img src="https://img.shields.io/github/license/Shangjin-Xiao/ThoughtEcho?style=flat-square" alt="License: MIT">
+    <a href="https://github.com/markguo123/TingEcho/blob/TingEcho/LICENSE">
+      <img src="https://img.shields.io/github/license/markguo123/TingEcho?style=flat-square" alt="License: MIT">
     </a>
   </p>
 
@@ -48,22 +48,22 @@
   <p align="center">
     <a href="https://www.microsoft.com/store/apps/9NC7GDG6KFMC"><img src="https://get.microsoft.com/images/ko-kr%20dark.svg" width="160" alt="Microsoft Store에서 다운로드"></a>
     &nbsp;&nbsp;&nbsp;
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/releases/latest"><img src="https://img.shields.io/badge/Android_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android APK"></a>
+    <a href="https://github.com/markguo123/TingEcho/releases/latest"><img src="https://img.shields.io/badge/Android_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android APK"></a>
   </p>
 
-  <p><sub>Windows: Microsoft Store 권장 (자동 업데이트 지원) · Android: <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/releases/latest">GitHub Releases</a>에서 APK 다운로드</sub></p>
+  <p><sub>Windows: Microsoft Store 권장 (자동 업데이트 지원) · Android: <a href="https://github.com/markguo123/TingEcho/releases/latest">GitHub Releases</a>에서 APK 다운로드</sub></p>
   <p><sub>🌍 <b>다국어 지원:</b> <b>한국어</b>, <b>English</b>, <b>简体中文</b>, <b>日本語</b> 완벽 지원 (독일어, 스페인어, 프랑스어 등 순차 지원 예정)</sub></p>
   
 </div>
 
 ---
 
-> **ThoughtEcho(心迹)** 는 우아하고 로컬 우선이며 AI가 결합된 크로스 플랫폼 영감 노트 및 발췌 앱입니다.  
-> **ThoughtEcho** is an elegant, local-first, AI-powered cross-platform inspiration and quote notebook designed to capture fleeting thoughts, organize reading excerpts, and unlock deeper creative potential.
+> **TingEcho(婷说)** 는 우아하고 로컬 우선이며 AI가 결합된 크로스 플랫폼 영감 노트 및 발췌 앱입니다.
+> **TingEcho** is an elegant, local-first, AI-powered cross-platform inspiration and quote notebook designed to capture fleeting thoughts, organize reading excerpts, and unlock deeper creative potential.
 
 ---
 
-## 🌟 왜 ThoughtEcho인가요?
+## 🌟 왜 TingEcho인가요?
 
 - 🔒 **로컬 우선 및 프라이버시 보호**: 모든 데이터는 SQLite와 SharedPreferences로 기기 로컬에 100% 저장되며, API 키 등 민감한 정보는 flutter_secure_storage로 암호화하여 보관합니다. 민감한 노트는 숨김 태그와 생체 인증(지문 / Face ID / Windows Hello)으로 안전하게 보호됩니다. 불필요한 추적이나 강제 클라우드 종속이 없습니다.
 - 💡 **Thoughter AI 에이전트 & 장기 기억**: OpenAI 호환 멀티 AI 아키텍처(OpenAI, DeepSeek, Ollama, Gemini, Claude, OpenRouter, SiliconFlow 등 지원). 세션을 넘나들며 사용자의 글쓰기 성향을 이해하는 자율형 Thoughter 에이전트와 독립 장기 기억 데이터베이스를 탑재했습니다.
@@ -162,8 +162,8 @@
 
 2. **저장소 복제**
    ```bash
-   git clone https://github.com/Shangjin-Xiao/ThoughtEcho.git
-   cd ThoughtEcho
+   git clone https://github.com/Shangjin-Xiao/TingEcho.git
+   cd TingEcho
    ```
 
 3. **종속성 설치**
@@ -230,9 +230,9 @@
 
 ## 🤝 기여 안내
 
-ThoughtEcho 프로젝트에 대한 모든 형태의 기여를 환영합니다!
+TingEcho 프로젝트에 대한 모든 형태의 기여를 환영합니다!
 
-1. **이슈 및 기능 제안**: [GitHub Issues](https://github.com/Shangjin-Xiao/ThoughtEcho/issues)에서 이슈를 등록해 주세요.
+1. **이슈 및 기능 제안**: [GitHub Issues](https://github.com/markguo123/TingEcho/issues)에서 이슈를 등록해 주세요.
 2. **다국어 번역 지원 🌍**:
    - 미번역 언어(독일어, 스페인어, 프랑스어 등) 번역 보완
    - 기존 번역(한국어, 영어, 중국어, 일본어) 품질 개선
@@ -240,7 +240,7 @@ ThoughtEcho 프로젝트에 대한 모든 형태의 기여를 환영합니다!
    - 저장소를 Fork하고 브랜치 `feature/YourFeature` 또는 `fix/YourBugFix` 생성
    - 코드 분석(flutter analyze) 및 테스트 통과 확인
    - 변경 사항을 명확히 설명하는 Pull Request 생성
-4. **프로젝트 응원**: ThoughtEcho 저장소에 Star ⭐를 누르고 널리 공유해 주세요!
+4. **프로젝트 응원**: TingEcho 저장소에 Star ⭐를 누르고 널리 공유해 주세요!
 
 ## 📄 라이선스
 

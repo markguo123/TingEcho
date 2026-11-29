@@ -13,7 +13,7 @@ import 'package:thoughtecho/utils/ios_local_network_permission.dart';
 
 import 'device_identity_manager.dart';
 
-/// ThoughtEcho设备发现服务 - 基于UDP组播
+/// TingEcho设备发现服务 - 基于UDP组播
 class ThoughtEchoDiscoveryService extends ChangeNotifier {
   final List<Device> _devices = [];
   bool _isScanning = false;
@@ -37,7 +37,7 @@ class ThoughtEchoDiscoveryService extends ChangeNotifier {
   int _actualServerPort = defaultPort; // 实际服务器端口
   String _deviceFingerprint = 'initializing'; // 设备指纹，异步获取
   bool _fingerprintReady = false; // 指纹是否已获取
-  String _deviceModel = 'ThoughtEcho'; // 真实设备型号（含平台），异步填充
+  String _deviceModel = 'TingEcho'; // 真实设备型号（含平台），异步填充
   bool _deviceInfoReady = false;
 
   /// iOS 本地网络权限状态
@@ -317,7 +317,7 @@ class ThoughtEchoDiscoveryService extends ChangeNotifier {
         }
       });
 
-      debugPrint('ThoughtEcho设备发现已启动');
+      debugPrint('TingEcho设备发现已启动');
       logInfo('discovery_started', source: 'LocalSend');
     } catch (e, stack) {
       logError('启动设备发现失败: $e',
@@ -340,7 +340,7 @@ class ThoughtEchoDiscoveryService extends ChangeNotifier {
     _endpointLastPacketTime.clear();
 
     notifyListeners();
-    debugPrint('ThoughtEcho设备发现已停止');
+    debugPrint('TingEcho设备发现已停止');
     logInfo('discovery_stopped', source: 'LocalSend');
   }
 
@@ -447,9 +447,7 @@ class ThoughtEchoDiscoveryService extends ChangeNotifier {
           debugPrint('✓ UDP组播监听已绑定到接口: ${interface.name}');
         } catch (e, stack) {
           logError('绑定UDP组播到接口 ${interface.name} 失败: $e',
-              error: e,
-              stackTrace: stack,
-              source: 'ThoughtEchoDiscoveryService');
+              error: e, stackTrace: stack, source: 'ThoughtEchoDiscoveryService');
         }
       }
 
@@ -583,7 +581,7 @@ class ThoughtEchoDiscoveryService extends ChangeNotifier {
     }
     final fingerprint = _getDeviceFingerprint();
     final dto = buildAnnouncement(
-      alias: 'ThoughtEcho-${Platform.localHostname}',
+      alias: 'TingEcho-${Platform.localHostname}',
       deviceModel: _deviceModel,
       fingerprint: fingerprint,
       serverPort: _actualServerPort,
@@ -712,7 +710,7 @@ class ThoughtEchoDiscoveryService extends ChangeNotifier {
       await _ensureFingerprint();
     }
     final dto = buildAnnouncement(
-      alias: 'ThoughtEcho-${Platform.localHostname}',
+      alias: 'TingEcho-${Platform.localHostname}',
       deviceModel: _deviceModel,
       deviceType: DeviceType.desktop,
       fingerprint: _getDeviceFingerprint(),
@@ -770,7 +768,7 @@ class ThoughtEchoDiscoveryService extends ChangeNotifier {
       debugPrint('创建设备公告，设备指纹: $fingerprint');
 
       final announcement = buildAnnouncement(
-        alias: 'ThoughtEcho-${Platform.localHostname}',
+        alias: 'TingEcho-${Platform.localHostname}',
         deviceModel: _deviceModel,
         fingerprint: fingerprint,
         serverPort: _actualServerPort,
@@ -828,9 +826,7 @@ class ThoughtEchoDiscoveryService extends ChangeNotifier {
           }
         } catch (e, stack) {
           logError('发送公告失败: $e',
-              error: e,
-              stackTrace: stack,
-              source: 'ThoughtEchoDiscoveryService');
+              error: e, stackTrace: stack, source: 'ThoughtEchoDiscoveryService');
         }
       }
 

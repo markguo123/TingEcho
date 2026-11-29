@@ -58,7 +58,7 @@ void main() {
     </linearGradient>
   </defs>
   <rect width="400" height="600" fill="url(#bg)"/>
-  <text x="200" y="100" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">心迹</text>
+  <text x="200" y="100" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">婷说</text>
   <text x="200" y="200" text-anchor="middle" fill="#ffffff" font-size="16">今天学习了Flutter的状态管理</text>
   <text x="200" y="240" text-anchor="middle" fill="#ffffff" font-size="14">发现Provider模式非常实用</text>
   <text x="200" y="280" text-anchor="middle" fill="#ffffff" font-size="14">可以有效地管理应用状态</text>
@@ -113,7 +113,7 @@ void main() {
   <!-- 底部信息 -->
   <rect x="32" y="500" width="336" height="50" fill="#ffffff" fill-opacity="0.15" rx="20"/>
   <text x="200" y="530" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill-opacity="0.9">
-    2024年1月15日 · 心迹
+    2024年1月15日 · 婷说
   </text>
 </svg>
 ''';

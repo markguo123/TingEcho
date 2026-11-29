@@ -1,6 +1,6 @@
 {
   "@@locale": "de",
-  "appTitle": "ThoughtEcho",
+  "appTitle": "TingEcho",
   "languageSettings": "Sprache",
   "languageFollowSystem": "Systemsprache",
   "languageChinese": "简体中文",
@@ -91,7 +91,7 @@
   "themeStylePaperDesc": "Warmes Papier, braune Tinte",
   "themeStylePlain": "Schlichtes Blatt",
   "themeStylePlainDesc": "Kühlgraues Papier, tiefes Petrol",
-  "themeStyleGroupSignature": "ThoughtEcho-Stile",
+  "themeStyleGroupSignature": "TingEcho-Stile",
   "themeStyleGroupSystem": "Systemfarben",
   "themeAccent": "Tintenfarbe",
   "themeAccentDesc": "Anderer Stift, gleiches Papier",

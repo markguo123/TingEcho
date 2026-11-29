@@ -210,7 +210,7 @@ class LogViewer {
     final recentWarnings = getRecentWarnings();
 
     final buffer = StringBuffer();
-    buffer.writeln('# 心迹应用日志报告');
+    buffer.writeln('# 婷说应用日志报告');
     buffer.writeln('生成时间: ${DateTime.now().toIso8601String()}');
     buffer.writeln();
 

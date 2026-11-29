@@ -85,7 +85,7 @@ class AgentProbeConfig {
   /// 仓库外的凭据文件，绝不进版本库。
   static String get credentialsPath => p.join(
         Platform.environment['HOME'] ?? '',
-        '.thoughtecho-dev',
+        '.tingecho-dev',
         'agent-test.env',
       );
 

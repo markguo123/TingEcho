@@ -66,7 +66,7 @@ class _ThemeSettingsPageState extends State<ThemeSettingsPage> {
                   ),
                   const SizedBox(height: 12),
                   // 分组判据是 isGenerated 这个**取值**，不是风格名单：
-                  // 手工色板归「心迹笔调」，走取色算法的归「系统配色」。
+                  // 手工色板归「婷说笔调」，走取色算法的归「系统配色」。
                   // 将来加第四套手工风格会自动落进第一组，这里不用改。
                   _buildThemeStyleGroup(
                     context,

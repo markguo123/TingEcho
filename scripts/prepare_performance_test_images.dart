@@ -32,7 +32,7 @@ Future<void> main(List<String> arguments) async {
   await outputDirectory.create(recursive: true);
 
   final HttpClient client = HttpClient()
-    ..userAgent = 'ThoughtEcho Firebase performance test';
+    ..userAgent = 'TingEcho Firebase performance test';
   try {
     for (int index = 0; index < _sourceUrls.length; index++) {
       final Uri uri = Uri.parse(_sourceUrls[index]);

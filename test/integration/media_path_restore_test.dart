@@ -65,11 +65,11 @@ void main() {
       // 然后 _convertSingleMediaPath 会将 \ 转换为 /
 
       // 使用 Unix 风格路径测试（模拟 _convertSingleMediaPath 的输出行为）
-      const unixAppPath = '/home/user/Documents/ThoughtEcho';
+      const unixAppPath = '/home/user/Documents/TingEcho';
       final unixDelta = [
         {
           'insert': {
-            'image': '/home/user/Documents/ThoughtEcho/media/images/photo.jpg'
+            'image': '/home/user/Documents/TingEcho/media/images/photo.jpg'
           },
         },
       ];

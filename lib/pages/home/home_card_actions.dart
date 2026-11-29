@@ -103,7 +103,7 @@ class HomeCardActions {
       renderMode: ExportRenderMode.contain,
     );
     final tempDir = await getTemporaryDirectory();
-    final fileName = '心迹_Card_${DateTime.now().millisecondsSinceEpoch}.png';
+    final fileName = '婷说_Card_${DateTime.now().millisecondsSinceEpoch}.png';
     final file = File('${tempDir.path}/$fileName');
     await file.writeAsBytes(imageBytes);
     await SharePlus.instance.share(

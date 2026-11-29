@@ -108,8 +108,7 @@ class DataDirectoryService {
       }
 
       final docsDir = await getApplicationDocumentsDirectory();
-      final legacyDbPath =
-          path.join(docsDir.path, 'databases', 'thoughtecho.db');
+      final legacyDbPath = path.join(docsDir.path, 'databases', 'thoughtecho.db');
       final legacyDbFile = File(legacyDbPath);
 
       // 检查旧版数据是否存在于 Documents 根目录

@@ -17,7 +17,7 @@ const peerProtocolVersion = '1.0';
 const fallbackProtocolVersion = '1.0';
 
 /// The default http server port.
-/// Using 53320 as the default port for ThoughtEcho sync
+/// Using 53320 as the default port for TingEcho sync
 const defaultPort = 53320;
 
 /// The default multicast discovery port.
@@ -34,5 +34,5 @@ const defaultDiscoveryTimeout = 30000;
 /// The default multicast group should be 224.0.0.0/24
 /// because on some Android devices this is the only IP range
 /// that can receive UDP multicast messages.
-/// Using 224.0.0.170 for ThoughtEcho multicast discovery
+/// Using 224.0.0.170 for TingEcho multicast discovery
 const defaultMulticastGroup = '224.0.0.170';

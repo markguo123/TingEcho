@@ -7,7 +7,7 @@ void main() {
   group('SOTA SVG Card Templates Test', () {
     const testContent =
         'This is a SOTA test content to verify the premium visual effects of our new SVG templates.';
-    const testBrand = 'ThoughtEcho';
+    const testBrand = 'TingEcho';
     const testAuthor = 'Sisyphus';
     const testDate = 'Jan 22, 2026';
 

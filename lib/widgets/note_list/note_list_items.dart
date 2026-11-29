@@ -992,7 +992,7 @@ extension _NoteListItemsExtension on NoteListViewState {
     }
 
     developer.Timeline.startSync(
-      'ThoughtEcho.NoteListView.itemBuilder',
+      'TingEcho.NoteListView.itemBuilder',
       arguments: <String, Object>{
         'index': index,
         'quoteId': quote.id ?? 'null',
@@ -1342,7 +1342,7 @@ extension _NoteListItemsExtension on NoteListViewState {
         context: context,
         builder: (context) => PdfPreviewDialog(
           pdfBytes: pdfBytes,
-          fileName: "thoughtecho_notes_batch.pdf",
+          fileName: "tingecho_notes_batch.pdf",
         ),
       );
     } catch (e, stack) {
@@ -1511,7 +1511,7 @@ class _NoteListItemPerfProbeRenderObject extends RenderProxyBox {
     final stopwatch = Stopwatch()..start();
     if (kDebugMode) {
       developer.Timeline.startSync(
-        'ThoughtEcho.NoteListView.itemLayout',
+        'TingEcho.NoteListView.itemLayout',
         arguments: <String, Object>{
           'index': _index,
           'quoteId': _quoteId,
@@ -1543,7 +1543,7 @@ class _NoteListItemPerfProbeRenderObject extends RenderProxyBox {
         (size.height - previousSize.height).abs() >= 1) {
       if (kDebugMode) {
         developer.Timeline.instantSync(
-          'ThoughtEcho.NoteListView.itemSizeChanged',
+          'TingEcho.NoteListView.itemSizeChanged',
           arguments: <String, Object>{
             'index': _index,
             'quoteId': _quoteId,

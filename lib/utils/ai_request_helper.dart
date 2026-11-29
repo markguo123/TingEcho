@@ -357,7 +357,7 @@ class AIRequestHelper {
 
     return {
       'metadata': {
-        'app': '心迹',
+        'app': '婷说',
         'version': '1.0',
         'exportTime': DateTime.now().toIso8601String(),
         'analysisType': analysisType,

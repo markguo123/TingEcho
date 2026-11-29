@@ -325,7 +325,7 @@ void main() {
 
       test('Strips raw URLs and sensitive credentials from error text', () {
         const credentialUrlError =
-            'Connection failed to https://myuser:supersecretpass99@dav.jianguoyun.com/dav/thoughtecho/';
+            'Connection failed to https://myuser:supersecretpass99@dav.jianguoyun.com/dav/tingecho/';
         final sanitized =
             WebDAVSyncService.sanitizeSyncErrorForTesting(credentialUrlError);
 

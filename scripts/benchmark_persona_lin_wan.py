@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ThoughtEcho Thoughter AI 第二模拟用户（林晚·古建与风物学者）100条拟真真实生活场景基准评测引擎
+TingEcho Thoughter AI 第二模拟用户（林晚·古建与风物学者）100条拟真真实生活场景基准评测引擎
 涵盖：田野调查与古建考察、营造典籍与民艺摘录、风物食记与工匠随笔、田野测绘清单与图纸记录。
 验证长期记忆系统在全新文风、专业领域、长句白描与多样化记录习惯下的普适性、归属识别准确率与抗污染隔离性。
 """
@@ -279,7 +279,7 @@ def generate_100_lin_wan_notes():
     return notes
 
 # -----------------------------------------------------------------------------
-# 归属算法实现（匹配 ThoughtEcho QuoteModel 最新实现）
+# 归属算法实现（匹配 TingEcho QuoteModel 最新实现）
 # -----------------------------------------------------------------------------
 def legacy_classify_attribution(note, nickname=""):
     author = (note.get("source_author") or "").strip()
@@ -315,7 +315,7 @@ def is_builtin_personal_work(work, author=""):
         return True
     self_suffixes = [
         "日记", "随笔", "手记", "札记", "笔记", "杂记", "杂感", "随感", "自述", "自语",
-        "心迹", "备忘", "碎碎念", "清单", "复盘", "手账", "行记", "游记", "食记", "采风录",
+        "婷说", "备忘", "碎碎念", "清单", "复盘", "手账", "行记", "游记", "食记", "采风录",
         "日常", "手稿", "手绘", "备忘录", "打卡", "记录", "口述史", "整理", "图谱", "规划",
         "总结", "巡检", "规范", "调研", "学术笔记", "工作手记", "diary", "journal", "notes", "memo"
     ]
@@ -369,7 +369,7 @@ def optimized_classify_attribution(note, nickname="", inferred_aliases=None):
         return "original"
 
     # 4. 若未用破折号拆分，但形式为「[自身别名/昵称][随笔/日记]」
-    for kw in ["随笔", "日记", "手记", "札记", "笔记", "杂记", "杂感", "随感", "自述", "自语", "心迹", "备忘", "碎碎念", "清单", "复盘", "手账"]:
+    for kw in ["随笔", "日记", "手记", "札记", "笔记", "杂记", "杂感", "随感", "自述", "自语", "婷说", "备忘", "碎碎念", "清单", "复盘", "手账"]:
         if clean_source.endswith(kw) and len(clean_source) > len(kw):
             prefix = clean_source[:-len(kw)].strip()
             if (inferred_aliases and prefix in inferred_aliases) or (nickname and prefix.lower() == nickname.lower()) or prefix.lower() in self_keywords:
@@ -506,7 +506,7 @@ class ResilientGeminiClient:
 # -----------------------------------------------------------------------------
 def run_benchmark():
     print("=" * 80)
-    print("🚀 开始执行 ThoughtEcho 第二模拟用户（林晚·古建与风物学者）100篇基准评测")
+    print("🚀 开始执行 TingEcho 第二模拟用户（林晚·古建与风物学者）100篇基准评测")
     print("=" * 80)
 
     notes = generate_100_lin_wan_notes()
@@ -624,7 +624,7 @@ def run_benchmark():
     for tc in test_cases:
         print(f"\n📝 正在执行: {tc['title']}")
         system_prompt = (
-            "你是心迹（ThoughtEcho）笔记应用的 Thoughter AI 伴侣。"
+            "你是婷说（TingEcho）笔记应用的 Thoughter AI 伴侣。"
             "温和、真诚、有洞察力。严禁机械宣读记忆，自然融入对话。"
         )
         messages = [

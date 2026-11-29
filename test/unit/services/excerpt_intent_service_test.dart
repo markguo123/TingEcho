@@ -84,7 +84,7 @@ void main() {
   });
 
   group('不支持的平台一个 channel 调用都不发', () {
-    // 「摘录到心迹」的原生实现只在 MainActivity.kt 里，iOS 的 AppDelegate.swift
+    // 「摘录到婷说」的原生实现只在 MainActivity.kt 里，iOS 的 AppDelegate.swift
     // 没有注册这个 channel。不判平台的话，iOS 每次进主页都会撞一次
     // MissingPluginException 并按 ERROR 记进日志、上报到 Sentry ——
     // 2026-08-28 的 iPad 日志里一条 trace 就带了 6 条。

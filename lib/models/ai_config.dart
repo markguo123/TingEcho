@@ -68,8 +68,8 @@ class LegacyAIConfigWrapper implements AIConfig {
       headers['anthropic-version'] = '2023-06-01';
     } else if (apiUrl.contains('openrouter.ai')) {
       headers['Authorization'] = 'Bearer $apiKey';
-      headers['HTTP-Referer'] = 'https://thoughtecho.app';
-      headers['X-Title'] = 'ThoughtEcho App';
+      headers['HTTP-Referer'] = 'https://github.com/markguo123/TingEcho';
+      headers['X-Title'] = 'TingEcho App';
     } else if (apiUrl.contains('deepseek.com')) {
       headers['Authorization'] = 'Bearer $apiKey';
     } else {

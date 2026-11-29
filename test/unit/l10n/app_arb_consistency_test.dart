@@ -74,7 +74,7 @@ void main() {
           reason:
               'app_zh_Hant.arb should contain all translation keys from app_zh.arb');
 
-      expect(zhHant['appTitle'], '心跡');
+      expect(zhHant['appTitle'], '婷说');
       expect(zhHant['languageChinese'], '簡體中文');
       expect(zhHant['languageTraditionalChinese'], '繁體中文');
     });

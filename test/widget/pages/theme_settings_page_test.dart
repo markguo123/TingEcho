@@ -127,7 +127,7 @@ void main() {
       double top(Finder finder) => tester.getTopLeft(finder).dy;
 
       // 分组判据是 isGenerated 这个取值，不是硬编码的风格名单：
-      // 手工色板必须全部落在「心迹特色」组里，取色风格全部落在「系统配色」组里。
+      // 手工色板必须全部落在「婷说特色」组里，取色风格全部落在「系统配色」组里。
       for (final style in ThemeStyle.values) {
         final name = find.text(themeStyleLabel(l10n, style).$1);
         expect(name, findsOneWidget, reason: '${style.name} 没有渲染出来');
@@ -137,7 +137,7 @@ void main() {
         } else {
           expect(top(name), greaterThan(top(signatureHeader)));
           expect(top(name), lessThan(top(systemHeader)),
-              reason: '${style.name} 应该在心迹特色组里');
+              reason: '${style.name} 应该在婷说特色组里');
         }
       }
     });

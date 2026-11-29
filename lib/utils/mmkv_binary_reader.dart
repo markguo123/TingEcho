@@ -114,7 +114,7 @@ class MmkvParseResult {
   }
 }
 
-/// Schema registry for ThoughtEcho's MMKV keys so pure-Dart binary parsing can
+/// Schema registry for TingEcho's MMKV keys so pure-Dart binary parsing can
 /// deterministically decode raw MMKV value bytes without ambiguity.
 class MmkvKeySchema {
   static const Set<String> boolKeys = {

@@ -26,7 +26,7 @@ void main() {
     test('does not report registration success without native support',
         () async {
       final registered = await registration.registerService(
-        name: 'ThoughtEcho Test',
+        name: 'TingEcho Test',
         port: 53317,
       );
 

@@ -17,7 +17,7 @@ void main() {
         'app_settings',
         '{"hitokotoType":"a,b,c","hasCompletedOnboarding":true}',
       );
-      encoder.writeString('user_nickname', '心迹探索者 🌟');
+      encoder.writeString('user_nickname', '婷说探索者 🌟');
       encoder.writeString('webdav_last_sync_error', '');
       encoder.writeString('smart_push_today_daily_quote_pushed', '2026-11-07');
 
@@ -74,7 +74,7 @@ void main() {
         result.entries['app_settings'],
         equals('{"hitokotoType":"a,b,c","hasCompletedOnboarding":true}'),
       );
-      expect(result.entries['user_nickname'], equals('心迹探索者 🌟'));
+      expect(result.entries['user_nickname'], equals('婷说探索者 🌟'));
       expect(result.entries['webdav_last_sync_error'], equals(''));
       expect(
         result.entries['smart_push_today_daily_quote_pushed'],

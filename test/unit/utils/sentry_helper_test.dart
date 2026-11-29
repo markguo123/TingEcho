@@ -154,7 +154,7 @@ void main() {
 
   group('Sentry database privacy', () {
     test('removes local paths from database descriptions', () {
-      const privatePath = '/Users/private/Documents/ThoughtEcho/quotes.db';
+      const privatePath = '/Users/private/Documents/TingEcho/quotes.db';
       const longSql = '''
 INSERT OR REPLACE INTO app_logs (timestamp, level, message, source, error, stack_trace) VALUES (?, ?, ?, ?, NULL, NULL)
 INSERT OR REPLACE INTO app_logs (timestamp, level, message, source, error, stack_trace) VALUES (?, ?, ?, ?, NULL, NULL)
@@ -440,7 +440,7 @@ INSERT OR REPLACE INTO app_logs (timestamp, level, message, source, error, stack
 
       try {
         final tracer = AppTracer.start(
-          'ThoughtEcho.TracerSanitizeTest',
+          'TingEcho.TracerSanitizeTest',
           operation: 'ui.load',
           arguments: {
             'content': 'Sensitive note content from tracer start',
@@ -461,7 +461,7 @@ INSERT OR REPLACE INTO app_logs (timestamp, level, message, source, error, stack
         );
 
         tracer.instant(
-          'ThoughtEcho.TracerSanitizeTest.landmark',
+          'TingEcho.TracerSanitizeTest.landmark',
           arguments: {
             'noteText': 'Instant landmark sensitive note text',
             'secret': 'landmark_secret',
@@ -512,7 +512,7 @@ INSERT OR REPLACE INTO app_logs (timestamp, level, message, source, error, stack
         final landmarkSpan = sentryTransaction.spans.singleWhere(
           (span) =>
               span.context.description ==
-              'ThoughtEcho.TracerSanitizeTest.landmark',
+              'TingEcho.TracerSanitizeTest.landmark',
         );
         expect(landmarkSpan.data, isNot(contains('noteText')));
         expect(landmarkSpan.data, isNot(contains('secret')));
@@ -727,7 +727,7 @@ INSERT OR REPLACE INTO app_logs (timestamp, level, message, source, error, stack
     });
 
     test('removes local paths from database breadcrumbs', () {
-      const privatePath = '/Users/private/Documents/ThoughtEcho/quotes.db';
+      const privatePath = '/Users/private/Documents/TingEcho/quotes.db';
       final breadcrumb = Breadcrumb(
         message: 'Close DB: $privatePath',
         category: 'db',
@@ -759,7 +759,7 @@ INSERT OR REPLACE INTO app_logs (timestamp, level, message, source, error, stack
             'User opened [path]',
         r'Saved export to C:\Users\developer\mock_docs\backup.json':
             'Saved export to [path]',
-        'Android db ready at /data/user/0/com.thoughtecho/databases/app.db':
+        'Android db ready at /data/user/0/com.tingecho/databases/app.db':
             'Android db ready at [path]',
         'Linux config in /home/developer/.config/app.conf':
             'Linux config in [path]',
@@ -903,7 +903,7 @@ INSERT OR REPLACE INTO app_logs (timestamp, level, message, source, error, stack
               'https://example.com/api/v1/resource?token=secret123&user=admin#section',
           'destination_dir': '/Users/developer/Documents/backups',
           'win_dir': r'C:\Users\developer\AppData\Local',
-          'android_dir': '/data/user/0/com.thoughtecho/files',
+          'android_dir': '/data/user/0/com.tingecho/files',
           'mnt_dir': '/mnt/developer/storage/notes',
           'file_uri': 'file:///Users/developer/Documents/private.txt',
           'mnt_file_uri': 'file:///mnt/developer/private.txt',
@@ -1098,22 +1098,22 @@ INSERT OR REPLACE INTO app_logs (timestamp, level, message, source, error, stack
         SentryException(
           type: 'PathNotFoundException',
           value:
-              r'Cannot open C:\Users\developer\AppData\Local\ThoughtEcho\quotes.db: file not found',
+              r'Cannot open C:\Users\developer\AppData\Local\TingEcho\quotes.db: file not found',
         ),
         SentryException(
           type: 'FileSystemException',
           value:
-              'Failed reading /Users/developer/Documents/ThoughtEcho/notes.db: Permission denied',
+              'Failed reading /Users/developer/Documents/TingEcho/notes.db: Permission denied',
         ),
         SentryException(
           type: 'StorageException',
           value:
-              'Android DB unavailable at /data/user/0/com.thoughtecho/databases/app.db',
+              'Android DB unavailable at /data/user/0/com.tingecho/databases/app.db',
         ),
         SentryException(
           type: 'StorageException',
           value:
-              'Linux config missing at /home/developer/.config/thoughtecho/app.conf',
+              'Linux config missing at /home/developer/.config/tingecho/app.conf',
         ),
         SentryException(
           type: 'StorageException',
@@ -1231,7 +1231,7 @@ INSERT OR REPLACE INTO app_logs (timestamp, level, message, source, error, stack
     });
 
     test(
-        'reproduces and sanitizes THOUGHTECHO-5S HTTP Bearer authorization header leak',
+        'reproduces and sanitizes TINGECHO-5S HTTP Bearer authorization header leak',
         () {
       const sensitiveQuote = '对不起，风太大了，我听不清。——皇昴流《东京巴比伦》';
       final rawException = 'FormatException: Invalid HTTP header field value: '
@@ -1262,7 +1262,7 @@ INSERT OR REPLACE INTO app_logs (timestamp, level, message, source, error, stack
     });
 
     test(
-        'reproduces and sanitizes THOUGHTECHO-5Y third-party AI error and response body leak',
+        'reproduces and sanitizes TINGECHO-5Y third-party AI error and response body leak',
         () {
       final rawAiException =
           'ApiException: Add usage credits or subscribe and save up to 66%: '
@@ -1333,7 +1333,7 @@ INSERT OR REPLACE INTO app_logs (timestamp, level, message, source, error, stack
         () {
       final hint = Hint.withMap({
         'message':
-            'UnifiedLogService: Failed sync at /data/user/0/com.thoughtecho/app.db '
+            'UnifiedLogService: Failed sync at /data/user/0/com.tingecho/app.db '
                 'with Authorization: Basic dXNlcjpwYXNz and apiKey="sk-secret123456789"',
         'source': 'UnifiedLogService',
         'token': 'private_hint_token',
@@ -1348,7 +1348,7 @@ INSERT OR REPLACE INTO app_logs (timestamp, level, message, source, error, stack
       final event = SentryEvent(
         extra: {
           'file_path': '/home/developer/app.json',
-          'destination': '/data/user/0/com.thoughtecho/files',
+          'destination': '/data/user/0/com.tingecho/files',
           'api_key': 'super_secret_extra_key',
           'normal_count': 12,
           'nested_meta': {

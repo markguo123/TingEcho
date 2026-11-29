@@ -10,7 +10,7 @@ class AICardPrompts {
     String? temperature,
     String? dayPeriod,
     String? source,
-    String brandName = '心迹',
+    String brandName = '婷说',
   }) {
     return '''
 您是一位专业的平面设计师和SVG开发专家，擅长根据文本内容创造相关的视觉元素和图形设计。
@@ -103,7 +103,7 @@ ${author != null ? '作者: $author\n' : ''}${source != null ? '来源: $source\
     String? temperature,
     String? dayPeriod,
     String? source,
-    String brandName = '心迹',
+    String brandName = '婷说',
   }) {
     return '''
 您是一位顶级的视觉设计师和 SVG 专家。请为以下笔记内容生成一张具备 SOTA (State-Of-The-Art) 质感的分享卡片。
@@ -147,7 +147,7 @@ ${dayPeriod != null ? '时间段：$dayPeriod' : ''}
     String? temperature,
     String? dayPeriod,
     String? source,
-    String brandName = '心迹',
+    String brandName = '婷说',
   }) {
     return '''
 您是一位极具创意和美感的视觉艺术家。请根据以下文本内容的主题和情感，创作一张 SOTA 级别的 SVG 视觉增强卡片。

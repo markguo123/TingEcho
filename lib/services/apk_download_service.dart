@@ -178,7 +178,7 @@ class ApkDownloadService {
       }
 
       // 生成文件名（采用固定名称，避免旧安装包堆积）
-      const fileName = 'ThoughtEcho_latest.apk';
+      const fileName = 'TingEcho_latest.apk';
       final filePath = '${downloadDir.path}/$fileName';
 
       // 检查并清理同名旧文件，确保下载的是最新的
@@ -231,7 +231,7 @@ class ApkDownloadService {
         await for (final file in downloadDir.list()) {
           // 清理过程中若开始新的下载，跳过当前下载目标
           if (isDownloading &&
-              file.path.toLowerCase().endsWith('thoughtecho_latest.apk')) {
+              file.path.toLowerCase().endsWith('tingecho_latest.apk')) {
             continue;
           }
           if (file is File && file.path.toLowerCase().endsWith('.apk')) {

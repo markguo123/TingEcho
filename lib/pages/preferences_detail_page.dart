@@ -17,7 +17,7 @@ import '../theme/theme_style.dart';
 /// 二级设置页：整合常用偏好与AI快捷开关
 class PreferencesDetailPage extends StatefulWidget {
   /// [excerptIntentSupported] 只给测试用：不传就按真实平台判断
-  /// （「摘录到心迹」只有 Android 原生侧实现）。
+  /// （「摘录到婷说」只有 Android 原生侧实现）。
   const PreferencesDetailPage({super.key, this.excerptIntentSupported});
 
   final bool? excerptIntentSupported;
@@ -213,7 +213,7 @@ class _PreferencesDetailPageState extends State<PreferencesDetailPage> {
                   onChanged: (v) => settings.setAutoAttachWeather(v),
                 ),
                 _buildDivider(),
-                // 「摘录到心迹」只有 Android 原生侧实现，其他平台不展示该开关。
+                // 「摘录到婷说」只有 Android 原生侧实现，其他平台不展示该开关。
                 if (ExcerptIntentService(
                   supported: widget.excerptIntentSupported,
                 ).isSupported) ...[

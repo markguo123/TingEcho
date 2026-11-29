@@ -113,7 +113,7 @@ Future<void> main() async {
 
       if (kIsWeb) {
         throw UnsupportedError(
-          'ThoughtEcho does not support the Web platform.',
+          'TingEcho does not support the Web platform.',
         );
       }
 

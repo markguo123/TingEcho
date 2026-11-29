@@ -1,10 +1,10 @@
 @echo off
 chcp 65001 > nul
-title ThoughtEcho Windows构建测试
+title TingEcho Windows构建测试
 
 echo.
 echo ==========================================
-echo   ThoughtEcho Windows构建测试脚本
+echo   TingEcho Windows构建测试脚本
 echo ==========================================
 echo.
 
@@ -50,7 +50,7 @@ echo.
 echo ✅ Windows应用构建成功！
 echo.
 
-set "EXE_PATH=build\windows\x64\runner\Release\thoughtecho.exe"
+set "EXE_PATH=build\windows\x64\runner\Release\tingecho.exe"
 if exist "%EXE_PATH%" (
     echo 📁 应用位置: %EXE_PATH%
     

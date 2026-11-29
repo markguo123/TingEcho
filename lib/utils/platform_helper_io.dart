@@ -804,7 +804,7 @@ class PlatformHelper {
         if (file.existsSync()) {
           final stat = file.statSync();
           // Empty or uninitialized SQLite file is <= 4096 bytes; a populated
-          // ThoughtEcho database with tables/migrations is > 8192 bytes.
+          // TingEcho database with tables/migrations is > 8192 bytes.
           if (stat.size > 8192) {
             final raf = file.openSync(mode: FileMode.read);
             try {

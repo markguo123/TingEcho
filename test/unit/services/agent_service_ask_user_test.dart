@@ -441,7 +441,7 @@ void main() {
       expect(
         prompt,
         contains(
-          'https://raw.githubusercontent.com/Shangjin-Xiao/ThoughtEcho/main/docs/USER_MANUAL.md',
+          'https://raw.githubusercontent.com/markguo123/TingEcho/main/docs/USER_MANUAL.md',
         ),
       );
       expect(prompt, contains('web_fetch'));

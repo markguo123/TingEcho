@@ -1,4 +1,4 @@
-# ThoughtEcho MSIX 构建测试脚本
+# TingEcho MSIX 构建测试脚本
 # 用于本地测试MSIX构建流程
 
 param(
@@ -6,7 +6,7 @@ param(
     [string]$Version = "1.0.0"
 )
 
-Write-Host "=== ThoughtEcho MSIX 构建测试 ===" -ForegroundColor Green
+Write-Host "=== TingEcho MSIX 构建测试 ===" -ForegroundColor Green
 Write-Host "构建类型: $BuildType" -ForegroundColor Yellow
 Write-Host "版本号: $Version" -ForegroundColor Yellow
 Write-Host ""
@@ -57,8 +57,8 @@ if ($LASTEXITCODE -ne 0) {
 
 # 检查构建结果
 $buildPath = if ($BuildType -eq "release") { "build/windows/x64/runner/Release" } else { "build/windows/x64/runner/Profile" }
-if (!(Test-Path "$buildPath/thoughtecho.exe")) {
-    Write-Error "Windows构建文件不存在: $buildPath/thoughtecho.exe"
+if (!(Test-Path "$buildPath/tingecho.exe")) {
+    Write-Error "Windows构建文件不存在: $buildPath/tingecho.exe"
     exit 1
 }
 
@@ -79,7 +79,7 @@ try {
     
     if ($msixExitCode -eq 0) {
         # 检查MSIX文件
-        $msixPath = "build/windows/x64/runner/Release/ThoughtEcho-Setup.msix"
+        $msixPath = "build/windows/x64/runner/Release/TingEcho-Setup.msix"
         if (Test-Path $msixPath) {
             $msixSize = (Get-Item $msixPath).Length
             Write-Host "✅ MSIX构建成功！" -ForegroundColor Green

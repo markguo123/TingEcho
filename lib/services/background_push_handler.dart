@@ -20,8 +20,7 @@ import 'package:thoughtecho/services/database_platform_bootstrap.dart';
 // WorkManager 任务名称常量
 const String kBackgroundPushTask = 'com.shangjin.thoughtecho.backgroundPush';
 const String kPeriodicCheckTask = 'com.shangjin.thoughtecho.periodicCheck';
-const String kPreScheduleRenewTask =
-    'com.shangjin.thoughtecho.renewPreSchedule';
+const String kPreScheduleRenewTask = 'com.shangjin.thoughtecho.renewPreSchedule';
 
 /// 封装集中式后台监控初始化函数
 ///

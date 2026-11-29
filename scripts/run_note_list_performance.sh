@@ -15,12 +15,12 @@ flutter drive \
 
 mapfile -t summaries < <(
   find build -maxdepth 1 -type f \
-    -name 'thoughtecho_*.timeline_summary.json' \
+    -name 'tingecho_*.timeline_summary.json' \
     -print | sort
 )
 
 if [[ ${#summaries[@]} -eq 0 ]]; then
-  echo "No ThoughtEcho performance summaries were generated." >&2
+  echo "No TingEcho performance summaries were generated." >&2
   exit 66
 fi
 

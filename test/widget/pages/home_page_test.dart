@@ -634,7 +634,7 @@ void main() {
             appBar: AppBar(
               title: const Row(
                 children: [
-                  Text('ThoughtEcho'),
+                  Text('TingEcho'),
                   SizedBox(width: 8),
                   Expanded(
                     child: HomeLocationWeatherDisplay(
@@ -652,7 +652,7 @@ void main() {
         ),
       );
 
-      final titleSize = tester.getSize(find.text('ThoughtEcho'));
+      final titleSize = tester.getSize(find.text('TingEcho'));
       final chipSize = tester.getSize(
         find.descendant(
           of: find.byKey(HomeLocationWeatherDisplay.chipKey),

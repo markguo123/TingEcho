@@ -1,5 +1,5 @@
 /* English InfoPlist.strings */
-"CFBundleDisplayName" = "ThoughtEcho";
+"CFBundleDisplayName" = "TingEcho";
 "NSPhotoLibraryUsageDescription" = "Used to insert photos, videos, and Live Photos from your library into notes, or save note cards to your library.";
 "NSPhotoLibraryAddUsageDescription" = "Used to save exported note cards and long images to your photo library.";
 "NSCameraUsageDescription" = "Used to capture photos and videos directly into your notes as attachments.";

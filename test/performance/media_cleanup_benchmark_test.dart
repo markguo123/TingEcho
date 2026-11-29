@@ -7,7 +7,7 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   test('Benchmark media path extraction across quotes', () async {
-    const dummyAppPath = '/data/user/0/com.thoughtecho.app/app_flutter';
+    const dummyAppPath = '/data/user/0/com.tingecho.app/app_flutter';
 
     // 生成 5000 条包含富文本媒体引用的 Quote
     final quotes = List.generate(5000, (i) {
@@ -16,7 +16,7 @@ void main() {
         {
           'insert': {
             'image':
-                '/data/user/0/com.thoughtecho.app/app_flutter/media/images/img_$i.jpg'
+                '/data/user/0/com.tingecho.app/app_flutter/media/images/img_$i.jpg'
           }
         },
         {'insert': '\nMiddle text $i\n'},
@@ -24,7 +24,7 @@ void main() {
           'insert': {
             'custom': {
               'audio':
-                  '/data/user/0/com.thoughtecho.app/app_flutter/media/audios/aud_$i.mp3'
+                  '/data/user/0/com.tingecho.app/app_flutter/media/audios/aud_$i.mp3'
             }
           }
         },

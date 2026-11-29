@@ -14,15 +14,15 @@ void main() {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
-            appBar: AppBar(title: const Text('ThoughtEcho')),
-            body: const Center(child: Text('Welcome to ThoughtEcho')),
+            appBar: AppBar(title: const Text('TingEcho')),
+            body: const Center(child: Text('Welcome to TingEcho')),
           ),
         ),
       );
 
       // Verify the app starts correctly
-      expect(find.text('ThoughtEcho'), findsOneWidget);
-      expect(find.text('Welcome to ThoughtEcho'), findsOneWidget);
+      expect(find.text('TingEcho'), findsOneWidget);
+      expect(find.text('Welcome to TingEcho'), findsOneWidget);
     });
 
     testWidgets('should handle basic navigation', (WidgetTester tester) async {

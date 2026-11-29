@@ -5,7 +5,7 @@ import '../theme/theme_style.dart';
 import 'app_loading_animation.dart';
 
 /// 增强的AI加载对话框
-/// 使用心迹自绘加载动画提供更好的用户体验
+/// 使用婷说自绘加载动画提供更好的用户体验
 class EnhancedAILoadingDialog extends StatelessWidget {
   final String? message;
   final AppLoadingStyle style;

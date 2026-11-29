@@ -359,7 +359,7 @@ extension SmartPushContentSelection on SmartPushService {
       return '🌤️ 同样的天气';
     }
 
-    return '💭 心迹';
+    return '💭 婷说';
   }
 
   /// 获取每日一言及其用于通知点击还原的原始快照元数据

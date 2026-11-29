@@ -678,7 +678,7 @@ void main() {
       addTearDown(() async {
         final file = File(path);
         final parent = file.parent;
-        if (p.basename(parent.path).startsWith('thoughtecho_recv_')) {
+        if (p.basename(parent.path).startsWith('tingecho_recv_')) {
           if (await parent.exists()) {
             await parent.delete(recursive: true);
           }
@@ -1219,7 +1219,7 @@ void main() {
       expect(receivedPaths, hasLength(1));
       expect(
         p.basename(File(receivedPaths.single).parent.path),
-        startsWith('thoughtecho_recv_'),
+        startsWith('tingecho_recv_'),
       );
     });
   });
@@ -1230,17 +1230,17 @@ void main() {
         () {
       expect(
         LocalSendProvider.extractFileName(
-          r'C:\Temp\thoughtecho_backup_123.zip',
+          r'C:\Temp\tingecho_backup_123.zip',
         ),
-        'thoughtecho_backup_123.zip',
+        'tingecho_backup_123.zip',
       );
       expect(
         LocalSendProvider.extractFileName(r'\\server\share\notes.json'),
         'notes.json',
       );
       expect(
-        LocalSendProvider.extractFileName('/tmp/thoughtecho_backup_123.zip'),
-        'thoughtecho_backup_123.zip',
+        LocalSendProvider.extractFileName('/tmp/tingecho_backup_123.zip'),
+        'tingecho_backup_123.zip',
       );
     });
 

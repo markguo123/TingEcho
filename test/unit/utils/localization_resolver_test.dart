@@ -128,13 +128,13 @@ void main() {
     });
 
     test('resolves traditional chinese codes to zh-Hant', () {
-      expect(resolveAppLocalizations('zh-Hant').appTitle, '心跡');
-      expect(resolveAppLocalizations('zh_Hant').appTitle, '心跡');
-      expect(resolveAppLocalizations('zh_TW').appTitle, '心跡');
-      expect(resolveAppLocalizations('zh-HK').appTitle, '心跡');
-      expect(resolveAppLocalizations('zh_MO').appTitle, '心跡');
-      expect(resolveAppLocalizations('zh').appTitle, '心迹');
-      expect(resolveAppLocalizations('zh_CN').appTitle, '心迹');
+      expect(resolveAppLocalizations('zh-Hant').appTitle, '婷说');
+      expect(resolveAppLocalizations('zh_Hant').appTitle, '婷说');
+      expect(resolveAppLocalizations('zh_TW').appTitle, '婷说');
+      expect(resolveAppLocalizations('zh-HK').appTitle, '婷说');
+      expect(resolveAppLocalizations('zh_MO').appTitle, '婷说');
+      expect(resolveAppLocalizations('zh').appTitle, '婷说');
+      expect(resolveAppLocalizations('zh_CN').appTitle, '婷说');
     });
 
     test('strips the region suffix before matching', () {

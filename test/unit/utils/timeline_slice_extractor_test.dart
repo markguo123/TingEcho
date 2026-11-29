@@ -45,7 +45,7 @@ void main() {
         },
         <String, dynamic>{
           'name': 'Async',
-          'cat': 'ThoughtEcho',
+          'cat': 'TingEcho',
           'id': 'task-1',
           'ph': 'b',
           'pid': 1,
@@ -54,7 +54,7 @@ void main() {
         },
         <String, dynamic>{
           'name': 'Async',
-          'cat': 'ThoughtEcho',
+          'cat': 'TingEcho',
           'id': 'task-1',
           'ph': 'e',
           'pid': 1,

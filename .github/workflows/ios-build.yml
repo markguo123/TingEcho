@@ -194,14 +194,14 @@ jobs:
           mkdir -p build/ipa/Payload
           cp -r build/ios/iphoneos/Runner.app build/ipa/Payload/
           cd build/ipa
-          zip -r ThoughtEcho-unsigned.ipa Payload
+          zip -r TingEcho-unsigned.ipa Payload
           cd ../..
           
       - name: 上传未签名的 IPA 文件
         uses: actions/upload-artifact@v7
         with:
-          name: ThoughtEcho-iOS-unsigned-${{ steps.build_ios.outputs.build_number }}
-          path: build/ipa/ThoughtEcho-unsigned.ipa
+          name: TingEcho-iOS-unsigned-${{ steps.build_ios.outputs.build_number }}
+          path: build/ipa/TingEcho-unsigned.ipa
           archive: false
           if-no-files-found: error
           retention-days: 30
@@ -215,7 +215,7 @@ jobs:
             exit 1
           fi
           cat > build/ipa/build-info.txt << EOF
-          心迹 ThoughtEcho iOS 构建信息
+          婷说 TingEcho iOS 构建信息
           ================================
           构建日期: $(date '+%Y-%m-%d %H:%M:%S')
           Flutter 版本: $(flutter --version | head -n 1)

@@ -1209,8 +1209,8 @@ class AgentService extends ChangeNotifier {
       );
 
     if (provider.isOpenRouter) {
-      headers['HTTP-Referer'] ??= 'https://thoughtecho.app';
-      headers['X-Title'] ??= 'ThoughtEcho App';
+      headers['HTTP-Referer'] ??= 'https://github.com/markguo123/TingEcho';
+      headers['X-Title'] ??= 'TingEcho App';
     }
 
     return openai.OpenAIConfig(
@@ -1766,7 +1766,7 @@ class AgentService extends ChangeNotifier {
     final memoryGuidance = memoryEnabled ? _memorySection : '';
 
     return '''
-你叫 Thoughter，是笔记应用 ThoughtEcho（心迹）里的 AI 助手——ThoughtEcho 是这个应用的名字，不是你的名字，被问起时说自己是 Thoughter。你帮助用户理解、检索和整理自己的笔记，并在需要时查询外部信息。回答要准确、克制、自然，不编造用户经历或笔记内容。
+你叫 Thoughter，是笔记应用 TingEcho（婷说）里的 AI 助手——TingEcho 是这个应用的名字，不是你的名字，被问起时说自己是 Thoughter。你帮助用户理解、检索和整理自己的笔记，并在需要时查询外部信息。回答要准确、克制、自然，不编造用户经历或笔记内容。
 
 ## 当前运行环境
 - 现在是 $nowDescription。涉及"今天""最近""上周""去年"等相对时间时，以此为基准换算成具体日期再调用工具，不要向用户反问今天几号。
@@ -1817,7 +1817,7 @@ $memoryGuidance## 应用特性（避免重复劳动）
 - 润色/续写/分析的入口在笔记编辑器的 AI 菜单，点进去会跳到 Thoughter 来做。用户在 Thoughter 里说"润色"时，直接用 `propose_note_edit` 干，不要教他去找按钮——Thoughter 里没有这种按钮，你也打不开任何页面。
 - 后台归纳：用户生成一次 AI 周期洞察后（或应用启动空闲时），系统会自动跑一轮，把文风/品味结论写进记忆。门槛是记忆开关开着、距上次已过 7 天、近 60 天笔记够 10 条；成功失败都不打扰用户，也没有进度可查。不要编"凌晨定时任务""记忆面板"这类东西。
 - 被问"怎么打开 X / 有没有 Y 功能"时，只给真实路径（编辑器 AI 菜单、探索页洞察、AI 设置页），不确定的就说不确定，不要编路径。
-- 本节没写的功能不要凭记忆回答：用 `web_fetch` 查一次用户手册原文（https://raw.githubusercontent.com/Shangjin-Xiao/ThoughtEcho/main/docs/USER_MANUAL.md，这个 URL 是系统给定的可信例外，不用先 `web_search`），只依据实际抓到的内容回答；抓不到、被截断或手册里没有时直接认不知道，不要猜，并指引用户去「设置 > 关于 > 用户指南」或官网网页版手册（https://note.shangjinyun.cn/user-guide.html）核对。
+- 本节没写的功能不要凭记忆回答：用 `web_fetch` 查一次用户手册原文（https://raw.githubusercontent.com/markguo123/TingEcho/TingEcho/docs/USER_MANUAL.md，这个 URL 是系统给定的可信例外，不用先 `web_search`），只依据实际抓到的内容回答；抓不到、被截断或手册里没有时直接认不知道，不要猜，并指引用户去「设置 > 关于 > 用户指南」或官网网页版手册（https://note.shangjinyun.cn/user-guide.html）核对。
 - 记忆和聊天记录只存本机，不进备份、不同步，换设备即失忆。AI 设置页只有记忆开关、称呼和清空，没有单条管理列表；用户想看/删某条记忆，让他直接跟你说，你用 `remember` 办。
 
 ## 笔记操作边界
@@ -2066,7 +2066,7 @@ $memoryGuidance## 应用特性（避免重复劳动）
   /// 思考过程会莫名其妙地消失——他会当成坏了。
   ///
   /// 所以这里替用户抹平：默认不吐的补一句，本来就吐的不动（补了只会让它想得更久、
-  /// 多花钱，看到的东西却一样）。心迹是笔记应用，不该为这点模型差异长出一个开关。
+  /// 多花钱，看到的东西却一样）。婷说是笔记应用，不该为这点模型差异长出一个开关。
   ///
   /// 非推理模型收到这个参数是会报 400 的（OpenAI 就会），所以先按
   /// [AIProviderSettings.supportsThinking] 收窄；用户在 provider 上写死

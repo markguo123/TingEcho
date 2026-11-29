@@ -441,8 +441,8 @@ class AIProviderSettings implements AIConfig {
 
     headers['Authorization'] = 'Bearer $apiKey';
     if (isOpenRouter) {
-      headers['HTTP-Referer'] = 'https://thoughtecho.app';
-      headers['X-Title'] = 'ThoughtEcho App';
+      headers['HTTP-Referer'] = 'https://github.com/markguo123/TingEcho';
+      headers['X-Title'] = 'TingEcho App';
     }
 
     return headers;

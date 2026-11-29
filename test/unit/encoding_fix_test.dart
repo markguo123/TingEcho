@@ -53,7 +53,7 @@ void main() {
         'createdAt': DateTime.now().toIso8601String(),
         'notes': {
           'metadata': {
-            'app': '心迹',
+            'app': '婷说',
             'version': 1,
             'exportTime': DateTime.now().toIso8601String(),
           },

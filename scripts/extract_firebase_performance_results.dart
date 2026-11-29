@@ -1,8 +1,8 @@
 import 'dart:convert';
 import 'dart:io';
 
-const String _legacyPrefix = 'THOUGHTECHO_PERF:';
-const String _chunkPrefix = 'THOUGHTECHO_PERF_CHUNK:';
+const String _legacyPrefix = 'TINGECHO_PERF:';
+const String _chunkPrefix = 'TINGECHO_PERF_CHUNK:';
 
 Never _usage() {
   stderr.writeln(

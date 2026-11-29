@@ -8,7 +8,7 @@ import 'package:openai_dart/openai_dart.dart' as openai;
 import 'package:thoughtecho/models/ai_provider_settings.dart';
 import 'package:thoughtecho/services/openai_stream_service.dart';
 
-/// 集成测试：直接调用 ThoughtEcho 代码测试 AI 功能
+/// 集成测试：直接调用 TingEcho 代码测试 AI 功能
 ///
 /// 运行: timeout 60s flutter test --reporter compact test/integration/ai_service_integration_test.dart
 ///
@@ -98,7 +98,7 @@ void main() {
       final service = OpenAIStreamService();
       final messages = [
         openai.ChatMessage.system(
-          'You are ThoughtEcho daily inspiration generator. Generate a poetic daily prompt.',
+          'You are TingEcho daily inspiration generator. Generate a poetic daily prompt.',
         ),
         openai.ChatMessage.user(
             'City: Beijing, Weather: Sunny, Temperature: 25C'),

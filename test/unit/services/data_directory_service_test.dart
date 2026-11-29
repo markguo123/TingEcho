@@ -90,8 +90,8 @@ void main() {
 
     test('相对路径以数据目录为基准，保持子目录结构', () async {
       final dataDir = Directory(abs('ThoughtEcho'))..createSync();
-      createFile('ThoughtEcho/databases/thoughtecho.db');
-      createFile('ThoughtEcho/media/sub/photo.jpg');
+      createFile('TingEcho/databases/thoughtecho.db');
+      createFile('TingEcho/media/sub/photo.jpg');
 
       final scan = await DataDirectoryService.collectFilesForMigration(
         dataDir.path,
@@ -207,8 +207,7 @@ void main() {
       );
 
       expect(
-        File(path.join(target.path, 'databases', 'thoughtecho.db'))
-            .existsSync(),
+        File(path.join(target.path, 'databases', 'thoughtecho.db')).existsSync(),
         isTrue,
       );
       expect(
@@ -281,8 +280,8 @@ void main() {
       // 用 Windows 风格路径直接验证，不依赖宿主平台。
       final windows = path.Context(style: path.Style.windows);
       expect(
-        windows.equals(r'C:\Users\Me\Documents\ThoughtEcho',
-            r'c:\users\me\documents\thoughtecho'),
+        windows.equals(r'C:\Users\Me\Documents\TingEcho',
+            r'c:\users\me\documents\tingecho'),
         isTrue,
       );
     });
@@ -290,8 +289,8 @@ void main() {
     test('不同盘符的目标不会被误判为祖先或嵌套', () {
       // package:path 的 Windows 风格把盘符作为第一段比较，跨盘迁移不应被拦。
       final windows = path.Context(style: path.Style.windows);
-      const current = r'C:\Users\Me\Documents\ThoughtEcho';
-      const target = r'D:\ThoughtEcho';
+      const current = r'C:\Users\Me\Documents\TingEcho';
+      const target = r'D:\TingEcho';
       expect(windows.isWithin(target, current), isFalse);
       expect(windows.isWithin(current, target), isFalse);
     });

@@ -5,7 +5,7 @@ import 'package:flutter/services.dart';
 
 import '../utils/app_logger.dart';
 
-/// 文本选择菜单里的「摘录到心迹」入口。
+/// 文本选择菜单里的「摘录到婷说」入口。
 ///
 /// **只有 Android 有这个能力**：channel 的另一端是
 /// `android/app/src/main/kotlin/com/shangjin/thoughtecho/MainActivity.kt`，

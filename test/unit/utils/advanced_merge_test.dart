@@ -109,7 +109,7 @@ void main() {
       );
       expect(cleaned, equals('Hello World!'));
 
-      final truncated = StringUtils.truncateForPreview('ThoughtEcho Note', 7);
+      final truncated = StringUtils.truncateForPreview('TingEcho Note', 7);
       expect(truncated, equals('Thought...'));
     });
   });

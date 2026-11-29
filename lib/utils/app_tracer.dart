@@ -6,7 +6,7 @@ import 'package:thoughtecho/utils/sanitization_utils.dart';
 ///
 /// 在两处用到，所以放在这里而不是各写一遍字面量：`note_list_scroll.dart` 起事务，
 /// `sentry_helper.dart` 的 [sanitizeSentryTransaction] 按它筛掉不卡的那些会话。
-const String scrollSessionTraceName = 'ThoughtEcho.NoteListView.scrollSession';
+const String scrollSessionTraceName = 'TingEcho.NoteListView.scrollSession';
 
 /// 滚动会话收尾地标的名字，帧统计以 span data 的形式挂在它上面。
 const String scrollSessionFinalizeTraceName =
@@ -37,7 +37,7 @@ class AppTracer {
 
   /// 启动一段性能追踪
   ///
-  /// [name] Timeline 和 Sentry 的统一事件名，例如 'ThoughtEcho.NoteListView.loadMore'
+  /// [name] Timeline 和 Sentry 的统一事件名，例如 'TingEcho.NoteListView.loadMore'
   /// [operation] Sentry 专用的分类标记，默认为 'ui.action'。对于加载动作建议用 'ui.load'
   ///
   /// [forceRootTransaction] 强制起一个根事务，哪怕作用域上已经绑着别的 span。
@@ -53,7 +53,7 @@ class AppTracer {
     bool forceRootTransaction = false,
   }) {
     // 1. 启动本地 Timeline (供 Firebase 和 DevTools 抓取)
-    final timeline = developer.TimelineTask(filterKey: 'ThoughtEcho')
+    final timeline = developer.TimelineTask(filterKey: 'TingEcho')
       ..start(name, arguments: arguments);
 
     // 2. 启动线上 Sentry Span

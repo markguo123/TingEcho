@@ -1138,7 +1138,7 @@ abstract class _DatabaseServiceBase extends ChangeNotifier {
         try {
           final backupPath = join(
             dbPath,
-            'thoughtecho_backup_${DateTime.now().millisecondsSinceEpoch}.db',
+            'tingecho_backup_${DateTime.now().millisecondsSinceEpoch}.db',
           );
           await file.copy(backupPath);
           logDebug('已将可能损坏的数据库备份到 $backupPath');

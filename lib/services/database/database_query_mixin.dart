@@ -2,6 +2,15 @@ part of '../database_service.dart';
 
 /// Mixin providing core query operations for DatabaseService.
 mixin _DatabaseQueryMixin on _DatabaseServiceBase {
+  static const _excludeHiddenQuoteCondition = '''
+    NOT EXISTS (
+      SELECT 1 FROM quote_tags qt_hidden
+      WHERE qt_hidden.quote_id = q.id AND qt_hidden.tag_id = ?
+    )
+  ''';
+  static const _excludeDeletedQuoteCondition =
+      '(q.is_deleted = 0 OR q.is_deleted IS NULL)';
+
   String _buildQuoteQuerySignature({
     required List<String>? tagIds,
     required String? categoryId,
@@ -511,18 +520,12 @@ mixin _DatabaseQueryMixin on _DatabaseServiceBase {
 
     // 排除隐藏笔记（如果需要）
     if (excludeHiddenNotes) {
-      conditions.add('''
-        NOT EXISTS (
-          SELECT 1 FROM quote_tags qt_hidden
-          WHERE qt_hidden.quote_id = q.id
-          AND qt_hidden.tag_id = ?
-        )
-      ''');
+      conditions.add(_excludeHiddenQuoteCondition);
       args.add(_DatabaseServiceBase.hiddenTagId);
     }
 
     if (!includeDeleted) {
-      conditions.add('(q.is_deleted = 0 OR q.is_deleted IS NULL)');
+      conditions.add(_excludeDeletedQuoteCondition);
     }
 
     // 分类筛选
@@ -757,6 +760,33 @@ mixin _DatabaseQueryMixin on _DatabaseServiceBase {
     );
 
     return quotes;
+  }
+
+  /// Position in the same visible tag order used by the comparison page.
+  Future<int?> getVisibleTagQuoteOffset({
+    required String tagId,
+    required String quoteId,
+    required bool newestFirst,
+  }) async {
+    final db = await safeDatabase;
+    final comparison = newestFirst ? '>' : '<';
+    final result = await db.rawQuery('''
+      WITH visible AS (
+        SELECT q.id, q.date
+        FROM quote_tags membership
+        JOIN quotes q ON q.id = membership.quote_id
+        WHERE membership.tag_id = ?
+          AND $_excludeDeletedQuoteCondition
+          AND $_excludeHiddenQuoteCondition
+      )
+      SELECT (
+        SELECT COUNT(*) FROM visible
+        WHERE (date, id) $comparison (target.date, target.id)
+      ) AS quote_offset
+      FROM visible target
+      WHERE target.id = ?
+    ''', [tagId, _DatabaseServiceBase.hiddenTagId, quoteId]);
+    return result.firstOrNull?['quote_offset'] as int?;
   }
 
   /// 获取指定分类下未删除笔记的总数（用于同步冲突笔记计数等场景）

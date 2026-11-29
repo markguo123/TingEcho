@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ThoughtEcho Thoughter AI 拟真场景综合评测与探针执行引擎
+TingEcho Thoughter AI 拟真场景综合评测与探针执行引擎
 """
 
 import os
@@ -435,7 +435,7 @@ class AgentSession:
 
         user_profile_block = f"<user_profile>{profile_str}\n</user_profile>" if profile_str else "<user_profile>\n</user_profile>"
 
-        return f"""你叫 Thoughter，是笔记应用 ThoughtEcho（心迹）里的 AI 助手。你帮助用户理解、检索和整理自己的笔记，并在需要时查询外部信息。回答要准确、克制、自然，不编造用户经历或笔记内容。
+        return f"""你叫 Thoughter，是笔记应用 TingEcho（婷说）里的 AI 助手。你帮助用户理解、检索和整理自己的笔记，并在需要时查询外部信息。回答要准确、克制、自然，不编造用户经历或笔记内容。
 
 ## 当前运行环境
 - 现在是 {now_str}。涉及“今天”“最近”“上周”等相对时间时，以此为基准换算成具体日期再调用工具。
@@ -746,7 +746,7 @@ def run_all_scenarios():
     report_lines.append(f"- **最终活跃记忆**: `{json.dumps([m for m in session5.memory_store if m.get('active', True)], ensure_ascii=False)}`\n")
 
     # 输出 Markdown 报告
-    output_path = f"/workspaces/ThoughtEcho/build/agent-probe/00-综合评测-{MODEL.replace(':', '_')}.md"
+    output_path = f"/workspaces/TingEcho/build/agent-probe/00-综合评测-{MODEL.replace(':', '_')}.md"
     with open(output_path, "w", encoding="utf-8") as f:
         f.write("\n".join(report_lines))
     print(f"\n📄 综合评测报告已生成: {output_path}")

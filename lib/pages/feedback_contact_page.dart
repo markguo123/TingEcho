@@ -13,11 +13,10 @@ class FeedbackContactPage extends StatelessWidget {
   const FeedbackContactPage({super.key});
 
   static const String _feedbackUrl =
-      'https://github.com/Shangjin-Xiao/ThoughtEcho/issues/new/choose';
-  static const String _projectUrl =
-      'https://github.com/Shangjin-Xiao/ThoughtEcho';
+      'https://github.com/markguo123/TingEcho/issues/new/choose';
+  static const String _projectUrl = 'https://github.com/markguo123/TingEcho';
   static const String _discussionUrl =
-      'https://github.com/Shangjin-Xiao/ThoughtEcho/discussions';
+      'https://github.com/markguo123/TingEcho/discussions';
   static const String _emailUrl = 'mailto:shangjinyun@proton.me';
 
   Future<void> _launchUrl(BuildContext context, String url) async {

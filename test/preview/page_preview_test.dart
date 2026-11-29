@@ -1,7 +1,7 @@
 // 记录页 / 设置页的预览脚手架。和 `theme_preview_test.dart` 是同一路数——
 // `matchesGoldenFile` 只是落盘手段，一律配 `--update-goldens` 跑，不是断言测试。
 //
-//   THOUGHTECHO_PREVIEW_FONTS=/path/to/fonts \
+//   TINGECHO_PREVIEW_FONTS=/path/to/fonts \
 //     flutter test --update-goldens test/preview/page_preview_test.dart
 //
 // 为什么单独开一个文件而不是往 `theme_preview_test.dart` 里塞：那边只渲首页，
@@ -247,11 +247,11 @@ Future<void> _loadPreviewFonts(String? dir) async {
 }
 
 void main() {
-  final fontDir = Platform.environment['THOUGHTECHO_PREVIEW_FONTS'];
+  final fontDir = Platform.environment['TINGECHO_PREVIEW_FONTS'];
   // 出图前缀，用来在同一棵工作树上区分「改动前 / 改动后」两轮。
-  final tag = Platform.environment['THOUGHTECHO_PREVIEW_TAG'] ?? 'current';
+  final tag = Platform.environment['TINGECHO_PREVIEW_TAG'] ?? 'current';
   final outDir =
-      Platform.environment['THOUGHTECHO_PREVIEW_OUT'] ?? 'test/preview/images';
+      Platform.environment['TINGECHO_PREVIEW_OUT'] ?? 'test/preview/images';
 
   setUpAll(() async {
     await TestHarness.initialize();

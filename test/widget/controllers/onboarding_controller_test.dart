@@ -383,8 +383,8 @@ void main() {
     setUp(() async {
       await TestHarness.initialize();
       PackageInfo.setMockInitialValues(
-        appName: 'ThoughtEcho',
-        packageName: 'com.example.thoughtecho',
+        appName: 'TingEcho',
+        packageName: 'com.example.tingecho',
         version: '1.2.3',
         buildNumber: '1',
         buildSignature: '',
@@ -573,8 +573,8 @@ void main() {
           Provider.debugCheckInvalidValueType;
       Provider.debugCheckInvalidValueType = null;
       PackageInfo.setMockInitialValues(
-        appName: 'ThoughtEcho',
-        packageName: 'com.example.thoughtecho',
+        appName: 'TingEcho',
+        packageName: 'com.example.tingecho',
         version: '1.0.0',
         buildNumber: '1',
         buildSignature: '',

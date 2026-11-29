@@ -1,7 +1,7 @@
 import 'dart:async';
 import '../models/device.dart';
 
-/// Simplified isolate actions for ThoughtEcho
+/// Simplified isolate actions for TingEcho
 /// Based on LocalSend's isolate system but adapted for our architecture
 
 class IsolateTaskResult<T> {
@@ -71,12 +71,12 @@ class IsolateFavoriteHttpDiscoveryAction {
   });
 }
 
-/// Simplified isolate provider for ThoughtEcho
+/// Simplified isolate provider for TingEcho
 class ParentIsolateProvider {
   int get uploadIsolateCount => 2; // Default to 2 concurrent uploads
 
   // Simplified dispatch methods - these would need to be implemented
-  // based on ThoughtEcho's architecture
+  // based on TingEcho's architecture
   IsolateTaskResult<double> dispatchTakeResult(IsolateHttpUploadAction action) {
     // This is a placeholder - would need actual implementation
     final controller = StreamController<double>();

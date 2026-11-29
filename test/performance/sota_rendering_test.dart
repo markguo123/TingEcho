@@ -9,7 +9,7 @@ void main() {
   group('SOTA Card Rendering Performance and Correctness', () {
     test('sotaModern SVG should be convertible to Image Bytes', () async {
       final svg = CardTemplates.sotaModernTemplate(
-        brandName: 'ThoughtEcho',
+        brandName: 'TingEcho',
         content:
             'Testing SOTA rendering performance. This SVG contains complex mesh gradients and drop shadows.',
         author: 'Sisyphus',
@@ -38,7 +38,7 @@ void main() {
     test('upgraded knowledgeTemplate with mesh gradients should be convertible',
         () async {
       final svg = CardTemplates.knowledgeTemplate(
-        brandName: 'ThoughtEcho',
+        brandName: 'TingEcho',
         content: 'Testing upgraded knowledge template.',
         author: 'Sisyphus',
       );

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">ThoughtEcho</string>
-    <string name="excerpt_intent_label">Excerpt to ThoughtEcho</string>
+    <string name="app_name">TingEcho</string>
+    <string name="excerpt_intent_label">Excerpt to TingEcho</string>
 </resources>

@@ -261,7 +261,7 @@ jobs:
               --dart-define=APTABASE_APP_KEY="$APTABASE_APP_KEY"
 
             cp "build/app/outputs/flutter-apk/app-$OUTPUT_FLAVOR-$BUILD_MODE.apk" \
-              "build/app/outputs/release-artifacts/thoughtecho-$FLAVOR-$BUILD_MODE.apk"
+              "build/app/outputs/release-artifacts/tingecho-$FLAVOR-$BUILD_MODE.apk"
           }
 
           if [[ "$BUILD_VARIANT" == "both" || "$BUILD_VARIANT" == "standard64" ]]; then
@@ -311,7 +311,7 @@ jobs:
 
           mkdir -p build/app/outputs/release-artifacts
           cp -v "$aab_path" \
-            "build/app/outputs/release-artifacts/thoughtecho-play-release.aab"
+            "build/app/outputs/release-artifacts/tingecho-play-release.aab"
 
       # archive: false 时 upload-artifact 只接受单个文件，
       # build_variant=both 会产出两个 APK，因此按变体分开上传。
@@ -320,7 +320,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: app-${{ inputs.build_mode || 'release' }}-standard64-apk
-          path: build/app/outputs/release-artifacts/thoughtecho-standard64-*.apk
+          path: build/app/outputs/release-artifacts/tingecho-standard64-*.apk
           archive: false
           if-no-files-found: error
           retention-days: 30
@@ -330,7 +330,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: app-${{ inputs.build_mode || 'release' }}-arm32Compat-apk
-          path: build/app/outputs/release-artifacts/thoughtecho-arm32Compat-*.apk
+          path: build/app/outputs/release-artifacts/tingecho-arm32Compat-*.apk
           archive: false
           if-no-files-found: error
           retention-days: 30
@@ -340,7 +340,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: app-release-play-aab
-          path: build/app/outputs/release-artifacts/thoughtecho-play-release.aab
+          path: build/app/outputs/release-artifacts/tingecho-play-release.aab
           archive: false
           if-no-files-found: error
           retention-days: 30

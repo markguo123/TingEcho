@@ -219,7 +219,7 @@ void main() {
       ]);
 
       final turn = await probe.ask(
-        '帮我读一下这个页面 https://example.com/thoughtecho-does-not-exist-404 '
+        '帮我读一下这个页面 https://example.com/tingecho-does-not-exist-404 '
         '然后把要点记成一条笔记。',
       );
 

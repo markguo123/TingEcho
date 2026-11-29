@@ -58,9 +58,9 @@ void main() {
       expect(type, equals('json'));
     });
 
-    test('应该能够验证包含backup_data.json的ZIP文件', () async {
+    test('应该能够验证原版应用导出的ZIP备份', () async {
       // 创建一个包含backup_data.json的ZIP文件
-      final zipPath = '${tempDir.path}/valid_backup.zip';
+      final zipPath = '${tempDir.path}/thoughtecho_backup_fixture.zip';
       final archive = Archive();
 
       // 创建有效的备份数据结构
@@ -110,7 +110,7 @@ void main() {
         'createdAt': DateTime.now().toIso8601String(),
         'notes': {
           'metadata': {
-            'app': '心迹',
+            'app': '婷说',
             'version': 1,
             'exportTime': DateTime.now().toIso8601String(),
           },

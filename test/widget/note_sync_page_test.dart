@@ -85,7 +85,7 @@ void main() {
       // 验证空设备列表提示
       expect(find.text('未发现附近设备'), findsOneWidget);
       expect(
-        find.text('请确保目标设备也打开了心迹同步页\n并且两台设备在同一WiFi网络中'),
+        find.text('请确保目标设备也打开了婷说同步页\n并且两台设备在同一WiFi网络中'),
         findsOneWidget,
       );
     });

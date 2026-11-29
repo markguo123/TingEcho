@@ -389,7 +389,7 @@ class SVGCardWidget extends StatelessWidget {
     $fallbackHint
   </text>
 
-  <!-- 心迹标识 -->
+  <!-- 婷说标识 -->
   <text x="200" y="570" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial, sans-serif" font-size="10">
     $fallbackIdentifier
   </text>

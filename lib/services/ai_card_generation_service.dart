@@ -202,7 +202,7 @@ class AICardGenerationService extends ChangeNotifier {
     int width = 400,
     int height = 600,
     String? customName,
-    String fileNamePrefix = 'ThoughtEcho_Card',
+    String fileNamePrefix = 'TingEcho_Card',
     double scaleFactor = 2.0,
     ExportRenderMode renderMode = ExportRenderMode.contain,
     BuildContext? context,
@@ -326,7 +326,7 @@ class AICardGenerationService extends ChangeNotifier {
           renderMode: renderMode,
           context: context,
           customName:
-              '心迹_Card_${i + 1}_${DateTime.now().millisecondsSinceEpoch}',
+              '婷说_Card_${i + 1}_${DateTime.now().millisecondsSinceEpoch}',
         );
         savedFiles.add(fileName);
 

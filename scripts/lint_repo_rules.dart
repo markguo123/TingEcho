@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 
-/// Lightweight deterministic linter for ThoughtEcho repository conventions.
+/// Lightweight deterministic linter for TingEcho repository conventions.
 ///
 /// Enforces mechanical rules documented in `AGENTS.md` on newly added/modified
 /// lines (or explicit files) using a pure-stdlib Dart lexical comment/string

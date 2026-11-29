@@ -15,7 +15,7 @@ import 'package:mime/mime.dart';
 import 'package:path/path.dart' as p;
 import 'package:thoughtecho/utils/app_logger.dart';
 
-/// Simplified receive controller for ThoughtEcho
+/// Simplified receive controller for TingEcho
 /// Based on LocalSend's receive_controller but with minimal dependencies
 class ReceiveController {
   /// Safe file extensions permitted for incoming transfers.
@@ -97,9 +97,9 @@ class ReceiveController {
   /// Handle info request - returns device information
   Map<String, dynamic> handleInfoRequest() {
     return {
-      'alias': 'ThoughtEcho',
+      'alias': 'TingEcho',
       'version': protocolVersion,
-      'deviceModel': 'ThoughtEcho App',
+      'deviceModel': 'TingEcho App',
       'deviceType': 'mobile',
       'fingerprint': _cachedFingerprint ?? 'uninitialized',
       'download': true,
@@ -332,8 +332,7 @@ class ReceiveController {
         throw Exception('Blocked file type');
       }
 
-      uploadTempDir =
-          await Directory.systemTemp.createTemp('thoughtecho_recv_');
+      uploadTempDir = await Directory.systemTemp.createTemp('tingecho_recv_');
       final sanitizedName = _sanitizeFileName(fileName);
       final targetPath = p.join(uploadTempDir.path, sanitizedName);
       if (!p.isWithin(

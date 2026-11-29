@@ -25,6 +25,7 @@ import 'settings_page.dart';
 import 'note_full_editor_page.dart';
 import '../services/settings_service.dart'; // Import SettingsService
 import '../utils/app_logger.dart';
+import '../utils/icon_utils.dart';
 import '../utils/aptabase_helper.dart';
 import '../services/ai_card_generation_service.dart';
 import '../gen_l10n/app_localizations.dart';
@@ -683,6 +684,17 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
   bool _isGrowthTag(NoteTag tag) =>
       !tag.isDefault && !DatabaseService.systemTagIds.contains(tag.id);
 
+  Future<void> _openGrowthComparison(NoteTag tag) async {
+    await Navigator.of(context).push<void>(
+      MaterialPageRoute<void>(
+        builder: (_) => GrowthComparisonPage(
+          tag: tag,
+          onAdd: () => _noteEditorActions.add(prefilledTagIds: [tag.id]),
+        ),
+      ),
+    );
+  }
+
   void _showAddQuoteDialog({
     List<String>? prefilledTagIds,
     String? prefilledContent,
@@ -950,6 +962,8 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
                   final screenWidth = constraints.maxWidth;
                   final isSmallScreen = screenHeight < 600;
                   final isVerySmallScreen = screenHeight < 550;
+                  final growthTags =
+                      _pageController.tags.where(_isGrowthTag).toList();
 
                   return SingleChildScrollView(
                     physics: const AlwaysScrollableScrollPhysics(),
@@ -957,47 +971,41 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
                       height: screenHeight, // 确保占满整个屏幕高度
                       child: Column(
                         children: [
-                          if (_pageController.tags.any(_isGrowthTag))
+                          if (growthTags.isNotEmpty)
                             SizedBox(
                               height: kMinInteractiveDimension,
-                              child: ListView(
+                              child: ListView.builder(
+                                padding:
+                                    const EdgeInsets.symmetric(horizontal: 8),
                                 scrollDirection: Axis.horizontal,
-                                children: [
-                                  for (final tag
-                                      in _pageController.tags.where(_isGrowthTag))
-                                    Padding(
-                                      padding: const EdgeInsetsDirectional.only(
-                                        start: 8,
-                                      ),
-                                      child: InputChip(
-                                        label: Text(tag.name),
-                                        deleteIcon: const Icon(Icons.compare_arrows),
-                                        deleteButtonTooltipMessage:
-                                            l10n.growthComparison,
-                                        onDeleted: () {
-                                          Navigator.of(context).push<void>(
-                                            MaterialPageRoute<void>(
-                                              builder: (_) => GrowthComparisonPage(
-                                                tag: tag,
-                                                onAdd: () => _noteEditorActions.add(
-                                                  prefilledTagIds: [tag.id],
-                                                ),
-                                              ),
-                                            ),
-                                          );
-                                        },
-                                        onPressed: () {
-                                          context
-                                              .read<NoteSearchController>()
-                                              .updateSearch('');
-                                          _pageController.setSelectedTagIds([
-                                            tag.id,
-                                          ]);
-                                          _onTabChanged(1);
-                                        },
+                                itemCount: growthTags.length,
+                                itemBuilder: (context, index) {
+                                  final tag = growthTags[index];
+                                  final label =
+                                      l10n.growthComparisonForTag(tag.name);
+                                  return Tooltip(
+                                    message: label,
+                                    child: TextButton.icon(
+                                      onPressed: () =>
+                                          _openGrowthComparison(tag),
+                                      icon: tag.iconName?.isNotEmpty == true
+                                          ? switch (IconUtils.getDisplayIcon(
+                                              tag.iconName)) {
+                                              String emoji => ExcludeSemantics(
+                                                  child: Text(emoji)),
+                                              IconData icon => Icon(icon),
+                                              _ => null,
+                                            }
+                                          : null,
+                                      label: ConstrainedBox(
+                                        constraints:
+                                            const BoxConstraints(maxWidth: 240),
+                                        child: Text(label,
+                                            overflow: TextOverflow.ellipsis),
                                       ),
                                     ),
-                                ],
+                                  );
+                                },
                               ),
                             ),
                           // 每日一言部分 - 占用大部分空间，但保留足够空间给今日思考。

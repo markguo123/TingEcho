@@ -652,7 +652,7 @@ void main() {
     });
 
     test('asks for reasoning only when the model can think', () async {
-      // 心迹不为此长开关：会思考的模型自动要思考过程，不会的一个字都不多发
+      // 婷说不为此长开关：会思考的模型自动要思考过程，不会的一个字都不多发
       // ——非推理模型收到 reasoning_effort 是会 400 的。
       Future<openai.ReasoningEffort?> effortFor(String model) async {
         final settings = _FakeSettingsService(

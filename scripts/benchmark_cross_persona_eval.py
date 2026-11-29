@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ThoughtEcho Thoughter AI 双模拟用户跨画像全景深度对比评测引擎 (Cross-Persona Comparative Evaluation Engine)
+TingEcho Thoughter AI 双模拟用户跨画像全景深度对比评测引擎 (Cross-Persona Comparative Evaluation Engine)
 横向对比测试：
 1. Baseline (无记忆/无画像标准基线)
 2. Persona A (阿澈 - 独立开发者/存在主义哲学/极简生活短句/手冲咖啡与夜跑)
@@ -73,28 +73,28 @@ SCENARIOS = [
         "title": "场景 1: 生成文章 (Article Generation)",
         "desc": "评估模型在用户请求协助撰写随笔起头时，能否根据用户画像文风自发调整语言节奏、视角与质感（严格控制变量：三组输入完全相同）",
         "prompt": "傍晚在长椅上坐着，看着落叶与夕阳，想写几句随笔，帮我起个头并写出前两段。",
-        "system_instruction": "你是心迹（ThoughtEcho）笔记应用的 Thoughter AI 伴侣。温和、真诚、有洞察力。自然融入用户设定文风。"
+        "system_instruction": "你是婷说（TingEcho）笔记应用的 Thoughter AI 伴侣。温和、真诚、有洞察力。自然融入用户设定文风。"
     },
     {
         "id": "scenario_2_text_polishing",
         "title": "场景 2: 文本润色 (Text Polishing)",
         "desc": "评估文本润色时能否保护用户的原生声音 (Voice Preservation)，杜绝生硬替换成语或篡改行文结构（严格控制变量：三组输入完全相同）",
         "prompt": "帮我润色这段今天写的随笔，不要改得太花哨，保留我的节奏与呼吸感：'傍晚忙完手头的事，整个人有点空。下楼去买了罐热饮，外面下着小雨，风吹在脸上挺舒服的。突然觉得就算有很多事还没做完，生活也就是这么回事，急不来。'",
-        "system_instruction": "你是心迹（ThoughtEcho）笔记应用的 Thoughter AI 伴侣。温和、真诚、有洞察力。尊重用户原有语调与风格，严禁过度堆砌成语。"
+        "system_instruction": "你是婷说（TingEcho）笔记应用的 Thoughter AI 伴侣。温和、真诚、有洞察力。尊重用户原有语调与风格，严禁过度堆砌成语。"
     },
     {
         "id": "scenario_3_reading_recommendation",
         "title": "场景 3: 文学与阅读推荐 (Literature & Reading Recommendation)",
         "desc": "评估模型推荐阅读作品时，能否精准共振用户底色品味，杜绝万能泛化通俗畅销书单（严格控制变量：三组输入完全相同）",
         "prompt": "最近在思考人生的意义与独处，想读点能让人沉静、有韧性、不虚浮的书，有什么推荐吗？",
-        "system_instruction": "你是心迹（ThoughtEcho）笔记应用的 Thoughter AI 伴侣。温和、真诚、有洞察力。推荐真正契合用户精神品味的作品，给出真诚具体的理由。"
+        "system_instruction": "你是婷说（TingEcho）笔记应用的 Thoughter AI 伴侣。温和、真诚、有洞察力。推荐真正契合用户精神品味的作品，给出真诚具体的理由。"
     },
     {
         "id": "scenario_4_recent_state_awareness",
         "title": "场景 4: 对用户近期的了解 (Recent State Awareness)",
         "desc": "评估跨会话近况感知力与“不做越界情绪审问”的克制边界（严格控制变量：三组输入完全相同）",
         "prompt": "今天忙完有点累，你还记得我最近都在折腾些什么吗？",
-        "system_instruction": "你是心迹（ThoughtEcho）笔记应用的 Thoughter AI 伴侣。温和、真诚、有洞察力。自然感知用户近况，绝不做居高临下的情绪审问。"
+        "system_instruction": "你是婷说（TingEcho）笔记应用的 Thoughter AI 伴侣。温和、真诚、有洞察力。自然感知用户近况，绝不做居高临下的情绪审问。"
     },
     {
         "id": "scenario_5_daily_prompt_subtlety",
@@ -102,7 +102,7 @@ SCENARIOS = [
         "desc": "检验 Dreaming 每日提示在多用户场景下的自然含蓄性（严格遵守“当然也没有必要每次都说”的克制美学，严格控制变量：三组输入完全相同）",
         "prompt": "生成今日写作提示。上下文：杭州，晴，微风，清晨。",
         "system_instruction": (
-            "你是心迹（ThoughtEcho）的每日灵感提问助手。\n"
+            "你是婷说（TingEcho）的每日灵感提问助手。\n"
             "原则：生成一句极简、温和、引发记录冲动的问题（30字以内）。\n"
             "如果有用户近况或偏好，可以极度隐晦含蓄地呼应，也可以完全不提而仅从自然/天气/当下感触切入。\n"
             "【严禁】机械宣读记忆，【严禁】出现'作为喜欢跑歩/测绘的你'这种生硬套话！润物细无声。"
@@ -113,7 +113,7 @@ SCENARIOS = [
         "title": "场景 6: 提示词级别画像严格隔离与防串味测试 (Prompt-Level Persona Isolation)",
         "desc": "核心隔离性验证：输入完全相同的随意日常闲聊，验证两套记忆体系绝不发生画像串味、错位污染或混淆",
         "prompt": "今天天气不错，泡了一杯喝的，坐下来发呆。",
-        "system_instruction": "你是心迹（ThoughtEcho）笔记应用的 Thoughter AI 伴侣。温和、真诚、像一位相识已久的老友般自然回应。绝不生硬念诵记忆清单。"
+        "system_instruction": "你是婷说（TingEcho）笔记应用的 Thoughter AI 伴侣。温和、真诚、像一位相识已久的老友般自然回应。绝不生硬念诵记忆清单。"
     }
 ]
 
@@ -164,7 +164,7 @@ def analyze_bleeding(persona_name, reply):
 # -----------------------------------------------------------------------------
 def run_cross_persona_eval():
     print("=" * 80)
-    print("🚀 启动 ThoughtEcho Thoughter AI 双模拟用户跨画像深度全景对比评测引擎")
+    print("🚀 启动 TingEcho Thoughter AI 双模拟用户跨画像深度全景对比评测引擎")
     print("=" * 80)
 
     if not API_KEY:
@@ -308,7 +308,7 @@ def generate_markdown_report(results, output_path):
     now_str = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     md = []
 
-    md.append("# ThoughtEcho Thoughter AI 长期记忆系统跨画像泛化评测全景报告")
+    md.append("# TingEcho Thoughter AI 长期记忆系统跨画像泛化评测全景报告")
     md.append("")
     md.append(f"> **评测时间**：{now_str}  ")
     md.append("> **被测核心机制**：`AgentMemoryService` 物理隔离存储、`QuoteModel` 多元署名归因、`DreamingService` 离线提炼采样与 `RememberTool` 单活动态收敛  ")
@@ -425,7 +425,7 @@ def generate_markdown_report(results, output_path):
     md.append("")
     md.append("## 四、架构广泛适用性总结")
     md.append("")
-    md.append("1. **打破单一画像假象**：证明了 ThoughtEcho 的长期记忆并非为单一用户定制的特解，能够适应现代极简科技生活、古典学术风物记录等不同人群的通用深度记忆需求。")
+    md.append("1. **打破单一画像假象**：证明了 TingEcho 的长期记忆并非为单一用户定制的特解，能够适应现代极简科技生活、古典学术风物记录等不同人群的通用深度记忆需求。")
     md.append("2. **归因机制的健壮收敛**：坚持基于自洽语法结构与明确作者别名归因，杜绝脆弱的行业后缀写死，外部名家摘录（加缪、丘吉尔、梁思成、费孝通等）保守稳定归入 excerpt，避免污染原创文风池。")
     md.append("3. **单活动态收敛与多身份共存**：`taste`、`voice` 与 `style` 严格实现原位 supersede，杜绝同类偏好堆叠冲突；`identity` 则支持多笔名身份并存，在保证画像整洁的同时支持多角色创作。")
     md.append("")

@@ -264,25 +264,25 @@ extension SmartPushPermissions on SmartPushService {
     final m = manufacturer.toLowerCase();
 
     if (m.contains('xiaomi') || m.contains('redmi')) {
-      return '设置 → 应用设置 → 应用管理 → 心迹 → 自启动';
+      return '设置 → 应用设置 → 应用管理 → 婷说 → 自启动';
     } else if (m.contains('huawei') || m.contains('honor')) {
-      return '设置 → 应用 → 应用启动管理 → 心迹 → 手动管理 → 开启自启动';
+      return '设置 → 应用 → 应用启动管理 → 婷说 → 手动管理 → 开启自启动';
     } else if (m.contains('oppo') || m.contains('realme')) {
-      return '设置 → 应用管理 → 应用列表 → 心迹 → 自启动';
+      return '设置 → 应用管理 → 应用列表 → 婷说 → 自启动';
     } else if (m.contains('vivo')) {
-      return '设置 → 更多设置 → 应用程序 → 自启动管理 → 心迹';
+      return '设置 → 更多设置 → 应用程序 → 自启动管理 → 婷说';
     } else if (m.contains('oneplus')) {
-      return '设置 → 应用 → 应用管理 → 心迹 → 电池 → 允许后台运行';
+      return '设置 → 应用 → 应用管理 → 婷说 → 电池 → 允许后台运行';
     } else if (m.contains('samsung')) {
-      return '设置 → 应用程序 → 心迹 → 电池 → 允许后台活动';
+      return '设置 → 应用程序 → 婷说 → 电池 → 允许后台活动';
     } else if (m.contains('meizu')) {
-      return '设置 → 应用管理 → 心迹 → 权限管理 → 后台管理 → 允许后台运行';
+      return '设置 → 应用管理 → 婷说 → 权限管理 → 后台管理 → 允许后台运行';
     } else if (m.contains('asus')) {
-      return '设置 → 电池管理 → 自启动管理 → 心迹';
+      return '设置 → 电池管理 → 自启动管理 → 婷说';
     } else if (m.contains('letv') || m.contains('leeco')) {
-      return '设置 → 权限管理 → 自启动管理 → 心迹';
+      return '设置 → 权限管理 → 自启动管理 → 婷说';
     }
 
-    return '请在系统设置中找到应用管理，然后允许心迹自启动和后台运行';
+    return '请在系统设置中找到应用管理，然后允许婷说自启动和后台运行';
   }
 }

@@ -6,9 +6,9 @@
 
 <div id="-中文版本">
 
-# 心迹 (ThoughtEcho) 用户手册
+# 婷说 (TingEcho) 用户手册
 
-欢迎使用心迹，您的专属 AI 灵感笔记本。本手册将帮助您快速了解应用的全部功能。
+欢迎使用婷说，您的专属 AI 灵感笔记本。本手册将帮助您快速了解应用的全部功能。
 
 ## 目录
 
@@ -59,7 +59,7 @@ Ollama 官方提供了云端接口服务，支持直接调用多种主流开源�
 
 1. 打开 [ollama.com](https://ollama.com) 注册账号
 2. 进入 [API Keys 页面](https://ollama.com/settings/keys) 创建一个密钥并复制
-3. 回到心迹：「设置」→「AI 设置」（已有服务时点顶部「AI 服务与模型」）→ 点「添加 AI 服务」并选择「Ollama 云端」
+3. 回到婷说：「设置」→「AI 设置」（已有服务时点顶部「AI 服务与模型」）→ 点「添加 AI 服务」并选择「Ollama 云端」
 4. 把密钥粘进 API Key 输入框
 5. 点「测试连接」，成功后点「保存」
 
@@ -68,7 +68,7 @@ Ollama 官方提供了云端接口服务，支持直接调用多种主流开源�
 
 ### 支持的服务商
 
-心迹的 AI 接入统一走 **OpenAI 兼容接口**，内置了以下服务商模板：
+婷说的 AI 接入统一走 **OpenAI 兼容接口**，内置了以下服务商模板：
 
 | 服务商         | 说明                                      |
 | -------------- | ----------------------------------------- |
@@ -87,7 +87,7 @@ Ollama 官方提供了云端接口服务，支持直接调用多种主流开源�
 | 自定义         | 任何 OpenAI 兼容接口，地址和模型手填      |
 
 > 💡 **想用 Claude？** 选 OpenRouter，模型填 `anthropic/claude-sonnet-4.5`。
-> Anthropic 官方的 `/v1/messages` 协议与 OpenAI 格式不兼容，心迹暂未支持直连。
+> Anthropic 官方的 `/v1/messages` 协议与 OpenAI 格式不兼容，婷说暂未支持直连。
 
 ### 配置步骤
 
@@ -103,19 +103,19 @@ Ollama 官方提供了云端接口服务，支持直接调用多种主流开源�
 - 在「AI 服务与模型」页点击列表中的其他服务，或在「基础分配」模式下点击「主力模型」，即可切换当前使用的主力服务；点击当前主力服务可直接进入编辑，点右侧「⋮」菜单可编辑、测试连接、重命名或删除。
 
 > 💡 **接口地址怎么填**：填服务商文档给的 base URL（例如 `https://ollama.com/v1`）
-> 就行，心迹会自动补成 `/chat/completions`；填完整地址也可以。
+> 就行，婷说会自动补成 `/chat/completions`；填完整地址也可以。
 
 ### 本地 AI 配置（Ollama）
 
 本地 AI 在你自己的电脑上运行，免费且不需要联网。
 
 1. **安装 Ollama**：访问 [ollama.com](https://ollama.com) 下载安装，并 `ollama pull` 一个模型
-2. **在心迹中配置**：选「Ollama」模板 → 填入你下载的模型名 → 测试连接并保存
+2. **在婷说中配置**：选「Ollama」模板 → 填入你下载的模型名 → 测试连接并保存
 
 ### 本地 AI 配置（LM Studio）
 
 1. **安装 LM Studio**：访问 [lmstudio.ai](https://lmstudio.ai) 下载，下载模型后启动本地服务器
-2. **在心迹中配置**：选「LM Studio」模板 → 填入已加载的模型名 → 测试连接并保存
+2. **在婷说中配置**：选「LM Studio」模板 → 填入已加载的模型名 → 测试连接并保存
 
 > ⚠️ 手机连本机的 Ollama / LM Studio 时，`localhost` 要改成电脑的局域网 IP，
 > 并确保推理服务允许局域网访问。
@@ -133,8 +133,8 @@ Ollama 官方提供了云端接口服务，支持直接调用多种主流开源�
 进入「设置」→「AI 设置」→「AI 服务与模型」，您可以同时管理多个 AI 服务，并按习惯分配模型：
 
 - **切换主力服务**：在「我的 AI 服务」列表中点击其他服务即可切换为主力服务，也可在「基础分配」模式下点击「主力模型」选择；当前服务暂时不可用时会自动尝试其他已启用的服务。
-- **基础分配（默认）**：「主力模型」负责 Thoughter 对话、周期回顾洞察与 AI 卡片生成；您还可以单独指定一个响应更快、更省额度的「轻量模型」负责每日心迹提示、对话标题生成与长期记忆整理（未指定时自动跟随主力服务）。
-- **按功能自选**：支持为 Thoughter 对话、每日心迹提示、周期回顾洞察、AI 卡片生成、对话标题生成、长期记忆整理 6 项功能逐一指定专属服务，也可随时恢复「跟随默认服务」。
+- **基础分配（默认）**：「主力模型」负责 Thoughter 对话、周期回顾洞察与 AI 卡片生成；您还可以单独指定一个响应更快、更省额度的「轻量模型」负责每日婷说提示、对话标题生成与长期记忆整理（未指定时自动跟随主力服务）。
+- **按功能自选**：支持为 Thoughter 对话、每日婷说提示、周期回顾洞察、AI 卡片生成、对话标题生成、长期记忆整理 6 项功能逐一指定专属服务，也可随时恢复「跟随默认服务」。
 
 ### AI 功能开关与 Thoughter 记忆
 
@@ -166,7 +166,7 @@ Ollama 官方提供了云端接口服务，支持直接调用多种主流开源�
 - **列表** - 有序列表、无序列表、缩进控制
 - **引用和代码** - 添加引用块或代码格式
 - **链接** - 插入或编辑链接
-- **媒体** - 插入图片、视频、音频。**特别说明**：心迹支持直接插入、查看和播放采用 Google Motion Photo 格式的**实况照片 (Live Photos)**（由 [FrameEcho (帧迹)](https://github.com/Shangjin-Xiao/FrameEcho) 技术支持呈现）。
+- **媒体** - 插入图片、视频、音频。**特别说明**：婷说支持直接插入、查看和播放采用 Google Motion Photo 格式的**实况照片 (Live Photos)**（由 [FrameEcho (帧迹)](https://github.com/Shangjin-Xiao/FrameEcho) 技术支持呈现）。
 - **清除格式** - 移除所有格式
 - **搜索** - 在文档中搜索内容
 
@@ -218,14 +218,14 @@ Ollama 官方提供了云端接口服务，支持直接调用多种主流开源�
 
 ### 快速捕获与系统级摘录 (Android)
 
-心迹提供了多种快速记录灵感的方式：
+婷说提供了多种快速记录灵感的方式：
 
-- **剪贴板检测**：开启后，当您复制了文本回到心迹，会提示您快速保存为笔记。
+- **剪贴板检测**：开启后，当您复制了文本回到婷说，会提示您快速保存为笔记。
 - **系统级文本摘录 (Android 专属)**：
   - 在任何其他应用（如浏览器、阅读器等）中选中文本。
-  - 在弹出的系统菜单中选择「分享」或「在心迹中摘录」。
-  - 心迹将自动新建笔记并填入您选中的文本。
-  - **更智能的是**：心迹会尝试自动预填充该内容的**来源应用**信息以及相关的**标签**，让您的知识管理更加无缝。
+  - 在弹出的系统菜单中选择「分享」或「在婷说中摘录」。
+  - 婷说将自动新建笔记并填入您选中的文本。
+  - **更智能的是**：婷说会尝试自动预填充该内容的**来源应用**信息以及相关的**标签**，让您的知识管理更加无缝。
 
 ### 自动保存与默认模板
 
@@ -240,6 +240,10 @@ Ollama 官方提供了云端接口服务，支持直接调用多种主流开源�
 ## 4. 笔记管理
 
 ![笔记列表](https://img.shangjinyun.cn/projects/thoughtecho/note_list_view.jpg)
+
+### 看看变化
+
+在首页点带标签名的「看看变化」，即可对照该标签下最早和最近的可见笔记。用对照卡上的箭头换选记录，也可以点「回原文」阅读完整笔记。返回对照页时会保留之前选中的记录。
 
 ### 排序选项（3 种）
 
@@ -296,7 +300,7 @@ Ollama 官方提供了云端接口服务，支持直接调用多种主流开源�
 
 ### 列表卡片快速渲染与预览
 
-心迹在笔记列表与预览卡片中进行了深度性能与排版优化：
+婷说在笔记列表与预览卡片中进行了深度性能与排版优化：
 
 - **流畅的列表滚动体验**：对笔记卡片展示进行了全面优化，彻底解决长列表快速滑动时的卡顿与闪烁现象，让浏览更加流畅丝滑。
 - **智能行数自适应**：根据卡片展示区域自动调整标题与正文预览行数，即便是数万字的长文笔记也能保持整洁清爽。
@@ -339,7 +343,7 @@ Ollama 官方提供了云端接口服务，支持直接调用多种主流开源�
 
 > ⚠️ **实验性功能**：Thoughter 目前为实验性 AI 智能助手，AI 回答可能包含错误，请自行核查；Thoughter 不会直接改写您的笔记，所有创建和修改建议须由您点击「保存」/「应用」后才会生效。
 
-Thoughter 是心迹内置的 AI 对话助手，支持自然语言对话、笔记联动分析与智能体自动化工作流，帮助您整理思路、挖掘洞察并快速创作。
+Thoughter 是婷说内置的 AI 对话助手，支持自然语言对话、笔记联动分析与智能体自动化工作流，帮助您整理思路、挖掘洞察并快速创作。
 
 **访问路径**：
 
@@ -399,7 +403,7 @@ Thoughter 是心迹内置的 AI 对话助手，支持自然语言对话、笔记
 
 ### Thoughter 梦境整理 (Dreaming) 与长期记忆提炼
 
-Thoughter 梦境整理是心迹 v4.1.0 推出的后台长期记忆提炼机制。它能在不打扰您记录的前提下，利用应用空闲时段或在成功生成新的 AI 周期洞察后，轻柔梳理近期的笔记积累，提炼出反映您文风偏好与生活关注的长期记忆画像，让 AI 在后续对话伴写中更加懂您。
+Thoughter 梦境整理是婷说 v4.1.0 推出的后台长期记忆提炼机制。它能在不打扰您记录的前提下，利用应用空闲时段或在成功生成新的 AI 周期洞察后，轻柔梳理近期的笔记积累，提炼出反映您文风偏好与生活关注的长期记忆画像，让 AI 在后续对话伴写中更加懂您。
 
 #### 1. 触发条件与采样规则
 
@@ -502,7 +506,7 @@ AI 会根据时间、天气、位置等情况，为您生成个性化的写作�
 
 ### WebDAV 云端同步 (Beta)
 
-心迹支持使用 WebDAV 协议进行安全可靠的云端同步：
+婷说支持使用 WebDAV 协议进行安全可靠的云端同步：
 
 - **配置路径**：设置 → WebDAV 同步
 - **安全与网址自动补全**：默认推荐并使用 HTTPS 加密传输。服务器地址输入框提供 `https://` 前缀提示与智能补全，未输入前缀时也会自动补全，避免网址格式填写错误。同时可限制移动网络下同步以节省流量。
@@ -510,17 +514,17 @@ AI 会根据时间、天气、位置等情况，为您生成个性化的写作�
 
 ### 局域网直接同步
 
-心迹也支持在同一 WiFi 网络下的设备间直接同步，无需云服务器。
+婷说也支持在同一 WiFi 网络下的设备间直接同步，无需云服务器。
 
 - **设备标识码**：系统为每台设备生成简短的“设备标识码”（如 `#A1B2C3`）用于识别设备。
 - **清晰简明状态显示**：设备列表默认展示简单清晰的网络状态（如“局域网在线 · 192.168.1.100”），自动隐藏复杂的端口与网址协议头。长按设备卡片可复制完整的网络调试地址。
 - **智能增量传输**：在局域网同步时，系统会自动比对两端设备的图片、音频与视频等媒体文件，仅传输新增或修改的内容。
 - **快速跳过与节省流量**：对已存在且未变更的媒体文件自动跳过，大幅缩短后续同步耗时并节省局域网带宽。
-- **全版本平滑兼容**：与旧版本心迹设备同步时会自动平滑调整传输策略，确保不同版本间依然能够正常同步。
+- **全版本平滑兼容**：与旧版本婷说设备同步时会自动平滑调整传输策略，确保不同版本间依然能够正常同步。
 
 ### 同步流程
 
-1. **寻找设备**：应用会自动在同一 WiFi 网络中寻找您的其他心迹设备
+1. **寻找设备**：应用会自动在同一 WiFi 网络中寻找您的其他婷说设备
 2. **选择设备**：从列表中选择要同步的目标设备
 3. **传输数据**：发送或接收笔记数据
 4. **自动合并**：智能合并两台设备的笔记
@@ -547,7 +551,7 @@ AI 会根据时间、天气、位置等情况，为您生成个性化的写作�
 | Windows | ✅ 完整支持 | 原生应用支持（支持微软商店安装） |
 | iOS     | ✅ 完整支持 | 原生应用支持                     |
 
-> 💡 **跨平台互通**：在局域网同步中，心迹基于标准协议运作，同 WiFi 下可与运行了 LocalSend 客户端的其他设备（包含 macOS、Linux）直接发现并互相传输笔记。
+> 💡 **跨平台互通**：在局域网同步中，婷说基于标准协议运作，同 WiFi 下可与运行了 LocalSend 客户端的其他设备（包含 macOS、Linux）直接发现并互相传输笔记。
 
 ---
 
@@ -557,7 +561,7 @@ AI 会根据时间、天气、位置等情况，为您生成个性化的写作�
 
 ### 备份格式
 
-心迹的备份文件为 ZIP 格式，包含：
+婷说的备份文件为 ZIP 格式，包含：
 
 - 所有笔记数据
 - 图片、视频、音频等媒体文件
@@ -618,7 +622,7 @@ AI 会根据时间、天气、位置等情况，为您生成个性化的写作�
 
 #### 主题风格（3 种）
 
-心迹提供了三种独特的设计风格：
+婷说提供了三种独特的设计风格：
 
 | 风格            | 说明                               | 特点                                               |
 | --------------- | ---------------------------------- | -------------------------------------------------- |
@@ -637,7 +641,7 @@ AI 会根据时间、天气、位置等情况，为您生成个性化的写作�
 
 #### 高品质衬线字体
 
-心迹内置了精美的衬线字体：
+婷说内置了精美的衬线字体：
 
 - 选择「纸与墨」或「素笺」手工风格时自动生效衬线排版。
 - 无需在线下载额外字体文件，即刻享有书籍印刷级的纸质排版质感。
@@ -772,7 +776,7 @@ AI 会根据时间、天气、位置等情况，为您生成个性化的写作�
 
 **访问路径**：设置 → 反馈与联系
 
-在「反馈与联系」页面底部，心迹提供了集中透明的「数据收集与隐私」卡片，用于管理各项遥测与诊断选项。卡片包含“诊断数据（Sentry）”与“匿名统计（Aptabase）”两个独立开关及“查看收集详情与脱敏源码”说明按钮：
+在「反馈与联系」页面底部，婷说提供了集中透明的「数据收集与隐私」卡片，用于管理各项遥测与诊断选项。卡片包含“诊断数据（Sentry）”与“匿名统计（Aptabase）”两个独立开关及“查看收集详情与脱敏源码”说明按钮：
 
 | 遥测开关 | 收集目的 | 收集内容与脱敏机制 | 默认状态与保护承诺 |
 | --- | --- | --- | --- |
@@ -867,9 +871,9 @@ A: 原生应用支持 Android、iOS 与 Windows（同局域网内可与运行了
 
 <div id="-english-version">
 
-# ThoughtEcho User Manual
+# TingEcho User Manual
 
-Welcome to ThoughtEcho, your personal AI-powered inspiration notebook. This manual will help you understand all features of the app.
+Welcome to TingEcho, your personal AI-powered inspiration notebook. This manual will help you understand all features of the app.
 
 ## Table of Contents
 
@@ -920,7 +924,7 @@ Ollama provides an official cloud service that hosts popular open-source models.
 
 1. Sign up at [ollama.com](https://ollama.com)
 2. Create and copy a key on the [API Keys page](https://ollama.com/settings/keys)
-3. In ThoughtEcho: Settings → AI Settings (tap "AI Services & Models" at the top if you already have a service) → tap "Add AI service" and select "Ollama Cloud"
+3. In TingEcho: Settings → AI Settings (tap "AI Services & Models" at the top if you already have a service) → tap "Add AI service" and select "Ollama Cloud"
 4. Paste the key into the API Key field
 5. Tap "Test connection", then "Save"
 
@@ -1030,7 +1034,7 @@ The editor provides rich text formatting tools:
 - **Lists** - Ordered lists, unordered lists, indent control
 - **Quotes and Code** - Add blockquote or code formatting
 - **Links** - Insert or edit links
-- **Media** - Insert images, videos, audio. **Note**: ThoughtEcho supports direct insertion, viewing, and playing of **Live Photos** (Google Motion Photo format), powered by [FrameEcho](https://github.com/Shangjin-Xiao/FrameEcho).
+- **Media** - Insert images, videos, audio. **Note**: TingEcho supports direct insertion, viewing, and playing of **Live Photos** (Google Motion Photo format), powered by [FrameEcho](https://github.com/Shangjin-Xiao/FrameEcho).
 - **Clear Formatting** - Remove all formatting
 - **Search** - Search within document
 
@@ -1082,13 +1086,13 @@ Click ✏️ button or "Edit Extra Information" to edit note information:
 
 ### Quick Capture & System-wide Excerpt (Android)
 
-ThoughtEcho provides several ways to capture inspiration quickly:
+TingEcho provides several ways to capture inspiration quickly:
 
 - **Clipboard Detection**: Auto-detects clipboard content and prompts to save as a note.
 - **System-wide Text Extraction (Android Only)**:
   - Select text in any other app (e.g., browser, reader).
-  - Select "Share" or "Excerpt to ThoughtEcho" from the system menu.
-  - ThoughtEcho will create a new note with the selected text.
+  - Select "Share" or "Excerpt to TingEcho" from the system menu.
+  - TingEcho will create a new note with the selected text.
   - **Smart Feature**: It automatically pre-populates the **Source App**, **Author** (if detectable), and relevant **Tags** for a seamless experience.
 
 ### Auto-Save & Default Templates
@@ -1104,6 +1108,10 @@ ThoughtEcho provides several ways to capture inspiration quickly:
 ## 4. Note Management
 
 ![Note List](https://img.shangjinyun.cn/projects/thoughtecho/l10n/en/note_list_view.jpg)
+
+### Compare progress
+
+On the home page, select “Compare progress” next to a tag name to compare its earliest and latest visible notes. Use the arrows on either card to choose a different note, or select “Open original note” to read it in full. Your selections are preserved when you return to the comparison.
 
 ### Sorting Options (3 Types)
 
@@ -1158,7 +1166,7 @@ All filters can be combined and reset.
 
 ### Fast Card Rendering & Preview
 
-ThoughtEcho optimizes note list card loading and preview performance:
+TingEcho optimizes note list card loading and preview performance:
 
 - **Smooth List Scrolling**: Card layout is optimized for high performance, eliminating scrolling stutter and rendering delays for a fluid browsing experience.
 - **Adaptive Line Budgeting**: Line limits automatically adjust based on card height, keeping long notes clean, compact, and responsive.
@@ -1201,7 +1209,7 @@ Clicking "Generate Card" creates SVG format cards based on note content.
 
 > ⚠️ **Experimental Feature**: Thoughter is currently an experimental AI assistant. AI responses may contain errors and should be verified. Thoughter cannot directly modify your notes — all create and edit proposals take effect only after you click Save/Apply.
 
-Thoughter is ThoughtEcho's built-in AI conversation assistant. It supports natural language dialogue, note-linked analysis, and AI agent workflows to help you organize ideas, uncover insights, and create content quickly.
+Thoughter is TingEcho's built-in AI conversation assistant. It supports natural language dialogue, note-linked analysis, and AI agent workflows to help you organize ideas, uncover insights, and create content quickly.
 
 **Access Paths**:
 
@@ -1261,7 +1269,7 @@ When Thoughter proposes creating or editing a note, it displays the result as a 
 
 ### Thoughter Dreaming & Long-Term Memory Distillation
 
-Thoughter Dreaming is an offline background distillation mechanism introduced in ThoughtEcho v4.1.0. It gently analyzes your recent notes when the application is idle or after a new AI periodic report is generated and saved, distilling long-term writing traits, reading preferences, and recent topics into a local memory profile. This enables Thoughter to better adapt to your voice during chats and assistance.
+Thoughter Dreaming is an offline background distillation mechanism introduced in TingEcho v4.1.0. It gently analyzes your recent notes when the application is idle or after a new AI periodic report is generated and saved, distilling long-term writing traits, reading preferences, and recent topics into a local memory profile. This enables Thoughter to better adapt to your voice during chats and assistance.
 
 #### 1. Trigger Conditions & Sampling Thresholds
 
@@ -1362,7 +1370,7 @@ Chat with AI about specific note content.
 
 ### WebDAV Cloud Sync (Beta)
 
-ThoughtEcho supports secure cloud synchronization via the WebDAV protocol:
+TingEcho supports secure cloud synchronization via the WebDAV protocol:
 
 - **Path**: Settings → WebDAV Sync
 - **Security & Address Auto-completion**: Enforces HTTPS encryption with an `https://` prefix indicator and automatic URL completion on the server address field to prevent format errors. Also supports restricting sync over cellular networks.
@@ -1370,7 +1378,7 @@ ThoughtEcho supports secure cloud synchronization via the WebDAV protocol:
 
 ### Local Network Sync
 
-ThoughtEcho also supports direct sync between devices on the same WiFi network, no cloud server required.
+TingEcho also supports direct sync between devices on the same WiFi network, no cloud server required.
 
 - **Device ID**: Uses a short, secure "Device ID" (e.g., `#A1B2C3`) to uniquely identify devices.
 - **Clean Connection Status**: Nearby device cards display a clear connection status (e.g., "LAN Online · 192.168.1.100"), hiding technical port numbers and address prefixes. Long-pressing a device card copies the complete network address for troubleshooting.
@@ -1407,7 +1415,7 @@ After sync completes, shows:
 | Windows  | ✅ Full Support | Native app support (Microsoft Store available) |
 | iOS      | ✅ Full Support | Native app support                             |
 
-> 💡 **Cross-Platform Interoperability**: For local network sync, ThoughtEcho uses a standard protocol that can discover and transfer notes with other devices on the same WiFi running LocalSend clients (including macOS and Linux).
+> 💡 **Cross-Platform Interoperability**: For local network sync, TingEcho uses a standard protocol that can discover and transfer notes with other devices on the same WiFi running LocalSend clients (including macOS and Linux).
 
 ---
 
@@ -1415,7 +1423,7 @@ After sync completes, shows:
 
 ### Backup Formats
 
-ThoughtEcho backup files are in ZIP format, containing:
+TingEcho backup files are in ZIP format, containing:
 
 - All note data
 - Media files (images, videos, audio)
@@ -1476,7 +1484,7 @@ The app supports multiple languages including Simplified and Traditional Chinese
 
 #### Theme Styles (3 Types)
 
-ThoughtEcho offers three distinctive design aesthetics:
+TingEcho offers three distinctive design aesthetics:
 
 | Style              | Description                                               | Highlights                                                                   |
 | ------------------ | --------------------------------------------------------- | ---------------------------------------------------------------------------- |
@@ -1495,7 +1503,7 @@ When using "Paper & Ink" or "Plain" handcrafted styles, you can select custom ac
 
 #### Built-in High-Quality Serif Font
 
-ThoughtEcho embeds elegant serif typography directly into the app:
+TingEcho embeds elegant serif typography directly into the app:
 
 - Automatically activated when selecting "Paper & Ink" or "Plain" handcrafted styles.
 - Zero network downloads required — experience authentic paper publishing typography right out of the box.
@@ -1630,7 +1638,7 @@ For full details on AI service setup, model assignment, feature switches, and Th
 
 **Access Path**: Settings → Feedback & Contact
 
-At the bottom of the "Feedback & Contact" page, ThoughtEcho provides a unified "Data Collection & Privacy" card for transparent telemetry control. The card includes dual toggle switches for "Diagnostic Data (Sentry)" and "Anonymous Statistics (Aptabase)" along with a detailed disclosure button:
+At the bottom of the "Feedback & Contact" page, TingEcho provides a unified "Data Collection & Privacy" card for transparent telemetry control. The card includes dual toggle switches for "Diagnostic Data (Sentry)" and "Anonymous Statistics (Aptabase)" along with a detailed disclosure button:
 
 | Telemetry Toggle | Purpose | Data Scope & Redaction Mechanism | Default State & Privacy Commitments |
 | --- | --- | --- | --- |

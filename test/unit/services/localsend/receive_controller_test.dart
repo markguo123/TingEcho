@@ -57,7 +57,7 @@ void main() {
 
     test('handleInfoRequest returns correct info', () {
       final info = controller.handleInfoRequest();
-      expect(info['alias'], 'ThoughtEcho');
+      expect(info['alias'], 'TingEcho');
       expect(info['deviceType'], 'mobile');
       expect(info['download'], true);
     });

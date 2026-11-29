@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://note.shangjinyun.cn/">
-    <img src="https://img.shangjinyun.cn/projects/thoughtecho/readme-banner.png" alt="ThoughtEcho 心跡 - 你的專屬靈感摘錄筆記本" width="100%">
+    <img src="https://img.shangjinyun.cn/projects/thoughtecho/readme-banner.png" alt="TingEcho 婷说 - 你的專屬靈感摘錄筆記本" width="100%">
   </a>
   
-  # 心跡 (ThoughtEcho)
+  # 婷说 (TingEcho)
   
   <p align="center">
     <b>📝 你的專屬 AI 靈感摘錄筆記本 · 想到就記，讀到就摘，剩下的交給 AI。</b><br>
@@ -11,11 +11,11 @@
   </p>
 
   <p align="center">
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/releases/latest">
-      <img src="https://img.shields.io/github/v/release/Shangjin-Xiao/ThoughtEcho?style=flat-square&color=3cb371" alt="最新版本">
+    <a href="https://github.com/markguo123/TingEcho/releases/latest">
+      <img src="https://img.shields.io/github/v/release/markguo123/TingEcho?style=flat-square&color=3cb371" alt="最新版本">
     </a>
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/releases">
-      <img src="https://img.shields.io/github/downloads/Shangjin-Xiao/ThoughtEcho/total?style=flat-square&color=0078D7" alt="總下載量">
+    <a href="https://github.com/markguo123/TingEcho/releases">
+      <img src="https://img.shields.io/github/downloads/markguo123/TingEcho/total?style=flat-square&color=0078D7" alt="總下載量">
     </a>
     <a href="https://www.microsoft.com/store/apps/9NC7GDG6KFMC">
       <img src="https://img.shields.io/badge/Microsoft_Store-0078D7?style=flat-square&logo=windows&logoColor=white" alt="Microsoft Store">
@@ -23,14 +23,14 @@
     <a href="https://flutter.dev/">
       <img src="https://img.shields.io/badge/Flutter-3.29+-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter 3.29+">
     </a>
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho">
+    <a href="https://github.com/markguo123/TingEcho">
       <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Android%20%7C%20iOS-informational?style=flat-square" alt="支援平台: Windows | Android | iOS">
     </a>
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/stargazers">
-      <img src="https://img.shields.io/github/stars/Shangjin-Xiao/ThoughtEcho?style=flat-square&color=FFD700" alt="GitHub Stars">
+    <a href="https://github.com/markguo123/TingEcho/stargazers">
+      <img src="https://img.shields.io/github/stars/markguo123/TingEcho?style=flat-square&color=FFD700" alt="GitHub Stars">
     </a>
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/blob/main/LICENSE">
-      <img src="https://img.shields.io/github/license/Shangjin-Xiao/ThoughtEcho?style=flat-square" alt="授權條款: MIT">
+    <a href="https://github.com/markguo123/TingEcho/blob/TingEcho/LICENSE">
+      <img src="https://img.shields.io/github/license/markguo123/TingEcho?style=flat-square" alt="授權條款: MIT">
     </a>
   </p>
 
@@ -49,22 +49,22 @@
   <p align="center">
     <a href="https://www.microsoft.com/store/apps/9NC7GDG6KFMC"><img src="https://get.microsoft.com/images/zh-tw%20dark.svg" width="160" alt="從 Microsoft Store 取得"></a>
     &nbsp;&nbsp;&nbsp;
-    <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/releases/latest"><img src="https://img.shields.io/badge/Android_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android APK"></a>
+    <a href="https://github.com/markguo123/TingEcho/releases/latest"><img src="https://img.shields.io/badge/Android_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android APK"></a>
   </p>
 
-  <p><sub>Windows：推薦由 Microsoft Store 安裝（支援自動更新）· Android：請至 <a href="https://github.com/Shangjin-Xiao/ThoughtEcho/releases/latest">GitHub Releases</a> 下載 APK</sub></p>
+  <p><sub>Windows：推薦由 Microsoft Store 安裝（支援自動更新）· Android：請至 <a href="https://github.com/markguo123/TingEcho/releases/latest">GitHub Releases</a> 下載 APK</sub></p>
   <p><sub>🌍 <b>語言支援：</b>完整支援 <b>繁體中文</b>、<b>简体中文</b>、<b>English</b>、<b>日本語</b> 與 <b>한국어</b>（德語、西班牙語、法語等正在完善中）</sub></p>
   
 </div>
 
 ---
 
-> **ThoughtEcho（心跡）** 是一款優雅、本機優先、AI 賦能的跨平台靈感筆記與知識摘錄應用程式。  
-> **ThoughtEcho** is an elegant, local-first, AI-powered cross-platform inspiration and quote notebook designed to capture fleeting thoughts, organize reading excerpts, and unlock deeper creative potential.
+> **TingEcho（婷说）** 是一款優雅、本機優先、AI 賦能的跨平台靈感筆記與知識摘錄應用程式。
+> **TingEcho** is an elegant, local-first, AI-powered cross-platform inspiration and quote notebook designed to capture fleeting thoughts, organize reading excerpts, and unlock deeper creative potential.
 
 ---
 
-## 🌟 為什麼選擇 ThoughtEcho？
+## 🌟 為什麼選擇 TingEcho？
 
 - 🔒 **本機優先與隱私保障 (Local-First & Privacy)**：100% 資料自主掌控，採用 SQLite 與 SharedPreferences 於本機儲存，金鑰等敏感資料則透過 flutter_secure_storage 加密保存。敏感筆記支援隱藏標籤並可透過生物辨識（指紋 / 臉部辨識 Face ID）防護解鎖。無任何追蹤行為，絕無強制雲端綁定。
 - 💡 **Thoughter 智慧代理與長期記憶 (Thoughter AI Agent & Long-Term Memory)**：多服務商 AI 架構（支援 OpenAI、DeepSeek、Ollama、Gemini、Claude、OpenRouter、SiliconFlow 等）。內建具備跨對話長期記憶庫的自主 Thoughter Agent，深度理解你的寫作風格與思考習慣。
@@ -187,8 +187,8 @@
 
 2. **複製專案原始碼**
    ```bash
-   git clone https://github.com/Shangjin-Xiao/ThoughtEcho.git
-   cd ThoughtEcho
+   git clone https://github.com/Shangjin-Xiao/TingEcho.git
+   cd TingEcho
    ```
 
 3. **安裝相依套件**
@@ -257,7 +257,7 @@
 
 我們非常歡迎各種形式的社群貢獻！你可以透過以下方式參與：
 
-1. **回報問題或提出建議**：在 [GitHub Issues](https://github.com/Shangjin-Xiao/ThoughtEcho/issues) 開立 Issue 回報 Bug 或分享新功能想法
+1. **回報問題或提出建議**：在 [GitHub Issues](https://github.com/markguo123/TingEcho/issues) 開立 Issue 回報 Bug 或分享新功能想法
 2. **協助在地化翻譯 🌍**：
    - 協助完善德語、西班牙語、法語等語系的詞條翻譯
    - 審閱並精進現有翻譯品質（繁體中文、簡體中文、英文、日文、韓文）
@@ -265,7 +265,7 @@
    - Fork 本專案並建立功能分支 `feature/YourFeature` 或 `fix/YourBugFix`
    - 確保你的程式碼通過靜態分析與測試
    - 提交 Pull Request 並清楚描述所做的變更
-4. **推廣與支援**：給專案點亮一顆 ⭐ Star，並將 ThoughtEcho 分享給身邊的朋友！
+4. **推廣與支援**：給專案點亮一顆 ⭐ Star，並將 TingEcho 分享給身邊的朋友！
 
 ## 📄 授權條款
 

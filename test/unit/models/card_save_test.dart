@@ -16,7 +16,7 @@ void main() {
       expect(svgContent, isNotNull);
       expect(svgContent, contains('<svg'));
       expect(svgContent, contains('</svg>'));
-      expect(svgContent, contains('心迹'));
+      expect(svgContent, contains('婷说'));
 
       // 创建GeneratedCard
       final card = GeneratedCard(

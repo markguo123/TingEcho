@@ -6,7 +6,7 @@ on:
       firebase_project:
         description: Google Cloud/Firebase project ID
         required: true
-        default: 'thoughtecho-b08bf'
+        default: 'tingecho-b08bf'
       device_model:
         description: Firebase Test Lab Android model ID
         required: true
@@ -128,7 +128,7 @@ jobs:
             --test=build/app/outputs/apk/androidTest/debug/app-debug-androidTest.apk \
             --device="model=${{ inputs.device_model }},version=${{ inputs.android_version }},locale=zh_CN,orientation=portrait" \
             --timeout=15m \
-            --client-details=matrixLabel="ThoughtEcho segmented performance" \
+            --client-details=matrixLabel="TingEcho segmented performance" \
             2>&1 | tee firebase-test-run.log
           test_exit=${PIPESTATUS[0]}
           raw_uri=$(sed -n \
@@ -153,13 +153,13 @@ jobs:
         run: |
           dart run scripts/extract_firebase_performance_results.dart \
             build/firebase-test-lab \
-            build/firebase-test-lab/thoughtecho-performance-summary.json
+            build/firebase-test-lab/tingecho-performance-summary.json
 
       - name: Print Firebase performance summary
         if: always() && steps.firebase-test.outputs.raw_uri != ''
         run: |
           dart run scripts/summarize_firebase_performance_results.dart \
-            build/firebase-test-lab/thoughtecho-performance-summary.json
+            build/firebase-test-lab/tingecho-performance-summary.json
 
       - name: Upload Firebase performance diagnostics
         if: always()

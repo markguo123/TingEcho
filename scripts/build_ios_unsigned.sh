@@ -1,11 +1,11 @@
 #!/bin/bash
 
-# ThoughtEcho iOS 无签名构建脚本
+# TingEcho iOS 无签名构建脚本
 
 set -e
 
 echo "=========================================="
-echo "ThoughtEcho iOS 无签名构建脚本"
+echo "TingEcho iOS 无签名构建脚本"
 echo "=========================================="
 echo ""
 
@@ -31,17 +31,17 @@ rm -rf build/ipa
 mkdir -p build/ipa/Payload
 cp -r build/ios/iphoneos/Runner.app build/ipa/Payload/
 cd build/ipa
-zip -qr ThoughtEcho-unsigned.ipa Payload
+zip -qr TingEcho-unsigned.ipa Payload
 cd ../..
 
-IPA_SIZE=$(du -h build/ipa/ThoughtEcho-unsigned.ipa | cut -f1)
+IPA_SIZE=$(du -h build/ipa/TingEcho-unsigned.ipa | cut -f1)
 
 echo ""
 echo "=========================================="
 echo "✅ 构建完成！"
 echo "=========================================="
 echo ""
-echo "📱 IPA 位置: build/ipa/ThoughtEcho-unsigned.ipa"
+echo "📱 IPA 位置: build/ipa/TingEcho-unsigned.ipa"
 echo "📊 文件大小: $IPA_SIZE"
 echo ""
 echo "📝 安装方法:"

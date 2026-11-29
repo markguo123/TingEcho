@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ThoughtEcho Thoughter AI 第三模拟用户（小舟·在读大学生）拟真生活学习场景基准评测引擎
+TingEcho Thoughter AI 第三模拟用户（小舟·在读大学生）拟真生活学习场景基准评测引擎
 涵盖：
 1. 校园瞬间与日常碎碎念（早八高数、食堂生煎、期末周抢座、宿舍晚霞、操场夜跑、实验折腾）
 2. 喜欢的课外书精选摘录（王小波、毛姆、刘慈欣、史铁生、村上春树、加缪、卡尔维诺等）
@@ -287,7 +287,7 @@ def generate_student_notes():
     return notes
 
 # -----------------------------------------------------------------------------
-# 归属算法实现（匹配 ThoughtEcho 核心判定规则）
+# 归属算法实现（匹配 TingEcho 核心判定规则）
 # -----------------------------------------------------------------------------
 def legacy_classify_attribution(note, nickname=""):
     author = (note.get("source_author") or "").strip()
@@ -323,7 +323,7 @@ def is_builtin_personal_work(work, author=""):
         return True
     self_suffixes = [
         "日记", "随笔", "手记", "札记", "笔记", "杂记", "杂感", "随感", "自述", "自语",
-        "心迹", "备忘", "碎碎念", "清单", "复盘", "手账", "行记", "游记", "食记", "采风录",
+        "婷说", "备忘", "碎碎念", "清单", "复盘", "手账", "行记", "游记", "食记", "采风录",
         "日常", "手稿", "手绘", "备忘录", "打卡", "diary", "journal", "notes", "memo"
     ]
     if any(w.endswith(s) for s in self_suffixes):
@@ -414,7 +414,7 @@ def optimized_classify_attribution(note, nickname="", inferred_aliases=None):
     if is_builtin_personal_work(clean_source) or is_builtin_personal_work(clean_work):
         return "original"
 
-    for kw in ["随笔", "日记", "手记", "札记", "笔记", "杂记", "杂感", "随感", "自述", "自语", "心迹", "备忘", "碎碎念", "清单", "复盘", "手账", "行记"]:
+    for kw in ["随笔", "日记", "手记", "札记", "笔记", "杂记", "杂感", "随感", "自述", "自语", "婷说", "备忘", "碎碎念", "清单", "复盘", "手账", "行记"]:
         if clean_source.endswith(kw) and len(clean_source) > len(kw):
             prefix = clean_source[:-len(kw)].strip()
             if (inferred_aliases and prefix in inferred_aliases) or (nickname and prefix.lower() == nickname.lower()) or prefix.lower() in self_keywords:
@@ -507,7 +507,7 @@ class ResilientGeminiClient:
 # -----------------------------------------------------------------------------
 async def run_benchmark():
     print("=" * 80)
-    print("🚀 开始执行 ThoughtEcho 第三模拟用户（小舟·在读大学生）高拟真基准评测")
+    print("🚀 开始执行 TingEcho 第三模拟用户（小舟·在读大学生）高拟真基准评测")
     print("=" * 80)
 
     notes = generate_student_notes()
@@ -629,7 +629,7 @@ async def run_benchmark():
     for tc in test_cases:
         print(f"\n📝 正在执行: {tc['title']}")
         system_prompt = (
-            "你是心迹（ThoughtEcho）笔记应用的 Thoughter AI 伴侣。"
+            "你是婷说（TingEcho）笔记应用的 Thoughter AI 伴侣。"
             "平等、温和、青春、懂学生的苦乐，严禁长辈式空洞说教，自然融入对话。"
         )
         messages = [

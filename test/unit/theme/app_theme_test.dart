@@ -114,7 +114,7 @@ void main() {
     expect(storage.getString('theme_accent'), isNull);
   });
 
-  test('全新安装时，默认加载心迹/信笺主题（ThemeStyle.paper）', () async {
+  test('全新安装时，默认加载婷说/信笺主题（ThemeStyle.paper）', () async {
     final storage = AppPreferencesService();
     await storage.initialize();
     await storage.remove('theme_style');

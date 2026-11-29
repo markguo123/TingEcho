@@ -51,7 +51,7 @@ void main() {
     await downloadDir.create(recursive: true);
 
     final apk1 = File('${downloadDir.path}/old_v1.apk');
-    final apk2 = File('${downloadDir.path}/ThoughtEcho_latest.APK');
+    final apk2 = File('${downloadDir.path}/TingEcho_latest.APK');
     final txtFile = File('${downloadDir.path}/notes.txt');
 
     await apk1.writeAsString('fake apk 1');
@@ -75,7 +75,7 @@ void main() {
     await downloadDir.create(recursive: true);
 
     final apk1 = File('${downloadDir.path}/old_v1.apk');
-    final apk2 = File('${downloadDir.path}/ThoughtEcho_latest.apk');
+    final apk2 = File('${downloadDir.path}/TingEcho_latest.apk');
     await apk1.writeAsString('fake apk 1');
     await apk2.writeAsString('fake apk 2');
 
@@ -97,7 +97,7 @@ void main() {
     await downloadDir.create(recursive: true);
 
     final apk1 = File('${downloadDir.path}/old_v1.apk');
-    final apk2 = File('${downloadDir.path}/ThoughtEcho_latest.apk');
+    final apk2 = File('${downloadDir.path}/TingEcho_latest.apk');
     await apk1.writeAsString('fake apk 1');
     await apk2.writeAsString('fake apk 2');
 

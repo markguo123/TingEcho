@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# ThoughtEcho Pre-Commit Guard
+# TingEcho Pre-Commit Guard
 # Enabled via: git config core.hooksPath .githooks
 
 # 1. Block accidental staging of local device info or API secret patterns.

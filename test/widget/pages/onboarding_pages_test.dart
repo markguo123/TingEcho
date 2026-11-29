@@ -79,8 +79,8 @@ void main() {
   setUpAll(() async {
     await TestHarness.initialize();
     PackageInfo.setMockInitialValues(
-      appName: 'ThoughtEcho',
-      packageName: 'com.thoughtecho.app',
+      appName: 'TingEcho',
+      packageName: 'com.tingecho.app',
       version: '1.0.0',
       buildNumber: '12',
       buildSignature: '',

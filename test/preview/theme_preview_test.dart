@@ -5,9 +5,9 @@
 //
 // 手工风格的衬线体已经随包分发，直接从 assets 加载，不需要任何外部配置。
 // 黑体（material 风格的正文和所有 label*）仍然要从环境变量
-// THOUGHTECHO_PREVIEW_FONTS 指的目录取 NotoSansSC.ttf——那个没进仓库。
+// TINGECHO_PREVIEW_FONTS 指的目录取 NotoSansSC.ttf——那个没进仓库。
 //
-//   THOUGHTECHO_PREVIEW_FONTS=/path/to/fonts \
+//   TINGECHO_PREVIEW_FONTS=/path/to/fonts \
 //     flutter test --update-goldens test/preview/theme_preview_test.dart
 //
 // 不给字体目录也能跑，只是 material 风格那几张图画不出中文。
@@ -105,7 +105,7 @@ Future<void> _loadPreviewFonts(String? dir) async {
 }
 
 void main() {
-  final fontDir = Platform.environment['THOUGHTECHO_PREVIEW_FONTS'];
+  final fontDir = Platform.environment['TINGECHO_PREVIEW_FONTS'];
 
   setUpAll(() async {
     await TestHarness.initialize();

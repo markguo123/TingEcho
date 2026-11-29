@@ -1026,7 +1026,7 @@ class AIService extends ChangeNotifier {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>心迹 $year 年度报告</title>
+    <title>婷说 $year 年度报告</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -1161,19 +1161,19 @@ class AIService extends ChangeNotifier {
             <div class="section">
                 <div class="section-title">📈 数据回顾</div>
                 <div class="ai-content">
-今年，您在心迹中记录了 $totalNotes 条珍贵的思考，累计 $totalWords 个字的思想财富。
+今年，您在婷说中记录了 $totalNotes 条珍贵的思考，累计 $totalWords 个字的思想财富。
 
 每一条记录都是您成长路上的足迹，每一个文字都承载着您的思考与感悟。
 
-感谢您与心迹一起，记录下这一年的精彩时光！
+感谢您与婷说一起，记录下这一年的精彩时光！
                 </div>
             </div>
         </div>
         
         <div class="footer">
-            <div class="footer-text">🙏 感谢你与心迹一起记录美好的 $year 年</div>
+            <div class="footer-text">🙏 感谢你与婷说一起记录美好的 $year 年</div>
             <div class="footer-text">🚀 继续在 ${int.parse(year) + 1} 年捕捉每一个珍贵的想法 ✨</div>
-            <div class="footer-logo">心迹 ThoughtEcho</div>
+            <div class="footer-logo">婷说 TingEcho</div>
         </div>
     </div>
 </body>
@@ -1193,7 +1193,7 @@ class AIService extends ChangeNotifier {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>心迹 2024 年度报告</title>
+    <title>婷说 2024 年度报告</title>
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif;

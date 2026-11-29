@@ -1,6 +1,6 @@
 {
   "@@locale": "fr",
-  "appTitle": "ThoughtEcho",
+  "appTitle": "TingEcho",
   "draftRestored": "Brouillon restauré automatiquement",
   "draftRecoverTitle": "Restaurer le brouillon non enregistré",
   "draftRecoverMessage": "Vous avez du contenu non enregistré de votre dernière session. Souhaitez-vous le restaurer ?",
@@ -34,7 +34,7 @@
   "languageGerman": "Allemand",
   "selectLanguage": "Sélectionner la langue",
   "onboardingSelectLanguage": "Sélectionner la langue",
-  "onboardingWelcome": "Bienvenue sur ThoughtEcho",
+  "onboardingWelcome": "Bienvenue sur TingEcho",
   "onboardingSubtitle": "Votre carnet d'inspiration personnel propulsé par l'IA",
   "onboardingDescription": "Enregistrons ensemble",
   "onboardingModifyLater": "Ces paramètres peuvent être modifiés à tout moment dans l'application",
@@ -46,7 +46,7 @@
   "onboardingProviderRecommended": "Recommandé pour votre langue",
   "onboardingCustomizeTypes": "Personnaliser les types",
   "onboardingAiTitle": "Analyses IA (facultatif)",
-  "onboardingAiDesc": "Connectez un service d'IA et ThoughtEcho pourra résumer vos notes, en dégager des analyses et créer des cartes à partager. Tout le reste fonctionne sans cela.",
+  "onboardingAiDesc": "Connectez un service d'IA et TingEcho pourra résumer vos notes, en dégager des analyses et créer des cartes à partager. Tout le reste fonctionne sans cela.",
   "onboardingAiOpenAfter": "M'y emmener une fois terminé",
   "onboardingSkip": "Passer",
   "onboardingNext": "Suivant",
@@ -61,7 +61,7 @@
   "onboardingContinueUsing": "Continuer",
   "onboardingError": "Une erreur est survenue",
   "onboardingUpdateComplete": "Mise à jour terminée",
-  "onboardingUpdateSuccess": "ThoughtEcho a été mis à jour avec succès\nVos données ont été migrées automatiquement",
+  "onboardingUpdateSuccess": "TingEcho a été mis à jour avec succès\nVos données ont été migrées automatiquement",
   "onboardingEnterApp": "Entrer dans l'application",
   "featureDailyQuote": "Citation du jour",
   "prefLanguage": "Langue",
@@ -120,7 +120,7 @@
   "settingsBackupDesc": "Sauvegarder les données ou restaurer à partir d'une sauvegarde",
   "settingsSync": "Synchronisation des notes",
   "settingsSyncDesc": "Synchroniser les notes avec les appareils à proximité",
-  "settingsAbout": "À propos de ThoughtEcho",
+  "settingsAbout": "À propos de TingEcho",
   "settingsAboutSlogan": "Votre carnet d'inspiration personnel propulsé par l'IA",
   "settingsViewSource": "Voir le code source (GitHub)",
   "settingsVisitWebsite": "Visiter le site web",
@@ -149,7 +149,7 @@
       }
     }
   },
-  "emergencyRecoveryTitle": "ThoughtEcho - Récupération de données",
+  "emergencyRecoveryTitle": "TingEcho - Récupération de données",
   "emergencyRecoveryHeading": "L'initialisation de la base de données a échoué",
   "emergencyRecoveryDescription": "L'application ne peut pas démarrer normalement. La base de données est peut-être corrompue ou inaccessible.\n\nVous pouvez essayer de sauvegarder les données existantes pour éviter toute perte ou essayer de redémarrer l'application.",
   "emergencyBackupAndRestoreButton": "Sauvegarder et restaurer les données",
@@ -163,10 +163,10 @@
     }
   },
   "emergencyRecoveryHint": "Astuce : Si le problème persiste, vous devrez peut-être réinstaller l'application. Veuillez sauvegarder vos données au préalable.",
-  "emergencyAppTitle": "ThoughtEcho - Récupération d'urgence",
+  "emergencyAppTitle": "TingEcho - Récupération d'urgence",
   "emergencyModeTitle": "Mode de récupération d'urgence",
   "emergencyAppStartFailedTitle": "L'application n'a pas pu démarrer",
-  "emergencyAppStartFailedDesc": "Une erreur grave s'est produite lors du démarrage de ThoughtEcho. Cela peut être dû à une corruption des données ou à des problèmes d'autorisation de stockage.",
+  "emergencyAppStartFailedDesc": "Une erreur grave s'est produite lors du démarrage de TingEcho. Cela peut être dû à une corruption des données ou à des problèmes d'autorisation de stockage.",
   "emergencyErrorLabel": "Erreur:",
   "emergencyTechnicalDetails": "Détails techniques",
   "emergencyExitAppButton": "Quitter l'application",
@@ -208,7 +208,7 @@
   },
   "locationPermissionDenied": "Permission de localisation refusée, impossible d'activer le service de localisation",
   "enableLocationService": "Veuillez activer le service de localisation",
-  "enableLocationServiceDesc": "ThoughtEcho a besoin d'accéder à votre position pour fournir la météo et d'autres fonctionnalités. Veuillez activer le service de localisation dans les paramètres système.",
+  "enableLocationServiceDesc": "TingEcho a besoin d'accéder à votre position pour fournir la météo et d'autres fonctionnalités. Veuillez activer le service de localisation dans les paramètres système.",
   "goToSettings": "Aller aux paramètres",
   "gettingLocation": "Obtention de la localisation...",
   "locationServiceEnabled": "Service de localisation activé, position mise à jour",
@@ -346,7 +346,7 @@
   "navNotes": "Notes",
   "navInsights": "Aperçus",
   "navSettings": "Paramètres",
-  "appTitleOffline": "ThoughtEcho - Hors ligne",
+  "appTitleOffline": "TingEcho - Hors ligne",
   "loadingDataPleaseWait": "Chargement des données, veuillez patienter...",
   "noTagsAvailable": "Aucune étiquette disponible",
   "deleteNote": "Supprimer la note",
@@ -447,7 +447,7 @@
   "selectFileFailed": "Échec de la sélection du fichier",
   "cannotGetFilePath": "Impossible d'obtenir le chemin du fichier, veuillez sélectionner à nouveau",
   "invalidBackupFile": "Fichier de sauvegarde invalide",
-  "invalidBackupFileDesc": "Le fichier sélectionné n'est pas un fichier de sauvegarde ThoughtEcho valide.\n\nVeuillez sélectionner un fichier de sauvegarde correct.",
+  "invalidBackupFileDesc": "Le fichier sélectionné n'est pas un fichier de sauvegarde TingEcho valide.\n\nVeuillez sélectionner un fichier de sauvegarde correct.",
   "backupCanceled": "Sauvegarde annulée",
   "restoreCanceled": "Restauration annulée",
   "unknownField": "Champ inconnu",
@@ -563,7 +563,7 @@
   "themeStylePaperDesc": "Papier chaud, encre brune",
   "themeStylePlain": "Feuille sobre",
   "themeStylePlainDesc": "Papier gris froid, sarcelle profond",
-  "themeStyleGroupSignature": "Styles ThoughtEcho",
+  "themeStyleGroupSignature": "Styles TingEcho",
   "themeStyleGroupSystem": "Couleurs du système",
   "themeAccent": "Couleur d'encre",
   "themeAccentDesc": "On change de plume, pas de papier",
@@ -1122,7 +1122,7 @@
     }
   },
   "aiAnalysisSource": "Analyse IA",
-  "thoughtechoAI": "ThoughtEcho IA",
+  "tingechoAI": "TingEcho IA",
   "savedAsNote": "Enregistré comme nouvelle note",
   "saveAsNoteError": "Échec de l'enregistrement comme note : {error}",
   "@saveAsNoteError": {
@@ -1627,7 +1627,7 @@
       }
     }
   },
-  "annualReportTitle": "Rapport annuel ThoughtEcho",
+  "annualReportTitle": "Rapport annuel TingEcho",
   "pageIndicator": "{currentPage} / {totalPages}",
   "@pageIndicator": {
     "placeholders": {
@@ -1639,7 +1639,7 @@
       }
     }
   },
-  "shareAnnualReportContent": "Ma revue ThoughtEcho {year}\n\n📝 Enregistré {totalQuotes} pensées\n💭 Témoin d'une année de croissance et de réflexion\n\nEnregistrer les morceaux de vie dans ThoughtEcho\n#ThoughtEcho #RevueAnnuelle #Journal",
+  "shareAnnualReportContent": "Ma revue TingEcho {year}\n\n📝 Enregistré {totalQuotes} pensées\n💭 Témoin d'une année de croissance et de réflexion\n\nEnregistrer les morceaux de vie dans TingEcho\n#TingEcho #RevueAnnuelle #Journal",
   "@shareAnnualReportContent": {
     "placeholders": {
       "year": {
@@ -1703,7 +1703,7 @@
   "invalidSvgContent": "Le contenu renvoyé par l'IA ne contient pas de code SVG valide",
   "noFeaturedCards": "Aucune carte en vedette pour l'instant",
   "featuredCardGenerationTip": "Générez de superbes cartes de partage à partir de vos notes : AI On = Smart Design, AI Off = Modèles intégrés.",
-  "cardFromReport": "Une belle carte du rapport périodique de ThoughtEcho",
+  "cardFromReport": "Une belle carte du rapport périodique de TingEcho",
   "loadDataFailed": "Échec du chargement des données : {error}",
   "@loadDataFailed": {
     "placeholders": {
@@ -1787,7 +1787,7 @@
   "desktopInstructionsStep1": "1. Créez un nouveau fichier texte et collez le contenu",
   "desktopInstructionsStep2": "2. Enregistrez le fichier avec l'extension .html",
   "desktopInstructionsStep3": "3. Double-cliquez sur le fichier pour l'ouvrir dans le navigateur",
-  "annualReportHtmlTitle": "ThoughtEcho {year} Rapport annuel",
+  "annualReportHtmlTitle": "TingEcho {year} Rapport annuel",
   "generationTimeLabel": "Généré à : {time}",
   "noteInfoTitle": "Remarque Informations",
   "meUser": "Moi",
@@ -1959,7 +1959,7 @@
   "mergeImport": "Fusionner l'importation (stratégie LWW)",
   "mergeImportDesc": "Conservez les données existantes et fusionnez avec les données de sauvegarde au moment de la mise à jour",
   "restoreSuccess": "Données restaurées avec succès ! Toutes les données ont été mises à jour.",
-  "importCleanupNotice": "Importation terminée, mais {sanitized} valeur(s) de champ non reconnue(s) ont été ignorée(s) et {skipped} note(s) au contenu vide n'ont pas été importée(s). Ces données ne proviennent pas de ThoughtEcho.",
+  "importCleanupNotice": "Importation terminée, mais {sanitized} valeur(s) de champ non reconnue(s) ont été ignorée(s) et {skipped} note(s) au contenu vide n'ont pas été importée(s). Ces données ne proviennent pas de TingEcho.",
   "@importCleanupNotice": {
     "description": "导入后提示：备份文件里含有本应用无法识别的字段值或空笔记",
     "placeholders": {
@@ -2123,7 +2123,7 @@
     }
   },
   "noNearbyDevices": "Aucun appareil à proximité trouvé",
-  "ensureDeviceOnSameNetwork": "Assurez-vous que la page de synchronisation ThoughtEcho est également ouverte sur l'appareil cible.\net les deux appareils sont sur le même réseau WiFi",
+  "ensureDeviceOnSameNetwork": "Assurez-vous que la page de synchronisation TingEcho est également ouverte sur l'appareil cible.\net les deux appareils sont sur le même réseau WiFi",
   "networkInfoUnknown": "Informations réseau inconnues",
   "portNumber": "Port {port}",
   "@portNumber": {
@@ -2794,9 +2794,9 @@
   "guideTrashLocationTitle": "Emplacement de la corbeille",
   "guideTrashLocationDesc": "La note a été déplacée vers la corbeille\nOuvrez la corbeille dans Paramètres pour la restaurer",
   "guideSmartPushTitle": "Laissez vos notes revenir à vous",
-  "guideSmartPushDesc": "Activez Réglages → Notifications intelligentes : ThoughtEcho vous renverra vos anciennes notes et les souvenirs du jour aux heures de votre choix.",
+  "guideSmartPushDesc": "Activez Réglages → Notifications intelligentes : TingEcho vous renverra vos anciennes notes et les souvenirs du jour aux heures de votre choix.",
   "apkDownloadTitle": "Télécharger l'APK",
-  "apkDownloading": "Téléchargement de ThoughtEcho {version}...",
+  "apkDownloading": "Téléchargement de TingEcho {version}...",
   "@apkDownloading": {
     "placeholders": {
       "version": {
@@ -2805,7 +2805,7 @@
     }
   },
   "apkDownloadHint": "Veuillez ne pas quitter l'application. L'installation démarrera automatiquement après le téléchargement.",
-  "apkDownloadStarted": "J'ai commencé à télécharger ThoughtEcho {version}",
+  "apkDownloadStarted": "J'ai commencé à télécharger TingEcho {version}",
   "@apkDownloadStarted": {
     "placeholders": {
       "version": {
@@ -2903,7 +2903,7 @@
   "processingMediaFiles": "Traitement des fichiers multimédias...",
   "creatingBackupFile": "Création du fichier de sauvegarde...",
   "verifyingBackupFile": "Vérification du fichier de sauvegarde...",
-  "thoughtEchoBackupFile": "Fichier de sauvegarde ThoughtEcho",
+  "tingEchoBackupFile": "Fichier de sauvegarde TingEcho",
   "backupFileReady": "Le fichier de sauvegarde est prêt, veuillez l'enregistrer via le partage",
   "backupCompleteSelectLocation": "Sauvegarde terminée, veuillez choisir l'emplacement de sauvegarde",
   "zipFile": "Fichier ZIP",
@@ -3474,18 +3474,18 @@
   "smartPushAutoStartHint": "Requis pour le push en arrière-plan sur certains appareils",
   "smartPushAutoStartTitle": "Guide de configuration du démarrage automatique",
   "smartPushAutoStartInstructions": "Veuillez suivre ces étapes :",
-  "smartPushAutoStartNote": "Remarque : L'interface peut varier légèrement selon les versions du système. Veuillez trouver ThoughtEcho dans la gestion des applications et autoriser le démarrage automatique et l'activité en arrière-plan.",
+  "smartPushAutoStartNote": "Remarque : L'interface peut varier légèrement selon les versions du système. Veuillez trouver TingEcho dans la gestion des applications et autoriser le démarrage automatique et l'activité en arrière-plan.",
   "smartPushUnknownManufacturer": "Appareil inconnu",
   "iHaveConfigured": "j'ai configuré",
   "recommended": "Recommandé",
   "settingsUserManual": "Manuel d'utilisation",
-  "settingsUserManualDesc": "Apprenez à utiliser les fonctionnalités de ThoughtEcho",
+  "settingsUserManualDesc": "Apprenez à utiliser les fonctionnalités de TingEcho",
   "manualTitle": "Manuel d'utilisation",
   "manualLoadFailed": "Échec du chargement du contenu manuel",
   "viewing": "Affichage...",
   "backToAnalysis": "Retour à l'analyse",
   "userGuide": "Guide de l'utilisateur",
-  "userGuideDesc": "Apprenez à utiliser les fonctionnalités de ThoughtEcho",
+  "userGuideDesc": "Apprenez à utiliser les fonctionnalités de TingEcho",
   "userGuideSearchHint": "Rechercher le guide de l'utilisateur...",
   "userGuideNoResults": "Aucun résultat trouvé",
   "userGuideOnlineDoc": "Documentation complète en ligne",
@@ -3756,7 +3756,7 @@
   "sentryDisclosureGotIt": "J'ai compris",
   "learnMoreDataCollection": "Confidentialité et détails",
   "dataCollectionDisclosureTitle": "Protection de la vie privée et données",
-  "dataCollectionDisclosureContent": "ThoughtEcho est conçu autour de la prise de notes locale et hors ligne. Les deux options d'amélioration sont désactivées par défaut ; tant qu'elles restent désactivées, rien n'est envoyé.\n\n1. Aider à corriger les plantages et lenteurs\n• Objectif : identifier la cause d'un plantage ou d'un ralentissement pour publier des correctifs plus vite.\n• Ce qui est envoyé : type et emplacement de l'erreur, modèle d'appareil, version du système et de l'app, et vitesse de chargement—état de l'application uniquement, sans aucun contenu personnel.\n\n2. Programme d'amélioration anonyme\n• Objectif : comprendre quelles fonctionnalités sont les plus utilisées pour prioriser les mises à jour.\n• Ce qui est envoyé : nombre anonyme de clics et de visites de pages, système et langue, version de l'app, et identifiant de session temporaire supprimé à la fermeture.\n• Méthode : statistiques open source respectueuses de la vie privée, sans cookies, sans suivi inter-applications et sans conservation d'adresse IP.",
+  "dataCollectionDisclosureContent": "TingEcho est conçu autour de la prise de notes locale et hors ligne. Les deux options d'amélioration sont désactivées par défaut ; tant qu'elles restent désactivées, rien n'est envoyé.\n\n1. Aider à corriger les plantages et lenteurs\n• Objectif : identifier la cause d'un plantage ou d'un ralentissement pour publier des correctifs plus vite.\n• Ce qui est envoyé : type et emplacement de l'erreur, modèle d'appareil, version du système et de l'app, et vitesse de chargement—état de l'application uniquement, sans aucun contenu personnel.\n\n2. Programme d'amélioration anonyme\n• Objectif : comprendre quelles fonctionnalités sont les plus utilisées pour prioriser les mises à jour.\n• Ce qui est envoyé : nombre anonyme de clics et de visites de pages, système et langue, version de l'app, et identifiant de session temporaire supprimé à la fermeture.\n• Méthode : statistiques open source respectueuses de la vie privée, sans cookies, sans suivi inter-applications et sans conservation d'adresse IP.",
   "viewPrivacyPolicy": "Politique de confidentialité",
   "onboardingUpdateFailed": "La mise à jour a échoué, mais vous pouvez toujours continuer à utiliser l'application",
   "onboardingUpdateProcessFailed": "Le traitement de la mise à jour a échoué, veuillez redémarrer l'application",
@@ -3775,7 +3775,7 @@
   "feedbackDiscussionDesc": "Poser des questions, partager des idées et échanger avec d autres utilisateurs",
   "feedbackSentryTitle": "Envoyer des commentaires (Sentry)",
   "feedbackSentryDesc": "Envoyer des commentaires, des suggestions ou des rapports de bugs directement aux développeurs",
-  "sentryDisclosureMessage": "La politique de confidentialité de ThoughtEcho a été mise à jour et est disponible sur notre site Web.\n\nPour aider à diagnostiquer les plantages de l'application et améliorer la fiabilité, le diagnostic des erreurs a été introduit. Pour protéger votre vie privée, cette fonction est désactivée par défaut et peut être activée à tout moment dans « Paramètres -> Commentaires et contact ».\n\nPolitique de confidentialité : https://note.shangjinyun.cn/privacy.html",
+  "sentryDisclosureMessage": "La politique de confidentialité de TingEcho a été mise à jour et est disponible sur notre site Web.\n\nPour aider à diagnostiquer les plantages de l'application et améliorer la fiabilité, le diagnostic des erreurs a été introduit. Pour protéger votre vie privée, cette fonction est désactivée par défaut et peut être activée à tout moment dans « Paramètres -> Commentaires et contact ».\n\nPolitique de confidentialité : https://note.shangjinyun.cn/privacy.html",
   "feedbackEmailDesc": "shangjinyun@proton.me",
   "feedbackSentryDisabledHint": "Veuillez d'abord activer « Aider à corriger les plantages et lenteurs » ci-dessous",
   "noteListDisableCardShadowsExperiment": "[Expérimental] Désactiver les ombres de carte dans la liste de notes",
@@ -3843,7 +3843,7 @@
   "migrationTargetAncestor": "The selected directory cannot be a parent of the current data directory",
   "migrationTargetNested": "The selected directory cannot be inside the current data directory",
   "viewToolProcess": "View process",
-  "cardSharePrefix": "A beautiful card from ThoughtEcho\n\n",
+  "cardSharePrefix": "A beautiful card from TingEcho\n\n",
   "agentErrorNoProvider": "Select an AI provider and try again.",
   "agentErrorMissingApiKey": "Configure an API key for {providerName}, then try again.",
   "@agentErrorMissingApiKey": {
@@ -3995,7 +3995,7 @@
   "svgContentInvalidFormat": "Invalid SVG format",
   "svgFallbackTitle": "SVG generation failed",
   "svgFallbackHint": "Please try regenerating the card or check your AI configuration",
-  "svgFallbackIdentifier": "ThoughtEcho - Fallback Template",
+  "svgFallbackIdentifier": "TingEcho - Fallback Template",
   "mediaProcessingNone": "No media files to process",
   "mediaProcessingFound": "{total, plural, =1{Found 1 media file} other{Found # media files}}",
   "@mediaProcessingFound": {
@@ -4036,8 +4036,8 @@
   "dailyQuoteNoNetworkRetry": "No network and no local records, tap to retry",
   "dailyQuoteFetchFailedRetry": "Failed to fetch daily quote, tap to retry",
   "smartPushDailyQuoteIndependentNote": "Daily Quote runs independently from Smart Push — each can be enabled or disabled separately.",
-  "excerptIntentEnabled": "Clip to ThoughtEcho",
-  "excerptIntentEnabledDesc": "Allow selected text from browsers or other apps to open ThoughtEcho directly in the non-fullscreen editor",
+  "excerptIntentEnabled": "Clip to TingEcho",
+  "excerptIntentEnabledDesc": "Allow selected text from browsers or other apps to open TingEcho directly in the non-fullscreen editor",
   "annualReportDemo": "Annual Report Demo",
   "manualApiTest": "Manual API Test",
   "manualApiTestTitle": "Manual API Key Test",
@@ -4061,7 +4061,7 @@
   "aiReturnedEmptyContent": "AI returned empty content, please try again",
   "chatWithAiAssistant": "Chat with Thoughter (AI Assistant) to explore note content",
   "messageCopied": "Message copied to clipboard",
-  "anniversaryTitle": "ThoughtEcho · 心迹",
+  "anniversaryTitle": "TingEcho · 婷说",
   "anniversarySubtitle": "Year {years} · Thank you for being with us",
   "@anniversarySubtitle": {
     "placeholders": {
@@ -4071,7 +4071,7 @@
     }
   },
   "anniversaryEnterApp": "Enter App",
-  "anniversaryBannerTitle": "ThoughtEcho Year {years} Anniversary",
+  "anniversaryBannerTitle": "TingEcho Year {years} Anniversary",
   "@anniversaryBannerTitle": {
     "placeholders": {
       "years": {
@@ -4761,7 +4761,7 @@
   "releaseThemeSwitchDesc": "Material stays the default, so upgrading does not change how the app looks. Try a style right here, or change it later in Settings › Theme Settings.",
   "releaseMediaDisplayTitle": "Cleaner Media Layout",
   "releaseMediaDisplayLede": "Photos in the note list now sit neatly as right-side thumbnails; double-tap any card to expand full text and images.",
-  "releaseDiagnosticsNotice": "Since 3.7.0, ThoughtEcho reports anonymous diagnostics when something goes wrong. They are used only to locate and fix problems and never contain note content. You can turn this off at any time in Settings › Feedback & Contact.",
+  "releaseDiagnosticsNotice": "Since 3.7.0, TingEcho reports anonymous diagnostics when something goes wrong. They are used only to locate and fix problems and never contain note content. You can turn this off at any time in Settings › Feedback & Contact.",
   "releasePrivacyNotice": "Les informations de confidentialité ont été mises à jour avec une présentation claire du programme d'amélioration anonyme. Consultables à tout moment dans Paramètres › Commentaires et contact ; les deux options restent désactivées par défaut.",
   "settingsReleaseNotes": "What's New",
   "settingsReleaseNotesDesc": "See what this version adds",

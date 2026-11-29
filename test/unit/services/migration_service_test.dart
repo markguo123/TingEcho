@@ -105,7 +105,7 @@ PackageInfo createPackageInfo({
   String buildNumber = '1',
 }) {
   return PackageInfo(
-    appName: 'ThoughtEcho',
+    appName: 'TingEcho',
     packageName: 'com.shangjin.thoughtecho',
     version: version,
     buildNumber: buildNumber,

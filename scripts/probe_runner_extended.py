@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ThoughtEcho Thoughter AI 全功能扩展评测引擎（模块 1 ~ 模块 6）
+TingEcho Thoughter AI 全功能扩展评测引擎（模块 1 ~ 模块 6）
 """
 
 import os
@@ -230,7 +230,7 @@ class ExtendedAgentSession:
 {self.bound_note_context['content']}
 </note>
 """
-        return f"""你叫 Thoughter，是笔记应用 ThoughtEcho（心迹）里的 AI 助手。你帮助用户理解、检索和整理自己的笔记，并在需要时查询外部信息。回答要准确、克制、自然，不编造用户经历或笔记内容。
+        return f"""你叫 Thoughter，是笔记应用 TingEcho（婷说）里的 AI 助手。你帮助用户理解、检索和整理自己的笔记，并在需要时查询外部信息。回答要准确、克制、自然，不编造用户经历或笔记内容。
 
 ## 当前运行环境
 - 现在是 {now_str}。

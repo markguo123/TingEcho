@@ -38,7 +38,7 @@ try {
 
     # Check if build artifacts exist
     $buildPath = if ($BuildType -eq "release") { "build/windows/x64/runner/Release" } else { "build/windows/x64/runner/Profile" }
-    $exePath = "$buildPath/thoughtecho.exe"
+    $exePath = "$buildPath/tingecho.exe"
     
     if (!(Test-Path $exePath)) {
         throw "Built exe file does not exist: $exePath"
@@ -72,7 +72,7 @@ try {
     }
 
     # Check if MSIX file is generated
-    $msixPath = "$buildPath/ThoughtEcho-Setup.msix"
+    $msixPath = "$buildPath/TingEcho-Setup.msix"
     if (Test-Path $msixPath) {
         Write-Host "MSIX package build successful: $msixPath"
         return $true

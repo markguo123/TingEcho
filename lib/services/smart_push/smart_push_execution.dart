@@ -236,7 +236,7 @@ extension SmartPushExecution on SmartPushService {
 
       // 根据推送模式获取内容
       Quote? noteToShow;
-      String title = '💭 心迹';
+      String title = '💭 婷说';
       bool isDailyQuote = false;
       String contentType = 'dailyQuote';
       double candidatePriority = 0;

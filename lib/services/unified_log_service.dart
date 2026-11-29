@@ -323,7 +323,7 @@ class UnifiedLogService with ChangeNotifier, WidgetsBindingObserver {
     }
 
     if (!_loggerInitialized) {
-      _logger = logging.Logger('ThoughtEcho');
+      _logger = logging.Logger('TingEcho');
       _loggerInitialized = true;
     }
 
@@ -437,7 +437,7 @@ class UnifiedLogService with ChangeNotifier, WidgetsBindingObserver {
     logging.Logger.root.level = logging.Level.INFO;
 
     // 创建应用专用的 logger
-    _logger = logging.Logger('ThoughtEcho');
+    _logger = logging.Logger('TingEcho');
     _loggerInitialized = true;
 
     await _rootLogSubscription?.cancel();
@@ -1015,7 +1015,7 @@ class UnifiedLogService with ChangeNotifier, WidgetsBindingObserver {
         // 同时使用 logging_flutter 记录日志（仅用于控制台输出）
         if (kDebugMode) {
           final loggingLevel = _mapUnifiedLevelToLogging(level);
-          final loggerName = source ?? 'ThoughtEcho';
+          final loggerName = source ?? 'TingEcho';
           final logger = logging.Logger(loggerName);
 
           logger.log(loggingLevel, message, error, stackTrace);
@@ -1201,7 +1201,7 @@ class UnifiedLogService with ChangeNotifier, WidgetsBindingObserver {
     DateTime? endDate,
   }) {
     final buffer = StringBuffer();
-    buffer.writeln('# ThoughtEcho 日志导出');
+    buffer.writeln('# TingEcho 日志导出');
     buffer.writeln('导出时间: ${DateTime.now().toIso8601String()}');
     buffer.writeln('日志级别: ${minLevel?.name ?? '所有级别'}');
     buffer.writeln('');
@@ -1230,7 +1230,7 @@ class UnifiedLogService with ChangeNotifier, WidgetsBindingObserver {
   }) async {
     final sink = file.openWrite();
     try {
-      sink.writeln('# ThoughtEcho 日志导出');
+      sink.writeln('# TingEcho 日志导出');
       sink.writeln('导出时间: ${DateTime.now().toIso8601String()}');
       sink.writeln('日志级别: ${minLevel?.name ?? '所有级别'}');
       sink.writeln('');

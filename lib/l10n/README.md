@@ -1,6 +1,6 @@
-# ThoughtEcho 国际化使用指南
+# TingEcho 国际化使用指南
 
-本目录包含 ThoughtEcho 应用的国际化（i18n）资源文件。
+本目录包含 TingEcho 应用的国际化（i18n）资源文件。
 
 ## 文件说明
 

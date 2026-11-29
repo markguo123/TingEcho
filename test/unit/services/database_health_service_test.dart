@@ -157,7 +157,7 @@ void main() {
     setUp(() async {
       service = DatabaseHealthService();
       tempDirectory = await Directory.systemTemp.createTemp(
-        'thoughtecho_database_diagnostic_',
+        'tingecho_database_diagnostic_',
       );
       databasePath = path.join(tempDirectory.path, 'thoughtecho.db');
       database = await databaseFactory.openDatabase(databasePath);

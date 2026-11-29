@@ -38,7 +38,7 @@ class SVGTestHelper {
   
   <!-- 底部信息 -->
   <text x="200" y="550" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="12">
-    ThoughtEcho - SVG测试
+    TingEcho - SVG测试
   </text>
 </svg>
 ''';
