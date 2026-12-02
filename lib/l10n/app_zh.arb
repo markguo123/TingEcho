@@ -1,6 +1,8 @@
 {
   "growthComparison": "看看变化",
   "growthContinueRecording": "接着记",
+  "growthWriteReflection": "写感想",
+  "growthReflection": "感想",
   "growthComparisonForTag": "{tag} · 看看变化",
   "@growthComparisonForTag": {
     "placeholders": { "tag": { "type": "String" } }
@@ -3373,6 +3375,9 @@
   "recordAudio": "录制音频",
   "takePhotoDirectly": "直接拍照",
   "recordVideoDirectly": "直接录制",
+  "noteRecordingPermission": "请在系统设置中允许婷说使用麦克风，然后重试。",
+  "noteRecordingFinish": "完成录音",
+  "noteRecordingFailed": "录音未完成，请重新录制。",
   "recordAudioDirectly": "直接录音",
   "enterUrlHint": "输入媒体文件的网址",
   "image": "图片",

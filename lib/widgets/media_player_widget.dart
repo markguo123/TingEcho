@@ -633,7 +633,7 @@ class _MediaPlayerWidgetState extends State<MediaPlayerWidget> {
   Widget _buildEnhancedAudioPlayer() {
     return Container(
       width: widget.width ?? 300,
-      height: widget.height ?? 120, // 增加高度以容纳更多信息
+      constraints: BoxConstraints(minHeight: widget.height ?? 120),
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
         color: Theme.of(context).colorScheme.surfaceContainerLow,
@@ -646,6 +646,7 @@ class _MediaPlayerWidgetState extends State<MediaPlayerWidget> {
         boxShadow: AppShapeTokens.of(context).lowShadow,
       ),
       child: Column(
+        mainAxisSize: MainAxisSize.min,
         children: [
           // 音频信息行
           Row(

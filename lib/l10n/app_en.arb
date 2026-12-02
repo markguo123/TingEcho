@@ -1,6 +1,8 @@
 {
   "growthComparison": "Compare progress",
   "growthContinueRecording": "Keep recording",
+  "growthWriteReflection": "Write a reflection",
+  "growthReflection": "Reflection",
   "growthComparisonForTag": "{tag} · Compare progress",
   "@growthComparisonForTag": {
     "placeholders": { "tag": { "type": "String" } }
@@ -3367,6 +3369,9 @@
   "recordAudio": "Record Audio",
   "takePhotoDirectly": "Take photo directly",
   "recordVideoDirectly": "Record directly",
+  "noteRecordingPermission": "Allow microphone access in system settings to record audio.",
+  "noteRecordingFinish": "Finish recording",
+  "noteRecordingFailed": "Couldn’t record audio. Try recording again.",
   "recordAudioDirectly": "Record directly",
   "enterUrlHint": "Enter media file URL",
   "image": "Image",

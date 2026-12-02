@@ -274,6 +274,32 @@ void main() {
     UnifiedLogService.instance.dispose();
   });
 
+  testWidgets('metadata chips stay tappable on a narrow screen with large text',
+      (tester) async {
+    await tester.binding.setSurfaceSize(const Size(360, 800));
+    addTearDown(() => tester.binding.setSurfaceSize(null));
+    tester.platformDispatcher.textScaleFactorTestValue = 1.5;
+    addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+
+    await tester.pumpWidget(
+      _buildApp(
+        settings: _TestSettingsService(autoAttachLocation: false),
+        location: _SlowLocationService(),
+        weather: _SlowWeatherService(),
+        onSave: (_) {},
+      ),
+    );
+    await tester.tap(find.text('open'));
+    await tester.pumpAndSettle();
+
+    expect(tester.takeException(), isNull);
+    final colorChip = find.byKey(const ValueKey('add_note_color_chip'));
+    await tester.ensureVisible(colorChip);
+    await tester.pumpAndSettle();
+    expect(colorChip.hitTestable(), findsOneWidget);
+    await tester.pumpWidget(const SizedBox.shrink());
+  });
+
   testWidgets('抓取还没开始就点保存：转圈等到位置和天气都到手', (WidgetTester tester) async {
     Quote? saved;
 

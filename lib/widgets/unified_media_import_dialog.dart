@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:permission_handler/permission_handler.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:flutter/foundation.dart';
 import 'package:file_picker/file_picker.dart';
@@ -10,6 +12,7 @@ import '../theme/theme_style.dart';
 import '../utils/stream_file_selector.dart';
 import '../services/large_file_manager.dart' as lfm;
 import '../utils/app_logger.dart';
+import '../utils/aptabase_helper.dart';
 import '../gen_l10n/app_localizations.dart';
 import 'app_snackbar.dart';
 
@@ -22,6 +25,11 @@ import 'app_snackbar.dart';
 /// - 实时进度显示和取消支持
 /// - 内存保护机制
 class UnifiedMediaImportDialog extends StatefulWidget {
+  static bool get supportsAudioRecording =>
+      !kIsWeb &&
+      (defaultTargetPlatform == TargetPlatform.android ||
+          defaultTargetPlatform == TargetPlatform.iOS);
+
   final String mediaType; // 'image', 'video', 'audio'
   final Function(String filePath) onMediaImported;
 
@@ -39,6 +47,9 @@ class UnifiedMediaImportDialog extends StatefulWidget {
 class _UnifiedMediaImportDialogState extends State<UnifiedMediaImportDialog> {
   AppLocalizations get l10n => AppLocalizations.of(context);
 
+  static const _noteAudio = MethodChannel('tingecho/note_audio');
+
+  bool _openingRecorder = false;
   bool _isImporting = false;
   double _progress = 0.0;
   String _statusMessage = '';
@@ -58,6 +69,7 @@ class _UnifiedMediaImportDialogState extends State<UnifiedMediaImportDialog> {
   @override
   Widget build(BuildContext context) {
     return AlertDialog(
+      scrollable: true,
       title: Text(
         l10n.unifiedMediaImportImportMedia(
           _getMediaTypeName(widget.mediaType),
@@ -93,6 +105,15 @@ class _UnifiedMediaImportDialogState extends State<UnifiedMediaImportDialog> {
           ),
         ],
 
+        if (widget.mediaType == 'audio' &&
+            UnifiedMediaImportDialog.supportsAudioRecording)
+          ListTile(
+            leading: const Icon(Icons.mic),
+            title: Text(l10n.recordAudioDirectly),
+            enabled: !_openingRecorder,
+            onTap: _recordAudio,
+          ),
+
         // 网址导入选项
         ListTile(
           leading: const Icon(Icons.link),
@@ -122,11 +143,13 @@ class _UnifiedMediaImportDialogState extends State<UnifiedMediaImportDialog> {
                     color: Theme.of(context).colorScheme.primary,
                   ),
                   const SizedBox(width: 8),
-                  Text(
-                    l10n.importInstructions,
-                    style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                          color: Theme.of(context).colorScheme.primary,
-                        ),
+                  Expanded(
+                    child: Text(
+                      l10n.importInstructions,
+                      style: Theme.of(context).textTheme.titleSmall?.copyWith(
+                            color: Theme.of(context).colorScheme.primary,
+                          ),
+                    ),
                   ),
                 ],
               ),
@@ -197,6 +220,91 @@ class _UnifiedMediaImportDialogState extends State<UnifiedMediaImportDialog> {
     return [
       TextButton(onPressed: _cancelImport, child: Text(l10n.cancelImport))
     ];
+  }
+
+  Future<void> _recordAudio() async {
+    if (_openingRecorder) return;
+    setState(() => _openingRecorder = true);
+    String? sourcePath;
+    var recorderStarted = false;
+    try {
+      final permission = await Permission.microphone.request();
+      if (!mounted || ModalRoute.of(context)?.isCurrent != true) return;
+      if (!permission.isGranted) {
+        AppSnackBar.error(context, l10n.noteRecordingPermission);
+        return;
+      }
+
+      final navigator = Navigator.of(context);
+      final strings = l10n;
+      final route = DialogRoute<bool>(
+        context: context,
+        barrierDismissible: false,
+        builder: (context) => AlertDialog(
+          title: _RecordingTitle(label: strings.recording),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.of(context).pop(false),
+              child: Text(strings.cancel),
+            ),
+            FilledButton(
+              onPressed: () => Navigator.of(context).pop(true),
+              child: Text(strings.noteRecordingFinish),
+            ),
+          ],
+        ),
+      );
+      await _noteAudio.invokeMethod<void>('start');
+      recorderStarted = true;
+      if (!mounted || ModalRoute.of(context)?.isCurrent != true) return;
+      final lifecycle = AppLifecycleListener(onPause: () {
+        if (route.isActive) navigator.removeRoute(route);
+      });
+      bool? keepRecording;
+      try {
+        keepRecording = await navigator.push(route);
+      } finally {
+        lifecycle.dispose();
+      }
+      if (keepRecording != true || !mounted) return;
+      sourcePath = await _noteAudio.invokeMethod<String>('stop');
+      if (!mounted) return;
+      if (sourcePath == null) throw StateError('Missing recording output');
+
+      final cancelToken = lfm.LargeFileManager.createCancelToken();
+      setState(() {
+        _cancelToken = cancelToken;
+        _isImporting = true;
+        _statusMessage = l10n.importingFile;
+      });
+      final savedPath = await MediaFileService.saveAudio(
+        sourcePath,
+        onProgress: _updateProgress,
+        cancelToken: cancelToken,
+      );
+      if (!mounted || cancelToken.isCancelled) return;
+      if (savedPath == null) {
+        _showError(l10n.fileSaveFailed);
+        return;
+      }
+      _completeImport(savedPath);
+      AptabaseHelper.trackEvent('feature_used', {
+        'action': 'note_record_audio',
+      });
+    } catch (error, stack) {
+      logError('录制笔记音频失败', error: error, stackTrace: stack);
+      if (mounted) _showError(l10n.noteRecordingFailed);
+    } finally {
+      try {
+        if (recorderStarted && sourcePath == null) {
+          await _noteAudio.invokeMethod<void>('cancel');
+        }
+        if (sourcePath != null) await File(sourcePath).delete();
+      } catch (error, stack) {
+        logError('清理临时录音失败', error: error, stackTrace: stack);
+      }
+      if (mounted) setState(() => _openingRecorder = false);
+    }
   }
 
   /// 从文件导入
@@ -755,5 +863,68 @@ class _UnifiedMediaImportDialogState extends State<UnifiedMediaImportDialog> {
         logDebug('清理临时文件失败: $e');
       }
     }
+  }
+}
+
+class _RecordingTitle extends StatefulWidget {
+  const _RecordingTitle({required this.label});
+
+  final String label;
+
+  @override
+  State<_RecordingTitle> createState() => _RecordingTitleState();
+}
+
+class _RecordingTitleState extends State<_RecordingTitle>
+    with SingleTickerProviderStateMixin {
+  late final _animation = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 1200),
+  );
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (MediaQuery.disableAnimationsOf(context)) {
+      _animation.stop();
+    } else if (!_animation.isAnimating) {
+      _animation.repeat();
+    }
+  }
+
+  @override
+  void dispose() {
+    _animation.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final reduceMotion = MediaQuery.disableAnimationsOf(context);
+    final color = DefaultTextStyle.of(context).style.color ??
+        Theme.of(context).colorScheme.onSurface;
+    return AnimatedBuilder(
+      animation: _animation,
+      builder: (context, child) => Text.rich(
+        TextSpan(
+          text: widget.label,
+          children: [
+            for (var index = 0; index < 3; index++)
+              TextSpan(
+                text: '.',
+                style: TextStyle(
+                  color: color.withValues(
+                    alpha:
+                        reduceMotion || (_animation.value * 3).floor() == index
+                            ? 1
+                            : 0.32,
+                  ),
+                ),
+              ),
+          ],
+        ),
+        semanticsLabel: widget.label,
+      ),
+    );
   }
 }

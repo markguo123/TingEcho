@@ -2432,15 +2432,15 @@ class _AddNoteDialogState extends State<AddNoteDialog>
                     // 位置和天气选项
                     SizedBox(height: 16),
                     RepaintBoundary(
-                      child: Row(
-                        mainAxisAlignment: MainAxisAlignment.start,
-                        crossAxisAlignment: CrossAxisAlignment.center,
+                      child: Wrap(
+                        spacing: 8,
+                        runSpacing: 8,
+                        crossAxisAlignment: WrapCrossAlignment.center,
                         children: [
                           Text(
                             l10n.addInfo,
                             style: Theme.of(context).textTheme.labelMedium,
                           ),
-                          SizedBox(width: 16),
                           // 位置信息按钮
                           LocationChipWidget(
                             controller: _controller,
@@ -2456,7 +2456,6 @@ class _AddNoteDialogState extends State<AddNoteDialog>
                             onCancelAutoAttachPlan: () =>
                                 _cancelAutoAttachPlan(location: true),
                           ),
-                          SizedBox(width: 8),
                           // 天气信息按钮
                           WeatherChipWidget(
                             controller: _controller,
@@ -2470,7 +2469,6 @@ class _AddNoteDialogState extends State<AddNoteDialog>
                             onCancelAutoAttachPlan: () =>
                                 _cancelAutoAttachPlan(weather: true),
                           ),
-                          SizedBox(width: 8),
                           // 颜色选择按钮
                           Tooltip(
                             message: _selectedColorHex != null
@@ -2517,7 +2515,6 @@ class _AddNoteDialogState extends State<AddNoteDialog>
                               selectedColor: theme.colorScheme.primaryContainer,
                             ),
                           ),
-                          SizedBox(width: 8),
                         ],
                       ),
                     ), // 标签选择区域

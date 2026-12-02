@@ -1,9 +1,11 @@
+import AVFoundation
 import Flutter
 import UIKit
 import workmanager_apple // iOS 上 workmanager 包名为 workmanager_apple
 
 @main
 @objc class AppDelegate: FlutterAppDelegate {
+  private let noteAudioRecorder = NoteAudioRecorder()
   
   /// Registers all pubspec-referenced Flutter plugins in the given registry.
   static func registerPlugins(with registry: FlutterPluginRegistry) {
@@ -66,6 +68,133 @@ import workmanager_apple // iOS 上 workmanager 包名为 workmanager_apple
       }
     }
 
+    if let registrar = registrar(forPlugin: "TingEchoNoteAudio") {
+      let channel = FlutterMethodChannel(
+        name: "tingecho/note_audio",
+        binaryMessenger: registrar.messenger()
+      )
+      channel.setMethodCallHandler { [noteAudioRecorder] call, result in
+        noteAudioRecorder.handle(call, result: result)
+      }
+    }
+
     return super.application(application, didFinishLaunchingWithOptions: launchOptions)
+  }
+}
+
+private final class NoteAudioRecorder: NSObject {
+  private let session = AVAudioSession.sharedInstance()
+  private var recorder: AVAudioRecorder?
+  private var output: URL?
+  private var activatedSession = false
+  private var previousSession: (
+    category: AVAudioSession.Category,
+    mode: AVAudioSession.Mode,
+    options: AVAudioSession.CategoryOptions
+  )?
+
+  override init() {
+    super.init()
+    NotificationCenter.default.addObserver(
+      self, selector: #selector(didEnterBackground(_:)),
+      name: UIApplication.didEnterBackgroundNotification, object: nil
+    )
+    NotificationCenter.default.addObserver(
+      self, selector: #selector(sessionInterrupted(_:)),
+      name: AVAudioSession.interruptionNotification, object: session
+    )
+  }
+
+  deinit {
+    NotificationCenter.default.removeObserver(self)
+  }
+
+  func handle(_ call: FlutterMethodCall, result: FlutterResult) {
+    do {
+      switch call.method {
+      case "start":
+        try start()
+        result(nil)
+      case "stop":
+        result(try stop())
+      case "cancel":
+        cancel()
+        result(nil)
+      default:
+        result(FlutterMethodNotImplemented)
+      }
+    } catch {
+      cancel()
+      result(FlutterError(code: "NOTE_AUDIO_FAILED", message: nil, details: nil))
+    }
+  }
+
+  private func start() throws {
+    guard recorder == nil, UIApplication.shared.applicationState != .background else {
+      throw RecordingError.unavailable
+    }
+    previousSession = (session.category, session.mode, session.categoryOptions)
+    try session.setCategory(.playAndRecord, mode: .default, options: [.defaultToSpeaker])
+    try session.setActive(true)
+    activatedSession = true
+
+    let url = FileManager.default.temporaryDirectory
+      .appendingPathComponent("recording_\(UUID().uuidString).m4a")
+    output = url
+    let audioRecorder = try AVAudioRecorder(url: url, settings: [
+      AVFormatIDKey: kAudioFormatMPEG4AAC,
+      AVSampleRateKey: 44_100,
+      AVNumberOfChannelsKey: 1,
+    ])
+    recorder = audioRecorder
+    guard audioRecorder.record() else { throw RecordingError.unavailable }
+  }
+
+  private func stop() throws -> String {
+    guard let recorder = recorder, let output = output,
+          recorder.isRecording, recorder.currentTime > 0 else {
+      throw RecordingError.unavailable
+    }
+    recorder.stop()
+    let bytes = try output.resourceValues(forKeys: [.fileSizeKey]).fileSize ?? 0
+    guard bytes > 0 else { throw RecordingError.unavailable }
+    self.recorder = nil
+    self.output = nil
+    restoreSession()
+    return output.path
+  }
+
+  private func cancel() {
+    recorder?.stop()
+    recorder = nil
+    if let output = output {
+      try? FileManager.default.removeItem(at: output)
+    }
+    output = nil
+    restoreSession()
+  }
+
+  private func restoreSession() {
+    guard let previous = previousSession else { return }
+    previousSession = nil
+    if activatedSession {
+      activatedSession = false
+      try? session.setActive(false, options: [.notifyOthersOnDeactivation])
+    }
+    try? session.setCategory(previous.category, mode: previous.mode, options: previous.options)
+  }
+
+  @objc private func didEnterBackground(_ notification: Notification) {
+    cancel()
+  }
+
+  @objc private func sessionInterrupted(_ notification: Notification) {
+    guard let type = notification.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt,
+          type == AVAudioSession.InterruptionType.began.rawValue else { return }
+    cancel()
+  }
+
+  private enum RecordingError: Error {
+    case unavailable
   }
 }

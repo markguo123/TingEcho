@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../gen_l10n/app_localizations.dart';
 import '../../models/note_tag.dart';
@@ -10,6 +11,7 @@ import '../../services/database_service.dart';
 import '../../utils/app_logger.dart';
 import '../../utils/aptabase_helper.dart';
 import '../../widgets/app_loading_view.dart';
+import '../../widgets/app_snackbar.dart';
 import '../../widgets/media_player_widget.dart';
 import '../../widgets/quote_content_widget.dart';
 
@@ -42,6 +44,7 @@ class _GrowthComparisonPageState extends State<GrowthComparisonPage>
   String? _laterId;
   int _loadGeneration = 0;
   bool _openingOriginal = false;
+  bool _openingEditor = false;
   final _playback = MediaPlaybackGroup();
 
   @override
@@ -132,6 +135,20 @@ class _GrowthComparisonPageState extends State<GrowthComparisonPage>
     });
   }
 
+  Future<void> _openEditor() async {
+    if (_openingEditor) return;
+    _openingEditor = true;
+    try {
+      await _pausePlayback();
+      if (!mounted || ModalRoute.of(context)?.isCurrent != true) return;
+
+      await widget.onAdd();
+      if (mounted) _refresh();
+    } finally {
+      _openingEditor = false;
+    }
+  }
+
   Future<void> _openOriginal(String id) async {
     if (_openingOriginal) return;
     _openingOriginal = true;
@@ -170,6 +187,8 @@ class _GrowthComparisonPageState extends State<GrowthComparisonPage>
                               quote: note,
                               showFullContent: true,
                             ),
+                            const Divider(),
+                            _OriginalNoteReflection(noteId: id),
                           ],
                         ),
                       );
@@ -247,18 +266,19 @@ class _GrowthComparisonPageState extends State<GrowthComparisonPage>
     return Scaffold(
       appBar: AppBar(
         title: Text(l10n.growthComparisonForTag(widget.tag.name)),
-        actions: [
-          IconButton(
-            tooltip: l10n.growthContinueRecording,
-            onPressed: () async {
-              await _pausePlayback();
-              if (!mounted) return;
-              await widget.onAdd();
-              if (mounted) _refresh();
-            },
+      ),
+      bottomNavigationBar: SafeArea(
+        top: false,
+        minimum: const EdgeInsets.fromLTRB(16, 8, 16, 12),
+        child: Align(
+          alignment: AlignmentDirectional.centerEnd,
+          heightFactor: 1,
+          child: FilledButton.tonalIcon(
+            onPressed: _openEditor,
             icon: const Icon(Icons.add),
+            label: Text(l10n.growthContinueRecording),
           ),
-        ],
+        ),
       ),
       body: MediaPlaybackScope(
         playback: _playback,
@@ -322,6 +342,105 @@ class _GrowthComparisonPageState extends State<GrowthComparisonPage>
           ),
         ),
       ),
+    );
+  }
+}
+
+class _OriginalNoteReflection extends StatefulWidget {
+  const _OriginalNoteReflection({required this.noteId});
+
+  final String noteId;
+
+  @override
+  State<_OriginalNoteReflection> createState() =>
+      _OriginalNoteReflectionState();
+}
+
+class _OriginalNoteReflectionState extends State<_OriginalNoteReflection> {
+  final _preferences = SharedPreferences.getInstance();
+  bool _editing = false;
+
+  String get _storageKey => 'tingecho.note_reflection.${widget.noteId}';
+
+  Future<void> _edit(SharedPreferences preferences, String initialText) async {
+    if (_editing) return;
+    _editing = true;
+    final l10n = AppLocalizations.of(context);
+    var draft = initialText;
+    try {
+      final text = await showDialog<String>(
+        context: context,
+        builder: (context) => AlertDialog(
+          title: Text(l10n.growthWriteReflection),
+          scrollable: true,
+          content: TextFormField(
+            initialValue: initialText,
+            autofocus: true,
+            keyboardType: TextInputType.multiline,
+            minLines: 3,
+            maxLines: 5,
+            maxLength: 1000,
+            decoration: InputDecoration(hintText: l10n.writeYourThoughts),
+            onChanged: (value) => draft = value,
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.of(context).pop(),
+              child: Text(l10n.cancel),
+            ),
+            FilledButton(
+              onPressed: () => Navigator.of(context).pop(draft.trim()),
+              child: Text(l10n.save),
+            ),
+          ],
+        ),
+      );
+      if (!mounted || text == null || text == initialText) return;
+      final saved = text.isEmpty
+          ? await preferences.remove(_storageKey)
+          : await preferences.setString(_storageKey, text);
+      if (!saved) throw StateError('Could not save note reflection');
+      if (!mounted) return;
+      setState(() {});
+      AptabaseHelper.trackEvent('feature_used', {
+        'action': 'growth_save_reflection',
+      });
+    } catch (error, stack) {
+      logError('保存笔记感想失败', error: error, stackTrace: stack);
+      if (mounted) AppSnackBar.error(context, l10n.operationFailedSimple);
+    } finally {
+      _editing = false;
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    return FutureBuilder<SharedPreferences>(
+      future: _preferences,
+      builder: (context, snapshot) {
+        if (snapshot.hasError) return Text(l10n.operationFailedSimple);
+        final preferences = snapshot.data;
+        if (preferences == null) return const SizedBox.shrink();
+        final reflection = preferences.getString(_storageKey) ?? '';
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            if (reflection.isNotEmpty) ...[
+              Text(l10n.growthReflection,
+                  style: Theme.of(context).textTheme.titleSmall),
+              const SizedBox(height: 8),
+              Text(reflection),
+            ],
+            TextButton(
+              onPressed: () => _edit(preferences, reflection),
+              child: Text(
+                reflection.isEmpty ? l10n.growthWriteReflection : l10n.edit,
+              ),
+            ),
+          ],
+        );
+      },
     );
   }
 }

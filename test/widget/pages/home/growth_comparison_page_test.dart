@@ -13,6 +13,40 @@ import 'package:thoughtecho/widgets/media_player_widget.dart';
 import '../home_page_test.dart' show MockDatabaseService;
 
 void main() {
+  testWidgets('keep recording stays visible from empty to first note',
+      (tester) async {
+    await tester.binding.setSurfaceSize(const Size(320, 640));
+    addTearDown(() => tester.binding.setSurfaceSize(null));
+    tester.platformDispatcher.textScaleFactorTestValue = 1.5;
+    addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+
+    final database = _ComparisonDatabase(initialRecordCount: 0);
+    addTearDown(database.dispose);
+    await tester.pumpWidget(
+      ChangeNotifierProvider<DatabaseService>.value(
+        value: database,
+        child: MaterialApp(
+          localizationsDelegates: AppLocalizations.localizationsDelegates,
+          supportedLocales: AppLocalizations.supportedLocales,
+          home: GrowthComparisonPage(
+            tag: NoteTag(id: 'practice', name: 'Practice'),
+            onAdd: () async => database.addFirstRecord(),
+          ),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    final keepRecording = find.text('Keep recording');
+    expect(keepRecording.hitTestable(), findsOneWidget);
+    expect(find.text('First practice'), findsNothing);
+    await tester.tap(keepRecording);
+    await tester.pumpAndSettle();
+    expect(find.text('First practice'), findsOneWidget);
+    expect(keepRecording.hitTestable(), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
   testWidgets('original note is revoked when hidden on a narrow screen',
       (tester) async {
     tester.view.devicePixelRatio = 1;
@@ -23,6 +57,7 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     final settings = SettingsService(await SharedPreferences.getInstance());
     final database = _ComparisonDatabase();
+    var editorOpenCount = 0;
     addTearDown(settings.dispose);
     addTearDown(database.dispose);
 
@@ -37,12 +72,14 @@ void main() {
           supportedLocales: AppLocalizations.supportedLocales,
           home: GrowthComparisonPage(
             tag: NoteTag(id: 'practice', name: 'Practice'),
-            onAdd: () async {},
+            onAdd: () async => editorOpenCount++,
           ),
         ),
       ),
     );
     await tester.pumpAndSettle();
+
+    expect(find.text('Write a reflection'), findsNothing);
 
     final nextPage = MaterialLocalizations.of(
       tester.element(find.byType(GrowthComparisonPage)),
@@ -58,14 +95,24 @@ void main() {
     await tester.tap(find.text('Open original note').first);
     await tester.pumpAndSettle();
     expect(find.text('First practice'), findsOneWidget);
+    await tester.tap(find.text('Write a reflection'));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byType(TextFormField), 'A private reflection');
+    await tester.tap(find.text('Save'));
+    await tester.pumpAndSettle();
+    expect(find.text('A private reflection'), findsOneWidget);
+    expect(editorOpenCount, 0);
+
     await tester.pageBack();
     await tester.pumpAndSettle();
     expect(find.text('First practice'), findsNWidgets(2));
+    expect(find.text('A private reflection'), findsNothing);
 
     await tester.tap(find.text('Open original note').first);
     await tester.pumpAndSettle();
     expect(find.text('First practice'), findsOneWidget);
 
+    expect(find.text('A private reflection'), findsOneWidget);
     database.hideFirst();
     await tester.pumpAndSettle();
     expect(find.text('First practice'), findsNothing);
@@ -102,6 +149,16 @@ void main() {
 }
 
 class _ComparisonDatabase extends MockDatabaseService {
+  _ComparisonDatabase({int initialRecordCount = 2})
+      : _recordCount = initialRecordCount;
+
+  int _recordCount;
+
+  void addFirstRecord() {
+    _recordCount = 1;
+    notifyListeners();
+  }
+
   final _first = Quote(
     id: 'earlier',
     content: 'First practice',
@@ -125,8 +182,8 @@ class _ComparisonDatabase extends MockDatabaseService {
 
   List<Quote> _visibleRecords(bool newestFirst) {
     final records = [
-      if (!_hidden) _first,
-      _latest,
+      if (!_hidden && _recordCount > 0) _first,
+      if (_recordCount > 1) _latest,
       if (_restored)
         Quote(
           id: 'restored',

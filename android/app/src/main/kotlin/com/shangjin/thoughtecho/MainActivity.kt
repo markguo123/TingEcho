@@ -16,11 +16,13 @@ class MainActivity : FlutterFragmentActivity() {
     private val excerptIntentChannel = "com.shangjin.thoughtecho/excerpt_intent"
     private val excerptAliasName = "com.shangjin.thoughtecho.ExcerptEntryActivity"
     private var pendingExcerptText: String? = null
+    private val noteAudioRecorder by lazy { NoteAudioRecorder(this) }
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
         flutterEngine.plugins.add(MemoryInfoPlugin())
         flutterEngine.plugins.add(StreamFileSelector())
+        noteAudioRecorder.register(flutterEngine.dartExecutor.binaryMessenger)
 
         ThoughtEchoApplication.syncDeviceTimeZone(this)
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, timezoneChannel).setMethodCallHandler { call, result ->
@@ -52,6 +54,16 @@ class MainActivity : FlutterFragmentActivity() {
                 else -> result.notImplemented()
             }
         }
+    }
+
+    override fun cleanUpFlutterEngine(flutterEngine: FlutterEngine) {
+        noteAudioRecorder.unregister()
+        super.cleanUpFlutterEngine(flutterEngine)
+    }
+
+    override fun onStop() {
+        noteAudioRecorder.cancel()
+        super.onStop()
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
